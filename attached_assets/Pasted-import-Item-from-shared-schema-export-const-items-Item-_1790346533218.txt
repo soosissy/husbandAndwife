@@ -1,0 +1,120 @@
+import { Item } from "@shared/schema";
+
+export const items: Item[] = [
+  // ── ROLEPLAY SLAVE ─────────────────────────────────────────────────────────
+  // Progression order via prerequisites:
+  // Babysitter → Nanny (Stages 1–3) → Teacher → Boss → Doctor → Landlady → Personal Trainer
+
+  {
+    id: "rp-t01",
+    type: "task",
+    title: "Roleplay: Babysitter hired by his wife",
+    description:
+      "Time for a proper little roleplay, Goddess.\n\nYou are the babysitter his wife hired because he clearly cannot be trusted on his own. He is the misbehaving married man whose wife has hired him a babysitter.\n\nFrom the moment this task begins he must call you ‘Miss {wife_name}’ or ‘Babysitter.’ Any other title earns an immediate correction (ball tap, wedgie, or corner — your choice).\n\nKeep the tone sweet, slightly condescending, and completely in control. The goal is to make the older boy feel small, caught, and properly embarrassed — especially knowing his wife is the one who arranged this.\n\nWhen you’re ready for the full scripted scene, go to the next page.\n\n{next_page}\n\nFull Script – Babysitter Scene\n\n(Stay in that sweet-but-firm babysitter voice. Correct him every time he slips on title or attitude.)\n\n1. Look him over slowly.\nYou: “Your wife hired me for a reason… and looking at that little button, I can already see why. Someone’s been a very bad boy.”\nHim (required): “I’m sorry, Miss {wife_name}…”\n\n2. When he reacts or looks at you:\nYou: “Did you really think I wouldn’t notice you getting all excited while I’m trying to watch you? Eyes down. Good boys don’t stare at their babysitter like that — especially not the one their wife paid for.”\nHim: “Yes, Miss {wife_name}. I’m sorry for staring.”\n\n3. Point to the corner.\nYou: “Corner. Now. Nose against the wall. Hands behind your back. I want you to think about why your wife had to hire a babysitter for a grown man.”\n(Make him count out loud for at least three full minutes. Any arguing or normal speech = restart the count.)\n\n4. Call him back after the time-out.\nYou: “I’m starting to think you need an early bedtime tonight. Maybe I’ll even text your wife how difficult you’ve been for me. Would you like that?”\nHim: “No, Miss {wife_name}… please don’t tell her. I’ll be good.”\n\n5. Demand a proper apology.\nYou: “Apologize properly. I want to hear you say you’re sorry for being such a needy little thing that your wife had to hire someone to watch you. Full sentence. Eyes down.”\nHim (must say): “I’m sorry for being such a needy little thing that my wife had to hire someone to watch me, Miss {wife_name}.”\n(If it’s not pathetic enough, make him repeat it until it is.)\n\n6. Tease him with the comparison and the bedtime:\nYou: “You’re so lucky your wife picked someone as beautiful as me to babysit you. My boyfriend is coming over later… he’s so big and strong, a real man. Nothing like this little needy thing I have to watch.”\n(Pause and look at his locked or soft cock.)\nYou: “I want you in bed early so I can have the place to myself. Be good and go to bed when I tell you — or I’ll tell your wife you fought me on it.”\nHim: “Yes, Miss {wife_name}… I’ll go to bed early.”\n\n7. Closing.\nYou: “That’s better. Maybe if you keep being good for your babysitter, I won’t have to put you to bed quite so early next time. We’ll see what your wife says.”\nHim: “Yes, Miss {wife_name}. Thank you.”\n\nEnd the scene only when you feel he has been properly corrected and thoroughly embarrassed. Enjoy every blush and squirm.",
+    category: "Roleplay Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 16 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+  {
+    id: "rp-r01",
+    type: "rule",
+    title: "It's hotter when the roleplay turns real",
+    description:
+      "As part of our babysitter roleplay, {husband_name} needs to feel real control. So this special rule will apply EVEN AFTER the game ends\n\nFor the next 7 days, {husband_name} has a strict bedtime of 9pm unless an earlier one is specified by {wife_name}.\n\nIf the bedtime is not enforced due to {wife_name}’s choice, then {husband_name} gets to cum on her any time he wants the following day.\n\nIf the bedtime is broken because of his rebelliousness, he will be ordered to spank himself until {wife_name} is satisfied with the pinkness of his cheeks, and the 9pm rule is extended for another full 7 days from the date of the failure.\n\nHope you’re ready to feel like the little boy who needs a babysitter, {husband_name}.",
+    category: "Roleplay Slave",
+    categories: ["Roleplay Slave"],
+    difficulty: "medium",
+    points: { "Roleplay Slave": 8 },
+    prerequisites: ["rp-t01"],
+    derequisites: ["swp-r01b"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+  {
+    id: "rp-t02",
+    type: "task",
+    title: "Babysitter – Maturity Assessment",
+    description:
+      "The babysitter is back, and tonight she has a special assignment from his wife.\n\nHe must still call you only ‘Miss {wife_name}’ or ‘Babysitter.’ Any other title earns an immediate correction.\n\nStay in that sweet, slightly condescending babysitter voice the entire time.\n\nWhen you’re ready for the full scripted scene, go to the next page.\n\n{next_page}\n\nFull Script – Maturity Assessment\n\n1. Look him over slowly and smile.\nYou: “Your wife asked me to do a little maturity assessment on you tonight. She wants to know if you’re actually capable of acting like a grown man… or if you still need a babysitter.”\nHim (required): “Yeth, Mith {wife_name}…”\n\n2. Make him stand in front of you with his hands at his sides.\nYou: “First test. Look me in the eyes and tell me, in a big-boy voice, why a grown man needs a babysitter.”\n(If his answer is weak, embarrassed, or he breaks eye contact, that already counts against him.)\nHim: (must answer)\n\n3. Inspect him while he stands there.\nYou: “Second test. Hands behind your back. I’m going to look at the little problem your wife is so worried about.”\n(Pause and examine his locked or soft cock with open amusement.)\nYou: “Mmm. Still gets excited just from being looked at by his babysitter. Not very mature, is it?”\n\n4. Give him a simple instruction with a time limit.\nYou: “Third test. Go fold those clothes / tidy that area / fetch me a drink. You have two minutes. If you’re slow or clumsy, it counts against you.”\n(Watch him the entire time. Comment if he rushes or looks nervous.)\n\n5. Deliver the results of the assessment.\nYou: “I’ve finished your maturity assessment. Time for me to tell you how you scored…”\n\n{button_1} He passed (barely)\n{button_2} Borderline – needs more supervision\n{button_3} He failed\n\n{next_page}\n\n— PASSING RESULT —\nYou: “Well… you barely scraped by. Your wife will be surprised. Still, I think you should get some spankings just to be safe. Thank me for being nice.”\nHim: “Thank you, Mith {wife_name}.”\n(Enforce at least 10 hard spanks on each bumcheek. You may do them or have him do them himself)\n\n{next_page}\n\n— BORDERLINE RESULT —\nYou: “You’re not quite failing, but you’re definitely not acting like a grown man. Your wife asked me to be strict if this happened. Corner for 3 minutes, and while you're there I want you to continually yourself, saying 'thank-you, miss {wife_name} after each spanking.”\nHim: “Yeth, Mith {wife_name}. Thank you for the correction.”\n(Put him in the corner, then enforce the spankings)\n\n{next_page}\n\n— FAILING RESULT —\nYou: “I’m afraid you failed the maturity assessment. Your wife is going to hear about this. For now, you get corner time, then you will write ‘I'm just a silly little boy’ 50 times, and then it’s straight to bed with no touching. Even this game ends now. Understand?”\nHim: “Yeth, Mith {wife_name}. I underthtand.”\n(Enforce corner time + writing lines + early bedtime with no pleasure.)\n\n{next_page}\n\nClosing (shared):\nYou: “Good. I’ll be telling your wife exactly how you scored tonight. Maybe next time you’ll try harder to act your age… or maybe you’ll just admit you like having a babysitter.”\nHim: “Yeth, Mith {wife_name}. Thank you.”\n\nEnd the scene only after the chosen consequences have been carried out.",
+    category: "Roleplay Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Roleplay Slave": 14 },
+    prerequisites: ["rp-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+  {
+    id: "rp-t03",
+    type: "task",
+    title: "Babysitter – Final Test",
+    description: `This is the last night the babysitter is coming over.
+
+He still has to call you only ‘Miss {wife_name}’ or ‘Babysitter.’ Any other title earns an immediate correction.
+
+Stay in that sweet, slightly knowing babysitter voice. Tonight you are going to test whether this grown man actually likes being treated like his wife’s little boy.
+
+When you’re ready, go to the next page.
+
+{next_page}
+
+Full Script – Final Test
+
+1. Look him over slowly, eyes lingering on his locked cock.
+You: “Your wife told me this is the last night I have to watch you. She said I should check one more time whether you really need a babysitter… or if you just like being treated like one.”
+Him (required): “Yeth, Mith {wife_name}…”
+
+2. Step closer and speak softly, almost like you’re sharing a secret.
+You: “Be honest with your babysitter. Does it make your little button get hard when I talk to you like this? When I remind you that your wife had to hire someone to watch a grown man?”
+(Pause and watch his face and cock carefully.)
+
+3. Keep teasing, voice still sweet but more pointed.
+You: “I think part of you likes it. I think you like being the big boy who still needs corner time. The big boy whose wife pays a pretty babysitter to put him to bed early. The big boy who gets hard just from being called a needy little thing.”
+(Give him a moment. Look directly at his cock while you wait.)
+
+4. Deliver the final test line.
+You: “Last chance to prove you’re a real adult. Look me in the eyes and tell me, in a clear voice, that you do not enjoy being treated like your wife’s little boy. If that little button stays soft, I’ll believe you. If it twitches or hardens… well. We’ll both know the truth.”
+Him: (must answer while you watch)
+
+5. Decide the result based on both his reaction and answer. If he does not answer clearly and firmly, or if he twitches, gets hard, or looks guilty, choose FAIL. Press one button below to show only that result.
+
+{button_1} PASS — stayed soft and answered firmly
+{button_2} FAIL — got hard, twitched, hesitated, or looked guilty
+
+{next_page}
+
+{choice_1} — PASS RESULT —
+You: “Hmm. Look at that. It stayed soft. Maybe you really are ready to stop needing a babysitter.”
+(Smile, a little disappointed.)
+You: “Alright then. No more corner, no more early bedtime from me. You’re free. Go tell your wife the babysitter is finished with you.”
+Him: “Yeth, Mith {wife_name}. Thank you.”
+(End the roleplay cleanly. No further punishment.)
+
+{choice_end}
+
+{choice_2} — FAIL RESULT —
+You: “There it is. Look how hard that little button got just from being called your wife’s little boy. You failed the final test, baby.”
+(Smile sweetly while you say it.)
+You: “You know what happens to little boys who get hard from being treated like this. Over my lap. Now. Pants down. You’re getting a proper spanking until that needy cock learns its place.”
+Him: “Yeth, Mith {wife_name}…”
+(Give him a thorough, deliberate spanking. Take your time. Comment on how hard he stays while you do it. When you’re satisfied, put him to bed with no relief.)
+
+{choice_end}
+
+Closing (shared):
+You: “That’s the end of babysitting. Whether you passed or failed, your wife will hear exactly how her little boy behaved for me.”
+Him: “Yeth, Mith {wife_name}. Thank you for watching me.”
+
+This task ends the Babysitter arc completely. No further babysitter titles or scenes after this.`,
+    category: "Roleplay Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 16 },
+    prerequisites: ["rp-t02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },

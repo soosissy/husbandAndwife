@@ -1,0 +1,487 @@
+import { Item } from "@shared/schema";
+
+export const items: Item[] = [
+  // ── BODY WORSHIP SLAVE — RULES ─────────────────────────────────────────────
+
+  {
+    id: "bw-r01",
+    type: "rule",
+    title: "The Exposure Worship Protocol",
+    description:
+      "The moment you expose any part of your body, he drops to his knees, presses his face near the revealed skin, and starts reverent kisses and tongue tracing.\n\nHe must murmur every thirty seconds: ‘Thank you for letting your boy near this perfection, Goddess.’\n\nNo hesitation allowed. His eyes and mouth belong on you the second you decide to show him anything. Watch how fast he learns to scramble.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Body Worship Slave": 8 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-r02",
+    type: "rule",
+    title: "The Adoration Stream",
+    description:
+      "During any body worship he must keep a continuous stream of praise going. At least one full sentence every two minutes has to describe the perfection of your form.\n\nMiss the window and he gets three hard spanks on the spot. You should never have to wonder whether he’s properly worshipping you — make him prove it with his voice.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Body Worship Slave": 8 },
+    prerequisites: ["bw-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-r03",
+    type: "rule",
+    title: "The Underarm Altar",
+    description:
+      "Whenever you expose an underarm, he immediately buries his nose in the scent and starts slow, thorough licking.\n\nBetween breaths he whispers: ‘Your armpits are my sacred altar, Goddess.’ He continues until you decide he’s served enough.\n\nThis one is pure ownership of his senses. Enjoy watching him dive in without hesitation.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 10 },
+    prerequisites: ["bw-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-r04",
+    type: "rule",
+    title: "The Sacred Rim Worship",
+    description:
+      "Whenever you command it, he assumes position behind you and begins devoted rimming (ass licking). He repeats every twenty-five seconds: ‘Your perfect form owns my tongue, Goddess.’\n\nHe may not stop until you release him. This is not optional service — it is required devotion. Make him treat your ass like the altar it is.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 12 },
+    prerequisites: ["bw-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-r05",
+    type: "rule",
+    title: "The Command to Stop",
+    description:
+      "He may not stop or reduce intensity for any reason unless you explicitly tell him to.\n\nAny unauthorized pause extends the session and requires a full apology for his weakness. His tongue belongs to you for as long as you want it. Remind him of that whenever he starts to flag.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 10 },
+    prerequisites: ["bw-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-r06",
+    type: "rule",
+    title: "Worship My Spit",
+    description:
+      "From now on your spit is sacred.\n\nWhenever you feel like it, spit on the floor, your foot, your hand, or anywhere you choose and command: ‘Worship my spit, Boy.’\n\nHe drops to his knees immediately, presses his face to the spot, and licks up every single drop with long, slow, grateful strokes. While he cleans he repeats: ‘Thank you for feeding your Boy your divine nectar, Goddess.’\n\nHesitation, a missed drop, or insufficient enthusiasm means you spit again — this time directly onto his forehead or tongue — and make him start over until it’s perfect.\n\nThis rule stays active for the rest of the session. Your spit is now one of his highest privileges.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 18 },
+    prerequisites: ["bw-r05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-r07",
+    type: "rule",
+    title: "The Rapid Switch Protocol",
+    description:
+      "When you name a new body part, he must instantly reposition and resume worship within eight seconds.\n\nAny delay means he kisses the floor and apologizes for his lack of enthusiasm. Keep him moving. Keep him eager. You’ll love how quickly he learns to scramble between your body parts on command.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Body Worship Slave": 10 },
+    prerequisites: ["bw-r06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-r08",
+    type: "rule",
+    title: "The Feedback Requirement",
+    description:
+      "Every ninety seconds he must softly ask: ‘Is your boy pleasing you, Goddess?’\n\nIf you command a change, he intensifies immediately and thanks you for the correction. He should never assume he’s doing it right — make him check in and earn the privilege of continuing.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 10 },
+    prerequisites: ["bw-r07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-r09",
+    type: "rule",
+    title: "The Pedestal of Devotion",
+    description:
+      "Whenever you prop your feet up, he crawls to them and begins sucking each toe thoroughly. He does not stop until you push him away.\n\nAny lack of effort earns a firm foot slap to the face. Your feet are his temple. Make sure he treats them that way.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Body Worship Slave": 10 },
+    prerequisites: ["bw-r08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-r10",
+    type: "rule",
+    title: "The Queening Mandate",
+    description:
+      "If you choose to sit on his face, he becomes your seat. His tongue stays active in whatever patterns you prefer for as long as you desire.\n\nYour orgasm or your relaxation is the only goal. He thanks you for every moment of it. This is not optional — when you decide to use him as furniture, he serves until you’re finished.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 14 },
+    prerequisites: ["bw-r09"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-r11",
+    type: "rule",
+    title: "Spit & Polish",
+    description:
+      "From now on you may spit on any body part you choose — chest, stomach, thighs, feet, anywhere — and command: ‘Polish it.’\n\nHe must immediately use his tongue to polish that spot until it shines, then look up and ask: ‘Is it clean enough, Goddess?’\n\nYou may repeat the process as many times as you like on the same spot or move to a new one. Hesitation or incomplete polishing earns an extra spit directly onto his face and a full restart.\n\nYour spit is both the mess and the privilege. Make him treat every drop like it matters.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 14 },
+    prerequisites: ["bw-r06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── BODY WORSHIP SLAVE — TASKS ─────────────────────────────────────────────
+
+  {
+    id: "bw-t01",
+    type: "task",
+    title: "The Hand Devotion Ritual",
+    description:
+      "Kneel him in front of you and make him slowly lick and suck each of your fingers. He whispers a specific praise for every single finger, thanking you for the honor of serving your hands.\n\nTen minutes minimum, or until you release him. Simple, intimate, and a perfect warm-up. Enjoy how carefully he works.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "easy",
+    points: { "Body Worship Slave": 10 },
+    prerequisites: ["bw-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t02",
+    type: "task",
+    title: "The Toe-Sucking Ceremony",
+    description:
+      "Cradle your foot and make him suck each toe individually. He maintains eye contact and murmurs: ‘Your feet are my temple, Goddess.’\n\nMinimum twelve minutes of continuous devotion. Don’t let him rush. Make him linger on every toe until you’re satisfied.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Body Worship Slave": 12 },
+    prerequisites: ["bw-r09"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t02b",
+    type: "task",
+    title: "Lipstick Foot Offering",
+    description:
+      "Hand him a tube of lipstick (bright or dark is best). He must apply a fresh coat to his own lips, then lean down and press a full, deliberate kiss onto the top of each of your feet.\n\nHe repeats the process — reapply, kiss, reapply, kiss — until the tops of both feet are thoroughly and evenly colored with lipstick. No bare patches allowed.\n\nOnce you are satisfied with the coverage, he must clean every trace of lipstick off your foot. He continues until both your foot is are completely clean again and you approve the result",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 14 },
+    prerequisites: ["bw-r09", "bw-t02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t03",
+    type: "task",
+    title: "The Leg Worship Trail",
+    description:
+      "He licks and kisses a wet trail up each of your legs, pausing to inhale your scent and praise your skin. Fifteen minutes of continuous service, alternating legs as you direct.\n\nKeep him moving slowly. The trail should be obvious by the time he’s finished.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Body Worship Slave": 12 },
+    prerequisites: ["bw-r01", "bw-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t04",
+    type: "task",
+    title: "The Underarm Devotion Session",
+    description:
+      "Bury his face in your underarm and make him lick thoroughly for ten full minutes. He repeats his devotion phrase every thirty seconds and may not pull away until you command it.\n\nThis is pure scent worship. Hold him there and enjoy how completely he gives in to it.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 14 },
+    prerequisites: ["bw-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t05",
+    type: "task",
+    title: "The Rim Worship Initiation",
+    description:
+      "Assume position and begin rimming as you direct. He maintains the adoration stream every twenty-five seconds and continues for a minimum of twelve minutes, focusing entirely on your reactions.\n\nThis is where the real devotion starts. Make him earn every second.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 14 },
+    prerequisites: ["bw-r04", "bw-t04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t06",
+    type: "task",
+    title: "The Queening Endurance Test",
+    description:
+      "It’s time to teach him how to be a proper seat.\n\nAssume the position and sit full-weight on his face. His tongue stays active for the entire duration you choose. He breathes only when you allow it.\n\nStay as long as you like. This is pure use — and pure power.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 16 },
+    prerequisites: ["bw-r10", "bw-r05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t07",
+    type: "task",
+    title: "The Neck & Ear Adoration",
+    description:
+      "He nuzzles and kisses your neck and ears while whispering continuous praises. Twelve minutes of unbroken devotion, adjusting based on your commands.\n\nSoft, intimate, and perfect for when you want him close and attentive without the heavier service.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Body Worship Slave": 10 },
+    prerequisites: ["bw-r02", "bw-r07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t08",
+    type: "task",
+    title: "The Navel Worship Ritual",
+    description:
+      "He licks and kisses spirals around your belly, focusing on your navel. He inhales your warmth and praises your beauty the entire time.\n\nTen minutes of continuous service. Simple, focused, and surprisingly intimate. Enjoy how carefully he works the center of your form.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Body Worship Slave": 10 },
+    prerequisites: ["bw-r08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t09",
+    type: "task",
+    title: "The Spinal Tongue Trail",
+    description:
+      "He traces your entire spine with long, wet licks of his tongue. He kisses every inch between licks and finishes by thanking you for the privilege.\n\nThis one is slow, thorough, and deeply submissive. Make him take his time.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 12 },
+    prerequisites: ["bw-r01", "bw-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t10",
+    type: "task",
+    title: "The Escalation Flow",
+    description:
+      "Begin with underarm worship and transition immediately to rimming at your command. He maintains the adoration stream throughout a full sixteen-minute session with no breaks.\n\nThis is the first real endurance combination. Watch how well he flows from one sacred place to the next.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 14 },
+    prerequisites: ["bw-t04", "bw-t05", "bw-r03", "bw-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t11",
+    type: "task",
+    title: "The Ascent of Devotion",
+    description:
+      "He begins at your toes and moves slowly up to your thighs, spending five minutes on each section. He must ask permission to advance every single time.\n\nThis is controlled progression. You decide when he’s allowed to climb higher. Keep him waiting if you feel like it.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 14 },
+    prerequisites: ["bw-t02", "bw-t03", "bw-r09"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t12",
+    type: "task",
+    title: "The Marathon Queening",
+    description:
+      "He serves as your seat for an extended period, focusing on rimming and perineum worship. He thanks you for the ‘smothering’ every two minutes.\n\nStay as long as you want. This is endurance furniture service. Make him earn the right to breathe.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 16 },
+    prerequisites: ["bw-t06", "bw-r10"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t13",
+    type: "task",
+    title: "The Command Roulette",
+    description:
+      "You call random body parts in sequence. He switches instantly and maintains full enthusiasm for a total of thirty minutes.\n\nKeep him guessing. Keep him moving. This is pure rapid-response training — and pure entertainment for you.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 14 },
+    prerequisites: ["bw-r07", "bw-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t14",
+    type: "task",
+    title: "The Scent Mapping Ritual",
+    description:
+      "He explores your entire body’s natural scent profile, inhaling deeply and praising each area aloud. Thirty minutes of slow, thorough exploration.\n\nThis is pure sensory ownership. Make him learn every note of you.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 12 },
+    prerequisites: ["bw-r06", "bw-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t15",
+    type: "task",
+    title: "The Ultimate Endurance Test",
+    description:
+      "He serves as your seat until you are fully satisfied. He provides constant feedback checks and adjusts his technique instantly based on your moans and reactions.\n\nThis is the real test of whether he can last. Stay until you’ve had enough — and not a second less.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 18 },
+    prerequisites: ["bw-t06", "bw-r08", "bw-r05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t16",
+    type: "task",
+    title: "The Post-Activity Worship",
+    description:
+      "After you’ve exercised or gotten sweaty, he worships your most musk-heavy areas with total devotion for twenty-five minutes.\n\nThis is pure aftercare for you and pure service for him. Make him show how much he loves the results of your effort.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 14 },
+    prerequisites: ["bw-r06", "bw-t04", "bw-t05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t17",
+    type: "task",
+    title: "The Relaxation Service",
+    description:
+      "He maintains continuous worship of whatever body parts you choose while you relax with a book, your phone, or simply do nothing.\n\nTwenty minutes without pause. You get to rest. He gets to serve. Perfect division of labor.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Body Worship Slave": 10 },
+    prerequisites: ["bw-r05", "bw-r09"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t18",
+    type: "task",
+    title: "The Chained Intimacy",
+    description:
+      "He transitions from underarm worship straight into rimming with no break at all. He maintains the verbal stream throughout a full sixteen-minute session.\n\nThis is seamless, high-intensity service. Watch how well he flows between your most intimate places without losing focus.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 16 },
+    prerequisites: ["bw-t04", "bw-t05", "bw-r03", "bw-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t19",
+    type: "task",
+    title: "The Final Oath",
+    description:
+      "He recites a sixty-second oath of ownership while pressing his face to you. He must thank you for every part of your body he has been allowed to serve.\n\nThis is the verbal seal. Make him mean every word.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Body Worship Slave": 12 },
+    prerequisites: ["bw-r02", "bw-r08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "bw-t20",
+    type: "task",
+    title: "The Body Worship Capstone",
+    description:
+      "One final hour of absolute devotion to your entire form.\n\nA sixty-minute marathon combining every area he has been trained on. Perfect adherence to every active rule is required. Total submission to your pleasure is the only acceptable outcome.\n\nThis is the big one. Enjoy every minute of it.",
+    category: "Body Worship Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Body Worship Slave": 1000 },
+    prerequisites: ["bw-t10", "bw-t12", "bw-t15", "bw-t18"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+];

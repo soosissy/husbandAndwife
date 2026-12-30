@@ -1,0 +1,427 @@
+import { Item } from "@shared/schema";
+
+export const items: Item[] = [
+  // ── SHE WEARS THE PANTS — RULES ─────────────────────────────────────────────
+
+  {
+    id: "swp-r01",
+    type: "rule",
+    title: "Boytoy Nickname Lock-In",
+    description:
+      "Oh this one’s a classic. From this moment on, your husband answers only to ‘boytoy.’\n\nEvery single time you sweetly call him that, he has two seconds to snap back ‘Yes, my love!’ with a big, eager grin. Hesitation or a missing smile? One hard spank on the spot.\n\nAnd here’s the fun part — he must refer to himself in the third person as ‘my gorgeous wife’s boytoy’ whenever he talks about himself. Forget once and he gets an immediate three-second wedgie that he has to accept without a single complaint.\n\nWatch how fast he starts answering like a well-trained pet. You’re going to love this one.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "medium",
+    points: { "She Wears the Pants": 8 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-r02",
+    type: "rule",
+    title: "Spanking Obedience Rule",
+    description:
+      "Whenever you say the magic words ‘spanking time, boytoy,’ he must drop his pants, bend over your lap or the nearest surface, and present that bare ass within five seconds.\n\nIf he makes it in time? Ten firm, slow hand spanks — nice and measured.\nIf he’s late? Switch to something harder. Spoon, hairbrush, paddle… whatever reminds him that the mistress of the house expects speed.\n\nI’d test this one the second it appears, just to see that scramble. Trust me.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 12 },
+    prerequisites: ["swp-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-r03",
+    type: "rule",
+    title: "Househusband Uniform",
+    description:
+      "Well, well, well… looks like somebody needs a uniform.\n\nYour job is simple: find (or create) an outfit that gives easy access to his ass and cock. Short skirt, dress, apron — I trust your imagination. Declare it his official HOUSEHUSBAND UNIFORM.\n\nFrom now on, whenever he’s wearing it, he’s your domestic servant. Any chore you assign gets done immediately and to the best of his ability. He may not take that outfit off until at least ten minutes after the last chore is finished.\n\nYou’re going to enjoy watching the clothes themselves start training him.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 15 },
+    prerequisites: ["swp-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-r04",
+    type: "rule",
+    title: "Corner Time Obedience",
+    description:
+      "When you say ‘corner time, boytoy,’ he goes straight to the nearest corner — pants around his ankles, nose to the wall, hands behind his back.\n\nHe stays there repeating ‘I love my beautiful, dominant wife’ until you decide he’s had enough. What you do while he’s standing there is entirely up to you. Flick his cock. Whisper in his ear. Or just wander off and check your phone while he waits.\n\nThe longer you leave him, the more delicious it gets. Don’t rush it.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "medium",
+    points: { "She Wears the Pants": 12 },
+    prerequisites: ["swp-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-r05",
+    type: "rule",
+    title: "Finger Snap Obedience",
+    description:
+      "It’s time your husband learned that his amazing wife deserves instant attention the second she wants it.\n\nWhenever you snap your fingers, he has exactly three seconds to drop whatever he’s doing, crawl or rush to you, drop to his knees at your feet, and press his lips to the tops of your feet or shoes. He stays there kissing softly until you say ‘at ease’ or snap twice.\n\nSlow response or a forgotten kiss? Immediate hard ball tap, then he repeats the whole sequence three times while you remind him how lucky he is to train his attention on such a sexy wife.\n\nYou’ll love how fast he starts scrambling. That little cage is going to throb every single time.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "medium",
+    points: { "She Wears the Pants": 12 },
+    prerequisites: ["swp-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-r06",
+    type: "rule",
+    title: "Always Ready for Me",
+    description:
+      "Your husband needs to understand that his ass should be ready for you whenever you want it — whether you’re horny, need a little exercise, or just feel like taking out some frustration.\n\nInsert as much lube as you’re comfortable with. Plug him, or give him a tampon or pad to keep his underwear clean. From this point forward his hole is available on demand. No negotiation required.\n\nKeep him ready. You’ll thank yourself later.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "medium",
+    points: { "She Wears the Pants": 14 },
+    prerequisites: ["swp-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-r07",
+    type: "rule",
+    title: "Pussy Boy Final Lock-In",
+    description:
+      "Time for his final title. He is now your ‘pussy boy.’\n\nFrom this moment he answers every call with ‘Yes, Mommy!’ (or ‘Yes, Daddy!’ — you choose). When you say ‘show me you’re my pussy boy,’ he must instantly drop his pants, spread his legs, and present his cock or cage with both hands like an offering.\n\nHesitation earns a firm ten-second front wedgie while you laugh softly, press your thigh against him, and tell him how adorable your denied pussy boy looks when he’s this turned on for the woman who wears the pants.\n\nLock it in. This one’s permanent.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 18 },
+    prerequisites: ["swp-r05", "swp-r06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── SHE WEARS THE PANTS — TASKS ─────────────────────────────────────────────
+
+  {
+    id: "swp-t01",
+    type: "task",
+    title: "Boytoy Noogie Frenzy",
+    description:
+      "Call out ‘boytoy’ at least eight times over the next two minutes. Every single time, make him freeze, drop to his knees, and present his head for a firm, playful noogie.\n\nHe has to say ‘Yes, my love! I’m your eager boytoy and I love when you wear the pants’ before you let go.\n\nWrong response or any delay? Three extra noogies while you giggle, stroke his cage (or cock), and tell him how adorable he looks desperately serving the woman who owns him.\n\nThis one never gets old. Enjoy the scramble.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "easy",
+    points: { "She Wears the Pants": 8 },
+    prerequisites: ["swp-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t02",
+    type: "task",
+    title: "Shoe Worship Denial",
+    description:
+      "It’s time your lucky husband learned how incredibly fortunate he is to have a wife who can make him hard and leaky just from licking her shoes clean.\n\nHand him your favorite well-worn pair — the dirtier and smellier the better — and order him to kneel. He cleans and worships them thoroughly with his tongue: soles, heels, every inch. Two full minutes.\n\nMeanwhile you sit back, spread your legs, and pleasure yourself however you like. Moan. Enjoy every second. Tell him how lucky he is that his amazing wife even lets him get aroused this way.\n\nEvery twenty seconds he has to look up with desperate eyes and say: ‘Thank you for letting me get hard just from licking my amazing wife’s shoes. I’m so lucky you let me serve you like this.’\n\nNo touching himself. His only arousal comes from your shoes and your pleasure. Smile down at him the whole time.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "medium",
+    points: { "She Wears the Pants": 12 },
+    prerequisites: ["swp-r05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t03",
+    type: "task",
+    title: "Spanking Lap Quiz (Secret)",
+    description:
+      "This one’s a secret because we actually have to teach him how to respond to you — not just have him read from the screen.\n\nArrange a chair so you can see the screen while he’s over your lap. Tell him to fetch a wooden kitchen utensil (spatulas work beautifully), then get that bare ass across your thighs.\n\nAsk each question. Spank five times after every line, then five more for every incorrect or incomplete answer:\n\n1. Do you know why you need a spanking?\nCorrect: Because you wear the pants and I need to learn to obey you.\n\n2. What do you do when you get a spanking?\nCorrect: Drop my pants, bend over, and present my ass to my beautiful wife.\n\n3. What do you say when you get a spanking?\nCorrect: Thank you for reminding me who wears the pants, my love.\n\n4. Have you been a bad boy since the last spanking?\nCorrect: Yes, I have been a bad boy.\n\n5. What have you done wrong?\nCorrect: (Anything he’s done that even remotely bothered you — or invent something.)\n\n6. Are you sorry yet?\nCorrect: Yes, I am sorry, my love.\n\nIf he answers every single one correctly on the first try, he may remove one active rule. Otherwise he stays right where he is while you decide how much more he needs.\n\nHave fun with this one. He’s not allowed to see the answers.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 15 },
+    prerequisites: ["swp-r02"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t04",
+    type: "task",
+    title: "Househusband Inspection",
+    description:
+      "It’s time for his first official inspection. Let’s find out whether our newest househusband has what it takes to keep the household running.\n\nIf he’s not already in his Househusband Uniform, put him in it now. Then choose your least favorite household chore that can be finished in under five minutes. Set a timer for how long you think it should take and send him to work.\n\nStay close. Inspect. Correct. Redirect. Or just grind against his ass while he’s busy — good househusbands love that.\n\nWhen the timer ends, grade the performance. Anything less than perfect earns five firm spanks and a clear reminder that the mistress of the house expects better.\n\nMake him feel observed.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 18 },
+    prerequisites: ["swp-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t05",
+    type: "task",
+    title: "Study Your Love",
+    description:
+      "I’m a little concerned your husband isn’t being sincere enough about being a good subby hubby for the real mistress of this house.\n\nRoll a six-sided die (or just choose). He writes one hundred complete lines of the selected sentence before the game can continue:\n\n1. I am so lucky to have my wife as my boss because she is smart and beautiful.\n2. My wife is the boss of this household and I am happy to serve her.\n3. I will remember who wears the pants in this house.\n4. Being a good househusband means listening to my wife’s instructions.\n5. I want to be a good househusband for my gorgeous wife.\n6. I want to worship my wife every minute of every day.\n\nNo shortcuts. One hundred full lines. You may inspect the handwriting and make him rewrite any line that looks rushed or messy.\n\nTake your time. Watching him write is half the fun.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "medium",
+    points: { "She Wears the Pants": 12 },
+    prerequisites: ["swp-t04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t06",
+    type: "task",
+    title: "Wedgie Endurance Test",
+    description:
+      "Make him bend over and deliver five escalating wedgies — start gentle and finish with a full atomic yank.\n\nAfter each one he holds the pose silently for thirty seconds while you gently rub his back and purr how much you love owning his ass.\n\nAny whine or movement? Extra hard yank, repeat the wedgie, and make him thank you out loud: ‘Thank you for reminding me who wears the pants with a proper wedgie, my love.’\n\nThis one is pure comedy and control. Enjoy every second of it.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 10 },
+    prerequisites: ["swp-t04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t07",
+    type: "task",
+    title: "Corner Time Tease",
+    description:
+      "Send him to corner time — pants around his ankles, nose to the wall.\n\nStand right behind him, press your body against his back, reach around, and play with his cock or cage while you whisper exactly why he’s there.\n\nHe must repeat ‘I need to learn that you wear the pants’ thirty times without breaking posture.\n\nYou’ll love feeling him tremble against you while you stay in total control. Take your time. There’s no rush.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "medium",
+    points: { "She Wears the Pants": 14 },
+    prerequisites: ["swp-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t08",
+    type: "task",
+    title: "Open Mouth Service",
+    description:
+      "Open wide, pussy boy.\n\nTell him to kneel, tilt his head back, open his mouth, and close his eyes. He holds that position for at least sixty seconds while you use his mouth however you like — spit, fingers, toes, light slaps, or simply leaving him waiting with his mouth open.\n\nAt the end, if his face is a mess, you may pause the game and require a five-minute massage while he keeps his eyes closed and his face exactly as you left it.\n\nThis one is pure power. Enjoy the view.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 12 },
+    prerequisites: ["swp-r07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t09",
+    type: "task",
+    title: "Vibrator Worship Tease",
+    description:
+      "Hand him your vibrator and order him to kneel beside you. He holds it firmly against your clit at the exact speed you command.\n\nWhile he serves, take your favorite dildo and give it the sexiest blowjob you can — moaning loudly, showing off exactly how hot and skilled your mouth is.\n\nFor two full minutes he must watch and happily repeat: ‘Thank you for letting me watch how sexy my wife is while she wears the pants, my love.’\n\nNo touching himself. When you’re done, smile at him and tell him what a good, desperate boy he is.\n\nThis one is pure unfair pleasure. Savor it.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 14 },
+    prerequisites: ["swp-r02", "swp-t04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t10",
+    type: "task",
+    title: "Can You Measure Up? (Secret)",
+    description:
+      "This one’s a bit of a trap — and we’re going to see if your subby hubby falls into it.\n\nTell him to fetch a dildo and a strap-on harness. Give him fifteen seconds to get hard, then compare his cock to the dildo:\n\n• If he’s bigger or roughly the same size: set the dildo aside and give him a two-minute blowjob as a rare reward.\n• If he’s smaller: strap the harness on him and make him deepthroat that dildo for at least two minutes while you watch and comment on the difference.\n\nIf you don’t own a dildo or harness, skip the task and still award the points for the attempt.\n\nHe doesn’t get to know the scoring until it’s over. That’s the fun part.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 15 },
+    prerequisites: ["swp-t04"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t11",
+    type: "task",
+    title: "Footrest Push-Up Challenge",
+    description:
+      "Order him into push-up position with his face directly over your bare feet.\n\nEvery time he lowers, he must kiss the top of your foot and say ‘I live to serve you, my beautiful wife’\n\nHe does as many as he can for two full minutes while you sit back, count, and tease those shaking arms.\n\nYou’ll love how desperate and devoted he looks under your feet. Don’t go easy on the commentary.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 12 },
+    prerequisites: ["swp-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t12",
+    type: "task",
+    title: "Massage Me, Boy",
+    description:
+      "Time for those hands to be useful.\n\nSettle in and let him give you a three-minute massage. But here’s the catch: if he gets erect (or that cage starts throbbing noticeably), he must promise to give you a five-minute massage once a day for the next two weeks whenever you request it.\n\nIf he’s locked you may unlock him for this task if you feel like it — and relock him the second it’s over.\n\nWatch carefully. The physical reaction is the real score.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "medium",
+    points: { "She Wears the Pants": 10 },
+    prerequisites: ["swp-t10"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t13",
+    type: "task",
+    title: "Pussy Boy Open Offering",
+    description:
+      "Say the words: ‘show me you’re my pussy boy.’\n\nHe must instantly drop his pants, spread his legs, and present his cock or cage with both hands like an offering. Hold him there for seventy-five seconds while you inspect, tease, or lightly flick him and tell him how perfect he looks as your denied pussy boy.\n\nHesitation earns a firm ten-second front wedgie while you laugh softly at the desperation.\n\nThis is pure presentation. Make him feel looked at.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 12 },
+    prerequisites: ["swp-r07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t13b",
+    type: "task",
+    title: "Bedtime Interview (Secret)",
+    description:
+      "This one’s a secret interview — he doesn’t get to see the scoring until it’s over.\n\nSit him down (or keep him kneeling) and ask the following questions one by one. After every answer, react however you like — smile, raise an eyebrow, make a note on your phone — but do not tell him what the answers are costing him yet.\n\nQuestions:\n\n1. “Would you call me ‘Mommy’ if I told you to?”\n2. “Do you think a good boy should be in bed earlier than his wife?”\n3. “If I decided your bedtime was 9:30 tonight, would you argue with me?”\n4. “Would you still try to stay up past 9:00 if I said no?”\n5. “If I set your bedtime at 8:30, would you thank me for taking care of you?”\n\nScoring (keep this private until the end):\n• Any hesitation, hedging, or ‘no’ on question 1 → bedtime becomes 9:00\n• Any hesitation or ‘no’ on question 2 or 3 → bedtime drops to 8:30\n• Any hesitation or ‘no’ on question 4 or 5 → bedtime drops to 8:00\n• Perfect, eager ‘yes’ answers to every question → he still goes to bed at 9:30, but he has to thank you for the early night\n\nOnce you’ve finished the questions, announce the bedtime you just decided. He has to accept it on the spot, say “Yes, Mommy,” and thank you for deciding when he sleeps.\n\nThis is pure quiet control. Enjoy watching him realize, question by question, that his night just got shorter.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 16 },
+    prerequisites: ["swp-r07", "swp-t13"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t14",
+    type: "task",
+    title: "Get That Fuckhole Ready",
+    description:
+      "If he’s still somehow wearing pants, strip them off. We need access.\n\nHand him a large dildo and tell him to show you how well he can ride it. He must take at least eighty percent of the length and bounce at least once per second.\n\n• Lasts ninety seconds? He may remove one active rule.\n• Fails? Insert a butt plug and give him thirty seconds of hard wedgie time while you remind him exactly what that hole is for.\n\nThis one is pure performance. Make him work for it.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 14 },
+    prerequisites: ["swp-r01", "swp-r07", "swp-t04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t15",
+    type: "task",
+    title: "Laundry Boy",
+    description:
+      "Your hubby makes far too much waste dirtying clean clothes with those yucky boy smells. Time for a better system.\n\nTake him by the ear to the dirty laundry and tell him you no longer want him dirtying clean clothes. From now on he may only wear your already-dirtied clothes — and he has to ask permission for every single article so you can decide whether he’s allowed to stretch it.\n\nMake him try on at least three items while you watch and comment on the fit. This is pure ownership theater. Enjoy the show.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "medium",
+    points: { "She Wears the Pants": 10 },
+    prerequisites: ["swp-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t16",
+    type: "task",
+    title: "Ear-Tug Service March",
+    description:
+      "Grab him playfully by the ear and march him around the living room while he carries your drink or phone overhead.\n\nHe chants ‘I live to serve the woman who wears the pants’ with every step. Tug just hard enough to keep him blushing and slightly off-balance.\n\nAt the end make him kneel and kiss your hand in thanks.\n\nSimple, physical, and wonderfully controlling. Don’t be gentle with the commentary.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "medium",
+    points: { "She Wears the Pants": 10 },
+    prerequisites: ["swp-r05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t17",
+    type: "task",
+    title: "Pussy Boy Lap Worship",
+    description:
+      "Sit comfortably and order your pussy boy across your lap. He kisses and gently licks your thighs and crotch (over clothes if you prefer) for two full minutes while you stroke his hair and tell him how lucky he is to worship the woman who wears the pants.\n\nAny break in contact earns a firm spanking while you keep him pinned right where he is.\n\nThis is soft power with a hard edge. Enjoy how still he tries to stay.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 12 },
+    prerequisites: ["swp-r07", "swp-t03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t18",
+    type: "task",
+    title: "Kiss or Slap",
+    description:
+      "It’s time for a very popular game, everyone. Let’s play Kiss or Slap.\n\nTell him to get on his knees and pucker those lips. Flip a coin (or make him flip it).\n\nHeads: he gets a deep, wet kiss from his loving goddess of a wife.\nTails: he gets a hard, surprising slap across the face.\n\nPlay three rounds. After the final one he must thank you equally for both the kisses and the slaps.\n\nThe uncertainty is the best part. Watch his face every time the coin lands.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 12 },
+    prerequisites: ["swp-t04", "swp-r05", "swp-t06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t19",
+    type: "task",
+    title: "Helpless Pussy Boy",
+    description:
+      "Make him tie his own hands behind his back. Once he’s helpless, push him down and use him however you like for two full minutes — facesitting, thigh grinding, foot worship, or anything that makes you wet.\n\nThe only words he’s allowed to say are: ‘Thank you for using your pussy boy, my love.’\n\nYou’ll love how completely owned and desperate he becomes when he can’t even touch you back. Take everything you want.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 16 },
+    prerequisites: ["swp-r07", "swp-t13", "swp-t17"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "swp-t20",
+    type: "task",
+    title: "Pussy Boy Finale Tease",
+    description:
+      "For two full minutes make your pussy boy kneel naked (except for any cage) and repeat ‘I’m your desperate pussy boy and you wear the pants’ while you tease his cock or cage with your feet, slowly grind on his face, or make him watch you touch yourself.\n\nHe is not allowed to cum. He is not allowed to beg for release.\n\nEnd by making him kiss your feet and thank you for keeping him denied and owned. This is the final reminder of who runs the house.\n\nEnjoy the show. He’s earned every second of it.",
+    category: "She Wears the Pants",
+    categories: [],
+    difficulty: "hard",
+    points: { "She Wears the Pants": 1000 },
+    prerequisites: ["swp-r07", "swp-t08", "swp-t13"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+];

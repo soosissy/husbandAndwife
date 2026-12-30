@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', sans-serif;
+    --font-display: 'Bungee', cursive;
+
+    /* Vibrant Game Show Theme */
+    --background: 230 60% 10%;
+    --foreground: 0 0% 100%;
+
+    --muted: 230 40% 20%;
+    --muted-foreground: 230 20% 70%;
+
+    --popover: 230 60% 15%;
+    --popover-foreground: 0 0% 100%;
+
+    --card: 230 60% 15%;
+    --card-foreground: 0 0% 100%;
+
+    --border: 230 40% 30%;
+    --input: 230 40% 30%;
+
+    /* Neon Accents */
+    --primary: 45 100% 50%; /* Electric Yellow/Gold */
+    --primary-foreground: 230 60% 10%;
+
+    --secondary: 320 100% 60%; /* Neon Pink */
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 190 100% 50%; /* Cyan */
+    --accent-foreground: 230 60% 10%;
+
+    --destructive: 0 100% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --ring: 45 100% 50%;
+
+    --radius: 1rem;
+    
+    --sidebar-background: 230 60% 8%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 45 100% 50%;
+    --sidebar-primary-foreground: 230 60% 10%;
+    --sidebar-accent: 230 40% 25%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 230 40% 25%;
+    --sidebar-ring: 45 100% 50%;
+
+    --phase-color: var(--primary);
+    --phase-bg: var(--background);
+  }
+
+  .phase-setup {
+    --phase-color: 190 100% 50%; /* Cyan */
+    --phase-bg: 230 60% 10%;
+  }
+
+  .phase-category_selection {
+    --phase-color: 280 100% 70%; /* Purple */
+    --phase-bg: 280 60% 10%;
+  }
+
+  .phase-intro {
+    --phase-color: 45 100% 50%; /* Gold */
+    --phase-bg: 230 60% 8%;
+  }
+
+  .phase-playing {
+    --phase-color: 45 100% 50%; /* Gold */
+    --phase-bg: 230 60% 5%;
+  }
+
+  .phase-victory {
+    --phase-color: 142 100% 50%; /* Neon Green */
+    --phase-bg: 142 100% 5%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border transition-all duration-300;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/30;
+    background-image: 
+      radial-gradient(circle at 20% 30%, hsl(var(--phase-color) / 0.15) 0%, transparent 40%),
+      radial-gradient(circle at 80% 70%, hsl(var(--secondary) / 0.1) 0%, transparent 40%),
+      linear-gradient(to bottom, transparent, hsl(var(--background)));
+    background-attachment: fixed;
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply tracking-wider uppercase;
+    text-shadow: 0 0 10px hsl(var(--phase-color) / 0.5);
+  }
+}
+
+@layer utilities {
+  .game-show-card {
+    @apply bg-card/80 backdrop-blur-md border-2 border-white/10 shadow-[0_0_30px_rgba(0,0,0,0.5)] rounded-2xl overflow-hidden;
+  }
+  .neon-border {
+    @apply border-2 border-primary shadow-[0_0_15px_hsl(var(--primary)/0.5)];
+  }
+  .hover-elevate {
+    @apply transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(0,0,0,0.4)] hover:border-primary/50;
+  }
+  .active-elevate-2 {
+    @apply transition-transform duration-100 ease-in active:scale-95;
+  }
+  .glass-panel {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 shadow-2xl;
+  }
+  .gold-gradient-text {
+    @apply bg-gradient-to-b from-primary via-white to-primary bg-clip-text text-transparent;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+  }
+}

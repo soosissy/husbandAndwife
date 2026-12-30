@@ -1,0 +1,9 @@
+- [Express route precedence](route-precedence.md) — Register fixed subpaths before parameterized routes such as /api/draw/:category.
+- [GitLab repository imports](gitlab-import.md) — pace per-file API requests and back off on GitLab 429 responses.
+- [Imported app workflows](imported-app-workflows.md) — check artifact routing before treating a registered web service as an unrelated scaffold.
+- [Workspace dependency recovery](workspace-dependency-recovery.md) — refresh mixed pnpm manifests before restarting managed services.
+- [Replit port mapping](port-mapping.md) — map a root app's internal 5000 listener to external port 80.
+- [Preview forwarding failures](preview-forwarding.md) — if port 5000 serves but mapped port 80 returns 502, confirm routing once and stop restarting.
+- [Category pool imports](category-pool-imports.md) — keep item category aliases and hardcoded finale IDs aligned with the active registry and UI.
+- [Host prompt tone](host-prompt-tone.md) — Keep The Host's voice kinky, teasing, and clearly within consensual adult roleplay.
+- [Host chat item permission](host-chat-item-permission.md) — AI task/rule offers in Host chat are enabled by default; no opt-in checkbox.

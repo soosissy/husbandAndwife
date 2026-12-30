@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Bungee", cursive;
+  --background: 230 60% 10%;
+  --foreground: 0 0% 100%;
+  --muted: 230 40% 20%;
+  --muted-foreground: 230 20% 70%;
+  --popover: 230 60% 15%;
+  --popover-foreground: 0 0% 100%;
+  --card: 230 60% 15%;
+  --card-foreground: 0 0% 100%;
+  --border: 230 40% 30%;
+  --input: 230 40% 30%;
+  --primary: 45 100% 50%;
+  --primary-foreground: 230 60% 10%;
+  --secondary: 320 100% 60%;
+  --secondary-foreground: 0 0% 100%;
+  --accent: 190 100% 50%;
+  --accent-foreground: 230 60% 10%;
+  --destructive: 0 100% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --ring: 45 100% 50%;
+  --radius: 1rem;
+}
+
+body {
+  font-family: var(--font-sans);
+}

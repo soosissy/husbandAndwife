@@ -1,0 +1,417 @@
+import { Item } from "@shared/schema";
+
+export const items: Item[] = [
+  // ── ROLEPLAY SLAVE ─────────────────────────────────────────────────────────
+  // Progression order via prerequisites:
+  // Babysitter → Nanny (Stages 1–3) → Teacher → Boss → Doctor → Landlady → Personal Trainer
+
+  // ── BABYSITTER ─────────────────────────────────────────────────────────────
+
+  {
+    id: "rp-t01",
+    type: "task",
+    title: "Babysitter & the Misbehaving Boy",
+    description:
+      "Time for a proper little roleplay, Goddess.\n\nYou are the babysitter. He is the misbehaving older boy who clearly can’t be trusted on his own.\n\nFrom the moment this task begins he must call you ‘Miss {wife_name}’ or ‘Babysitter.’ Any other title earns an immediate correction (ball tap, wedgie, or corner — your choice).\n\nKeep the tone sweet, slightly condescending, and completely in control. The goal is to make the older boy feel small, caught, and properly embarrassed.\n\nWhen you’re ready for the full scripted scene, go to the next page.\n\n{next_page}\n\nFull Script – Babysitter Scene\n\n(Stay in that sweet-but-firm babysitter voice. He must answer in his current speech restrictions — lisp, Valley Girl, etc. Correct him every time he slips.)\n\n1. Look him over slowly.\nYou: “It looks like someone’s been a very bad boy… judging by the state of that little button.”\nHim (required): “I’m thorry, Mith {wife_name}…”\n\n2. When he reacts or looks at you:\nYou: “Did you really think I wouldn’t notice you getting all excited while I’m trying to watch you? Eyes down. Good boys don’t stare at their babysitter like that.”\nHim: “Yeth, Mith {wife_name}. I’m thorry for tharing.”\n\n3. Point to the corner.\nYou: “Corner. Now. Nose against the wall. Hands behind your back. I want you to think about why your babysitter is disappointed in you.”\n(Make him count out loud for at least three full minutes in his restricted voice. Any normal speech = restart the count.)\n\n4. Call him back after the time-out.\nYou: “I’m starting to think you need an early bedtime tonight. Maybe I’ll even tell your wife how difficult you’ve been for me. Would you like that?”\nHim: “No, Mith {wife_name}… pleathe don’t tell her. I’ll be good.”\n\n5. Demand a proper apology.\nYou: “Apologize properly. I want to hear you say you’re sorry for being such a needy little thing. Full sentence. Eyes down.”\nHim (must say): “I’m thorry for being thuch a needy little thing, Mith {wife_name}.”\n(If it’s not pathetic enough, make him repeat it until it is.)\n\n6. Tease him with the comparison and the bedtime:\nYou: “You’re so lucky to be babysat by someone as beautiful as me. My boyfriend is coming over tonight… he’s so big and strong, a real man. Nothing like this little needy thing I have to watch.”\n(Pause and look at his locked or soft cock.)\nYou: “I want you in bed early so I can have the place to myself. Be good and go to bed when I tell you.”\nHim: “Yeth, Mith {wife_name}… I’ll go to bed early.”\n\n7. Closing.\nYou: “That’s better. Maybe if you keep being good for your babysitter, I won’t have to put you to bed quite so early next time. We’ll see.”\nHim: “Yeth, Mith {wife_name}. Thank you.”\n\nEnd the scene only when you feel he has been properly corrected and thoroughly embarrassed. Enjoy every blush and squirm.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 16 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── NANNY ARC (Stages 1–3) ─────────────────────────────────────────────────
+
+  {
+    id: "rp-r01",
+    type: "rule",
+    title: "Nanny Title Lock",
+    description:
+      "Once the Nanny arc begins, he must address you as ‘Nanny’ or ‘Miss {wife_name}’ for the rest of the game (or until a later task removes it).\n\nAny other title earns an immediate correction of your choice. This rule stays active and stacks with later roleplay titles only if you explicitly allow it.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "medium",
+    points: { "Roleplay Slave": 10 },
+    prerequisites: ["rp-t01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t02",
+    type: "task",
+    title: "Nanny Stage 1 – Basic Care",
+    description:
+      "You are now his Nanny for the evening. He is a big, incompetent charge who needs firm but sweet guidance.\n\nKeep the tone gently condescending. He calls you Nanny (or Miss {wife_name}).\n\nStage 1 elements:\n• Inspect his posture and clothing. Correct anything that looks sloppy.\n• Give him one simple chore (fold something, fetch water, tidy a small area) and watch him do it on tip-toes or in a restricted posture if you like.\n• Threaten early bedtime if he argues or moves too slowly.\n• End with a short corner time or a required apology: “I’m sorry for needing so much help, Nanny.”\n\nKeep it light but clearly in control. Completing this unlocks Stage 2.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "medium",
+    points: { "Roleplay Slave": 12 },
+    prerequisites: ["rp-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t03",
+    type: "task",
+    title: "Nanny Stage 2 – Strict Routine",
+    description:
+      "Nanny is tightening the schedule.\n\nBuild on Stage 1. He is still in full Nanny mode.\n\nStage 2 elements you can use:\n• Longer chore list with time limits.\n• Clothing restriction (panties only, or shirt off, etc.).\n• Mouth-soap threat or actual mild taste if he talks back.\n• Written lines (e.g. “I will listen to Nanny”) recited or written on paper/body.\n• Light inspection of his locked cock or body with clinical or mocking commentary.\n• Decide his bedtime on the spot and make him thank you for it.\n\nHe must stay polite and a little scared of disappointing you. Completing this unlocks Stage 3.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 14 },
+    prerequisites: ["rp-t02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t04",
+    type: "task",
+    title: "Nanny Stage 3 – Full Charge",
+    description:
+      "Full Nanny ownership for the rest of the evening.\n\nHe is completely under your care. Use any combination of:\n• Thorough body inspection.\n• “Medicine” or bottle if you want to push the caretaking angle.\n• Overnight or extended bedtime rules.\n• Full apology ritual on his knees.\n• You decide when (or if) he gets any pleasure; most of the time he simply serves and is put to bed.\n\nEnd the scene by reminding him that Nanny is still in charge and that further disobedience will be reported or punished later.\n\nAfter this stage the Nanny arc is complete and later roleplay arcs may begin.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 16 },
+    prerequisites: ["rp-t03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── TEACHER ARC ────────────────────────────────────────────────────────────
+
+  {
+    id: "rp-r02",
+    type: "rule",
+    title: "Teacher Title Lock",
+    description:
+      "For the Teacher arc he must call you ‘Miss {wife_name},’ ‘Teacher,’ or ‘Ma’am.’\n\nAny slip earns an immediate detention-style correction (extra lines, corner, or light ruler taps). This rule remains active once drawn.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "medium",
+    points: { "Roleplay Slave": 10 },
+    prerequisites: ["rp-t04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t05",
+    type: "task",
+    title: "Teacher – Detention",
+    description:
+      "You are the strict teacher. He is the student who has earned detention.\n\nKeep a calm, slightly cold classroom voice.\n\nCore elements:\n• He stands or sits exactly as you instruct.\n• You assign written lines or spoken apologies (“I will not be a distraction in class”).\n• Light ruler or hand discipline on palms or ass if he fidgets.\n• Oral “extra credit” is available only if he begs politely and you decide he deserves it.\n• End detention only when you are satisfied with his attitude.\n\nHe should leave feeling like a scolded schoolboy.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 14 },
+    prerequisites: ["rp-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t06",
+    type: "task",
+    title: "Teacher – Private Tutoring",
+    description:
+      "After-hours private tutoring session.\n\nEscalate from detention:\n• Closer physical proximity.\n• More intimate “corrections.”\n• He must recite lessons or confessions while you touch or tease him.\n• Reward or withhold oral service based on performance.\n• Optional: he writes a short apology essay on his body or on paper that he then reads aloud.\n\nMaintain the teacher/student power gap the entire time.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 16 },
+    prerequisites: ["rp-t05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── BOSS ARC ───────────────────────────────────────────────────────────────
+
+  {
+    id: "rp-r03",
+    type: "rule",
+    title: "Boss Title Lock",
+    description:
+      "During the Boss arc he addresses you as ‘Boss,’ ‘Ms. {wife_name},’ or ‘Ma’am.’\n\nProfessional tone required from him. Slips in title or attitude earn immediate performance notes or physical corrections. Rule stays active once drawn.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "medium",
+    points: { "Roleplay Slave": 10 },
+    prerequisites: ["rp-t06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t07",
+    type: "task",
+    title: "Boss – Performance Review",
+    description:
+      "You are his boss delivering a performance review. He is the employee whose job is on the line.\n\nStay cool and professional, even while the content is filthy.\n\nElements:\n• He stands or kneels while you list his ‘failures.’\n• Under-desk oral service as a way to ‘improve his standing.’\n• Written warnings that become real rules for the rest of the session.\n• He must thank you for the feedback and for not firing him yet.\n\nKeep the power imbalance sharp and a little corporate-cruel.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 14 },
+    prerequisites: ["rp-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t08",
+    type: "task",
+    title: "Boss – Probation & Personal Service",
+    description:
+      "He is now on probation. His continued ‘employment’ depends on perfect service.\n\nEscalate:\n• Longer or more demanding oral/body service while you pretend to work or give dictation.\n• He takes notes on how to please you better.\n• Threat of termination (which can equal extra chastity, extra tasks, or loss of privileges).\n• End with him formally thanking you for keeping him on staff.\n\nThe cold professional tone should make the sexual demands feel even more degrading.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 16 },
+    prerequisites: ["rp-t07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── DOCTOR ARC ─────────────────────────────────────────────────────────────
+
+  {
+    id: "rp-r04",
+    type: "rule",
+    title: "Doctor Title Lock",
+    description:
+      "For the Doctor arc he must call you ‘Doctor’ or ‘Dr. {wife_name}.’\n\nClinical obedience only. Any informal speech earns a mark on his chart (and a real consequence). Rule remains once drawn.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "medium",
+    points: { "Roleplay Slave": 10 },
+    prerequisites: ["rp-t08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t09",
+    type: "task",
+    title: "Doctor – Full Examination",
+    description:
+      "You are the doctor. He is the patient who needs a thorough examination.\n\nUse calm, clinical language even when the acts are sexual.\n\nCore elements:\n• Full body inspection, including prostate if you wish.\n• He must describe symptoms or sensations when asked.\n• ‘Treatment’ can include fingering, pegging, milking, or teasing his locked cock while you take notes.\n• He stays in position until you formally end the exam.\n\nMaintain professional distance in your voice while taking complete ownership of his body.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 16 },
+    prerequisites: ["rp-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t10",
+    type: "task",
+    title: "Doctor – Treatment Plan",
+    description:
+      "Follow-up appointment. You deliver a treatment plan that is actually ongoing sexual control.\n\nPossible elements:\n• Prescribed positions, service frequencies, or chastity instructions framed as medical orders.\n• ‘Medication’ (lube, plugs, etc.).\n• Progress checks that involve more examination or use.\n• He must agree to the plan out loud and thank you for your care.\n\nThe clinical framing should make the control feel inevitable and thorough.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 16 },
+    prerequisites: ["rp-t09"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── LANDLADY ARC ───────────────────────────────────────────────────────────
+
+  {
+    id: "rp-r05",
+    type: "rule",
+    title: "Landlady Title Lock",
+    description:
+      "During the Landlady arc he calls you ‘Ma’am,’ ‘Miss {wife_name},’ or ‘Landlady.’\n\nHe is behind on rent or in violation of house rules. Disrespectful speech earns immediate penalties. Rule stays active once drawn.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "medium",
+    points: { "Roleplay Slave": 10 },
+    prerequisites: ["rp-t10"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t11",
+    type: "task",
+    title: "Landlady – Rent Inspection",
+    description:
+      "You are the landlady. He is the tenant who is behind or has broken rules.\n\nPractical, slightly impatient tone.\n\nElements:\n• Inspection of the ‘unit’ (his body, room, or both).\n• Creative payment plans (service, chastity time, tasks).\n• Threats of eviction that become real consequences inside the game.\n• He must thank you for not throwing him out yet.\n\nKeep it grounded and a little bureaucratic so the sexual demands feel like official policy.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 14 },
+    prerequisites: ["rp-r05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t12",
+    type: "task",
+    title: "Landlady – House Rules Enforcement",
+    description:
+      "He is now under strict house rules of your choosing.\n\nEscalate:\n• New standing rules (posture, speech, service schedule) framed as lease conditions.\n• Spot inspections.\n• Penalties paid in real time (spanking, extra service, longer lock time).\n• He signs (or verbally agrees to) the updated terms.\n\nEnd by reminding him that you can change the rules whenever you like.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 16 },
+    prerequisites: ["rp-t11"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── PERSONAL TRAINER ARC ───────────────────────────────────────────────────
+
+  {
+    id: "rp-r06",
+    type: "rule",
+    title: "Trainer Title Lock",
+    description:
+      "For the Personal Trainer arc he calls you ‘Coach,’ ‘Trainer,’ or ‘Ma’am.’\n\nHe is the client who needs strict form and accountability. Poor attitude or broken form earns immediate extra reps or physical correction. Rule remains once drawn.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "medium",
+    points: { "Roleplay Slave": 10 },
+    prerequisites: ["rp-t12"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t13",
+    type: "task",
+    title: "Trainer – Form Correction Session",
+    description:
+      "You are his personal trainer. He is the client whose form (and attitude) need serious work.\n\nActive, no-nonsense tone.\n\nElements:\n• Locked or restricted exercise (push-ups, holds, squats) with strict form checks.\n• Hands-on adjustments that are deliberately sexual or humiliating.\n• Reward/punishment based on performance (extra service, extra lock time, praise, or denial).\n• He must thank you for every correction.\n\nKeep him breathing hard and a little desperate to meet your standards.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 14 },
+    prerequisites: ["rp-r06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t14",
+    type: "task",
+    title: "Trainer – Final Evaluation",
+    description:
+      "End-of-session evaluation.\n\nHe performs a short series of movements or holds while you score him.\n\nPossible outcomes you control:\n• Passing score = limited reward (short unlock, oral service on you, etc.).\n• Failing score = extra work, longer chastity, or immediate use as you see fit.\n• He must accept the score and thank you for the training.\n\nThis closes the main progression. Additional roleplay scenes follow.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 16 },
+    prerequisites: ["rp-t13"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── PHOTOGRAPHER / MODEL ───────────────────────────────────────────────────
+
+  {
+    id: "rp-r07",
+    type: "rule",
+    title: "Photographer Title Lock",
+    description:
+      "For the Photographer arc he must address you as ‘Photographer,’ ‘Miss {wife_name},’ or ‘Ma’am.’\n\nHe is the model. You control every pose, expression, and adjustment. Breaking pose or speaking out of turn earns an immediate reset of the current shot plus a consequence of your choice. Rule stays active once drawn.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "medium",
+    points: { "Roleplay Slave": 10 },
+    prerequisites: ["rp-t14"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t15",
+    type: "task",
+    title: "Photographer – Pose & Shoot",
+    description:
+      "You are the photographer. He is the model who must hold whatever you demand.\n\nKeep a slightly detached, professional-creative tone while you arrange him.\n\nCore elements:\n• Direct every pose in detail (chin up, chest out, legs spread, hands behind head, etc.).\n• He must freeze exactly as placed until you say “next” or “relax.”\n• Adjust his body with your hands whenever you like — treat him like a mannequin.\n• Optional: take actual photos or simply pretend the camera is rolling.\n• Critique his body or expression out loud (“The locked cock needs to be more central in the frame…”).\n• End the session only when you have the shots you want.\n\nHe should feel posed, inspected, and slightly objectified the entire time.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 14 },
+    prerequisites: ["rp-r07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── INTERVIEW ──────────────────────────────────────────────────────────────
+
+  {
+    id: "rp-t16",
+    type: "task",
+    title: "Interview – Job Candidate",
+    description:
+      "You are conducting a job interview. He is the nervous candidate who desperately wants the position.\n\nStay cool, slightly skeptical, and in complete control of the room.\n\nStructure:\n• He sits or stands exactly where you tell him.\n• Ask humiliating or intimate “qualification” questions and make him answer fully.\n• Physical tests are allowed (posture hold, under-desk demonstration, presenting himself for inspection).\n• You decide on the spot whether he is “hired,” “rejected,” or “hired with conditions.”\n• Conditions can become real ongoing rules or immediate service.\n\nKeep the corporate interview framing while the content gets filthier. He should leave knowing the power was never equal.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 14 },
+    prerequisites: ["rp-t15"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── PRINCESS / SERVANT (TOYTHING) ──────────────────────────────────────────
+
+  {
+    id: "rp-r08",
+    type: "rule",
+    title: "Princess Title Lock",
+    description:
+      "For the Princess arc he must address you as ‘Princess,’ ‘Your Highness,’ or ‘My Princess.’\n\nHe is your servant and toything. Any failure to use the proper title or to move with deference earns an immediate correction. This rule remains active once drawn.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "medium",
+    points: { "Roleplay Slave": 10 },
+    prerequisites: ["rp-t16"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t17",
+    type: "task",
+    title: "Princess – Court Service",
+    description:
+      "You are the Princess. He is your devoted (and slightly pathetic) servant and toything.\n\nKeep a regal, slightly amused, entitled tone.\n\nCore elements:\n• He kneels to speak and waits for permission to rise.\n• Formal fetching and serving (drinks, items, footstool duty).\n• You may use him as furniture or a living toy while giving light commands.\n• He thanks you for every order and for the privilege of serving.\n• Optional: short ritual phrases (“This servant exists for Princess {wife_name}’s pleasure”).\n\nTreat him as both useful staff and personal amusement. The more casually entitled you sound, the hotter it lands.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 14 },
+    prerequisites: ["rp-r08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "rp-t18",
+    type: "task",
+    title: "Princess – Private Toytime",
+    description:
+      "Private audience with the Princess. The servant becomes full toything.\n\nEscalate:\n• More intimate use (oral, body worship, being ridden or positioned exactly as she wishes).\n• He remains in formal address even while being used.\n• You narrate or comment on how convenient and well-trained your toy is.\n• End only when the Princess is fully satisfied.\n• He thanks you for allowing him to be useful.\n\nThis is pure entitlement mixed with ownership. Enjoy every second of being the center of his world.",
+    category: "Roleplay Slave",
+    categories: ["roleplay"],
+    difficulty: "hard",
+    points: { "Roleplay Slave": 16 },
+    prerequisites: ["rp-t17"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+];

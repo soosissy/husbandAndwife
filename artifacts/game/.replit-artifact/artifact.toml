@@ -1,0 +1,37 @@
+kind = "web"
+previewPath = "/"
+title = "Couples Game"
+description = "The interactive couples gameshow game with category progression, Host Takeover events, bargain rewards, and finale celebrations."
+version = "1.0.0"
+id = "artifacts/game"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24631
+
+[services.development]
+run = "npm run dev"
+
+[services.production]
+
+[services.production.build]
+args = ["npm", "run", "build"]
+
+[services.production.build.env]
+NODE_ENV = "production"
+
+[services.production.run]
+args = ["node", "dist/index.cjs"]
+
+[services.production.run.env]
+PORT = "24631"
+NODE_ENV = "production"
+
+[services.production.health.startup]
+path = "/"
+
+[services.env]
+PORT = "24631"
+BASE_PATH = "/"

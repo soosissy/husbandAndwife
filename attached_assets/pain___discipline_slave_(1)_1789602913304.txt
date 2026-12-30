@@ -1,0 +1,502 @@
+import { Item } from "@shared/schema";
+
+export const items: Item[] = [
+  // ── PAIN & DISCIPLINE SLAVE — RULES ────────────────────────────────────────
+
+  {
+    id: "pd-r01",
+    type: "rule",
+    title: "Instant Position Obedience",
+    description:
+      "When you say any position name — ‘spank position,’ ‘kneel,’ ‘spread,’ etc. — he must assume it within five seconds.\n\nSpank position = over your knee or bent over. Spread = thighs open for full exposure. He holds until you release him.\n\nAny delay earns five extra hand slaps on the spot. Make him scramble. You’ll enjoy how fast he learns.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pain & Discipline Slave": 8 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-r02",
+    type: "rule",
+    title: "Verbal Count During Pain",
+    description:
+      "During any impact — slap, spank, kick, knee — he counts each strike aloud: ‘One, thank you Goddess… two, thank you Goddess…’\n\nMiss a count and the set restarts from one with three extra strikes added. Keep him counting. It forces him to stay present for every single hit.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pain & Discipline Slave": 8 },
+    prerequisites: ["pd-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-r02b",
+    type: "rule",
+    title: "Counting Games",
+    description:
+      "The basic count is no longer enough. From now on you may change the counting rules at any time mid-set.\n\nExamples you can demand on the spot:\n• Count only in odd numbers\n• Count backward from the total\n• Count in his restricted voice (lisp, Valley Girl, etc. if active)\n• Insert a full ‘thank you Goddess’ after every single number\n• Skip every third number and then correct himself out loud\n\nAny mistake restarts the current set with three extra strikes. Keep switching the rules whenever he starts to get comfortable. The counting itself becomes part of the discipline.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 12 },
+    prerequisites: ["pd-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-r03",
+    type: "rule",
+    title: "No Flinch Reflex",
+    description:
+      "He is not allowed to flinch, pull away, or tense up while you’re setting up for pain (raising your hand, foot, or knee).\n\nAny flinch earns an immediate ten-second stress position — wall sit or plank — as a warm-up before you continue. Train the reflex out of him.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 10 },
+    prerequisites: ["pd-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-r04",
+    type: "rule",
+    title: "Pain Level Reporting",
+    description:
+      "After every five strikes or major impact set, he must report his pain level from 1 to 10 and add ‘Thank you for disciplining me, Goddess.’\n\nUnder-reporting gets the intensity increased. Over-reporting gets mocking plus five extra strikes. Keep him honest.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 10 },
+    prerequisites: ["pd-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-r05",
+    type: "rule",
+    title: "Clamped Silence Mandate",
+    description:
+      "While any clamps are on (nipples, balls, or both), the only sounds allowed are the counted thank-yous.\n\nAny yelp or whine doubles the clamp time and earns five hand slaps to the clamped area after removal. Silence is part of the discipline.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 12 },
+    prerequisites: ["pd-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-r06",
+    type: "rule",
+    title: "Escalation on Resistance",
+    description:
+      "Any resistance — verbal protest, moving away, closing his legs — automatically escalates the tool or intensity for the rest of the session.\n\nHand becomes paddle. Paddle becomes knee. Knee becomes harder knee. Make the cost of resistance clear and immediate.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 12 },
+    prerequisites: ["pd-r05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-r07",
+    type: "rule",
+    title: "Post-Pain Gratitude Kneel",
+    description:
+      "After any discipline set, he drops to his knees immediately, kisses your hand, foot, or knee, and holds a silent bow for sixty seconds.\n\nRising early means the last five strikes are repeated. Gratitude is not optional.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pain & Discipline Slave": 10 },
+    prerequisites: ["pd-r06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-r08",
+    type: "rule",
+    title: "Bound Endurance Lock",
+    description:
+      "When he is bound (cuffs, rope, hands tied) for pain, the only safeword is red. Yellow pauses the action but does not end it.\n\nStruggling adds two minutes of bound time plus extra strikes or kicks after release. Bound means he stays bound until you decide otherwise.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 12 },
+    prerequisites: ["pd-r07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-r09",
+    type: "rule",
+    title: "Ball Exposure Default",
+    description:
+      "Whenever the pain is aimed at his balls, his thighs stay spread wide and his hands stay away unless you explicitly allow otherwise.\n\nClosing his legs earns an immediate knee strike to force them back open, plus five extra impacts. Keep him open and available.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 12 },
+    prerequisites: ["pd-r08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-r10",
+    type: "rule",
+    title: "Thank-You After Every Set",
+    description:
+      "After every set of strikes or kicks (roughly 5–10 impacts), he kneels and thanks you specifically — ‘Thank you for kicking my obedient balls, Goddess’ or whatever fits the set.\n\nNo proper thanks means the entire set is repeated. Make the gratitude part of the ritual.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pain & Discipline Slave": 10 },
+    prerequisites: ["pd-r09"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── PAIN & DISCIPLINE SLAVE — TASKS ────────────────────────────────────────
+
+  {
+    id: "pd-t00",
+    type: "task",
+    title: "Choice of Two Evils",
+    description:
+      "A perfect little introduction to how this category works.\n\nPresent him with two clear options. Examples:\n• Twenty hard paddle strokes on the ass\n• Twelve controlled knee strikes to the balls\n\nHe has to choose out loud. Whatever he picks, you deliver it fully and properly. Then — if you feel like it — you may still give him a lighter version of the option he didn’t choose ‘as a bonus.’\n\nNo wrong answer. Only consequences. Watch his face while he decides.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pain & Discipline Slave": 10 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t01",
+    type: "task",
+    title: "Basic Hand Spank Warmup",
+    description:
+      "Put him in spank position and deliver twenty firm hand spanks. He counts each one aloud.\n\nAny flinch adds five extra. Simple, effective, and a perfect way to wake his ass up for the rest of the session.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "easy",
+    points: { "Pain & Discipline Slave": 8 },
+    prerequisites: ["pd-r01", "pd-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t01b",
+    type: "task",
+    title: "Gratitude Push-Ups",
+    description:
+      "Time to make the gratitude physical.\n\nTell him to drop into proper push-up position (hands and toes on the floor, body straight). You choose how many push-ups he must complete — ten is a solid default, fifteen if he’s been especially difficult.\n\nHe must lower and push up fully on each rep. On every single repetition he has to say a clear thank-you phrase out loud. Good examples:\n• “Thank you for disciplining me, Goddess.”\n• “Thank you for correcting your boy.”\n• “I’m grateful for every strike.”\n\nBroken form, pausing, incomplete push-ups, or forgetting the phrase means the count restarts from zero. You may also add extra strikes afterward if his attitude isn’t right.\n\nHe stays in position and keeps working until the full set is clean. You’ll enjoy watching him earn the right to say thank you.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pain & Discipline Slave": 10 },
+    prerequisites: ["pd-r07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t02",
+    type: "task",
+    title: "Paddle Discipline Set",
+    description:
+      "Bend him over and give him fifteen solid paddle strikes. He reports his pain level after every five.\n\nTensing up restarts the set. Keep the rhythm steady and make him feel every one.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pain & Discipline Slave": 10 },
+    prerequisites: ["pd-r04", "pd-t01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t03",
+    type: "task",
+    title: "Nipple Clamp Trial",
+    description:
+      "Apply clamps to both nipples and leave them on for five full minutes. He stays silent except for the required thank-yous.\n\nAny yelp extends the time to eight minutes. Watch how still he tries to stay.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pain & Discipline Slave": 10 },
+    prerequisites: ["pd-r05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t04",
+    type: "task",
+    title: "Knee or Kick Roulette",
+    description:
+      "Flip a coin ten times. Heads = sharp kick to the balls. Tails = knee strike to the balls.\n\nDon’t let him see the results. Make him guess what he’s getting before each strike. Wrong guess adds two extra flips to the remaining total.\n\nThis one keeps him guessing and keeps you in full control of the tension.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 14 },
+    prerequisites: ["pd-r03", "pd-t02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t05",
+    type: "task",
+    title: "Ball Kick Warmup",
+    description:
+      "He kneels with thighs spread wide and hands behind his head. Deliver eight light-to-medium kicks to his balls with the top of your foot or instep — controlled swings aimed for that sharp, nauseating jolt under the sack.\n\nHe counts each one: ‘One, thank you Goddess.’ Flinching or closing his legs restarts the count and adds three extra kicks. Tease him if you like: ‘Keep those legs open — your balls are begging for it.’",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pain & Discipline Slave": 12 },
+    prerequisites: ["pd-r09", "pd-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t06",
+    type: "task",
+    title: "Knee-to-Balls Endurance",
+    description:
+      "He kneels upright with legs forced wide. Step in close and drive your knee upward into his balls ten times — quick, bony impacts that crush upward.\n\nHe stays perfectly open. Collapsing or covering means you repeat the entire set while laughing at how poorly he kneels for his beating. He counts every strike with thanks.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 14 },
+    prerequisites: ["pd-t05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t07",
+    type: "task",
+    title: "Thigh Trap",
+    description:
+      "Trap his neck between your thighs and clamp down hard enough to keep him stuck. Tell him to stroke himself.\n\nIf he slows down, tighten your thighs. If he keeps a good pace you may release him — but he is not allowed to cum. This is about control and denial, not release.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 12 },
+    prerequisites: ["pd-t05", "pd-t06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t08",
+    type: "task",
+    title: "Red Bum (Secret)",
+    description:
+      "His ass doesn’t look nearly red enough yet. Have him choose a number from 1 to 4 (he doesn’t get to know what the numbers mean).\n\n1 = spank until light pink\n2 = spank until pink-red\n3 = spank until pink with big red splotches (minimum 20 hard spanks)\n4 = spank until red and purple (minimum 50 hard spanks)\n\nIf he chooses poorly, make sure he feels it for the rest of the week. A paddle is recommended so your hands stay fresh. Don’t hold back.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 14 },
+    prerequisites: ["pd-t06", "pd-r04"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t09",
+    type: "task",
+    title: "CBT Tug & Knee Mix",
+    description:
+      "Legs spread. Deliver six hard ball tugs or twists, then immediately follow with six knee strikes to the already-tenderized sack.\n\nHe holds twenty seconds of silence between each pair. Any sound or closing of the legs earns clamps on the balls for the rest of the task.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 14 },
+    prerequisites: ["pd-t05", "pd-t06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t10",
+    type: "task",
+    title: "Full Body Impact & Ball Punishment",
+    description:
+      "Cycle through hand, paddle, and cane on his ass and thighs (eight of each), interspersing twelve knee strikes to the balls throughout.\n\nHe counts continuously. Breaking position escalates the next cycle to harder knee impacts. Keep the rhythm and the pressure high.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 16 },
+    prerequisites: ["pd-t02", "pd-t04", "pd-t08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t11",
+    type: "task",
+    title: "Clamped Nipple & Knee Combo",
+    description:
+      "Clamps on both nipples. He holds for six minutes while enduring ten knee strikes to the balls.\n\nRemoving the clamps early doubles the knee strikes afterward. Make him earn the removal.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 14 },
+    prerequisites: ["pd-t03", "pd-t06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t12",
+    type: "task",
+    title: "Knee & Slap Alternation",
+    description:
+      "Kneeling and spread. Alternate ten knee strikes with ten firm ball slaps (palm cracking against the underside of the sack).\n\nHe stays open. Any movement earns a two-minute ice hold on the balls between sets. Keep the alternation crisp.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 12 },
+    prerequisites: ["pd-t07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t13",
+    type: "task",
+    title: "Bound Knee Strike Session",
+    description:
+      "Bind him with legs spread. Deliver fifteen knee-to-balls strikes — mix quick taps with deeper drives.\n\nStruggling adds five minutes of bound time plus an extra knee barrage. Bound means he stays exactly where you put him.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 14 },
+    prerequisites: ["pd-r08", "pd-t08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t14",
+    type: "task",
+    title: "CBT Full Sequence with Knee Focus",
+    description:
+      "Tug, twist, and slap the balls, then finish with eight solid knee strikes.\n\nSilent endurance only. Any sound means the entire sequence is repeated from the beginning. Make the silence part of the punishment.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 14 },
+    prerequisites: ["pd-t09", "pd-t08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t15",
+    type: "task",
+    title: "Impact & Knee Marathon",
+    description:
+      "Twenty spanks or paddle strokes on the ass interspersed with fifteen knee strikes to the balls.\n\nHe maintains the spread the entire time. Closing his legs earns a final ten-knee barrage. This is endurance — keep him working for it.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 16 },
+    prerequisites: ["pd-t10", "pd-t11"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t16",
+    type: "task",
+    title: "Sensory & Knee Overload",
+    description:
+      "Alternate eight knee strikes with hard tugs and twists. Repeat the cycle four times.\n\nHe stays bound. Any struggle adds a full extra knee set at maximum force. Overwhelm the senses on purpose.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 16 },
+    prerequisites: ["pd-t12", "pd-t13"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t17",
+    type: "task",
+    title: "Nipple Clamp & Knee Endurance",
+    description:
+      "Clamps on the nipples plus twelve knee strikes to the balls spread over eight minutes.\n\nAny yelp extends the clamp time and adds five extra knee strikes. Keep the pressure steady and the silence enforced.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 14 },
+    prerequisites: ["pd-t03", "pd-t08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t18",
+    type: "task",
+    title: "Ultimate CBT & Knee Finale",
+    description:
+      "Bound CBT sequence (tug, twist, slap) followed by twenty knee strikes to the balls.\n\nHe reports pain level throughout. Any resistance means the last ten knee strikes are repeated. This is the heavy closer — make it count.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 18 },
+    prerequisites: ["pd-t14", "pd-t15"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t19",
+    type: "task",
+    title: "Multi-Impact Knee Ladder",
+    description:
+      "Escalate cleanly: ten hand slaps, ten paddle strokes, eight cane strokes, then fifteen knee strikes.\n\nHe counts everything. Breaking position restarts the entire ladder from the top. Climb the intensity on purpose.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 16 },
+    prerequisites: ["pd-t10", "pd-t13", "pd-r06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "pd-t20",
+    type: "task",
+    title: "Grand Discipline Finale",
+    description:
+      "Full session: clamps on, knee strikes interspersed with impacts, tugs, and twists, all while bound. Aim for forty-five minutes or more total.\n\nHe gives a gratitude kneel after every major segment. This is the big one — take your time and enjoy every minute of his endurance.",
+    category: "Pain & Discipline Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pain & Discipline Slave": 1000 },
+    prerequisites: ["pd-t16", "pd-t18", "pd-t19", "pd-r07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+];

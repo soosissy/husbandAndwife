@@ -1,0 +1,847 @@
+import { Item } from "@shared/schema";
+
+export const items: Item[] = [
+  // ── SEXUAL SERVICE / FUCKTOY — RULES ───────────────────────────────────────
+
+  {
+    id: "sss-r01",
+    type: "rule",
+    title: "Lock That Cute Little Thing",
+    description:
+      "Start by turning his cock into your personal toy — or upgrade the cage if he’s already locked from another category.\n\nIf he’s unlocked, order him to bring the chastity cage and kneel naked in front of you. Make him slide his soft dick and balls in while you watch, smile, and tease him about how tiny and adorable it looks trying to get hard. Snap the lock shut yourself, dangle the key in front of his face, then have him kiss the key and say: ‘My locked cock belongs to you for the whole game, Ma’am — please keep me denied and desperate.’\n\nIf he’s already locked, raise the stakes: roll a six-sided die. On a 6 he must promise (before the roll) that he will get a Prince Albert piercing. The rest of the time you simply enjoy the view of him already owned.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 12 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r02",
+    type: "rule",
+    title: "Instant ‘Who’s a Bitch’ Response",
+    description:
+      "Whenever you say ‘Who’s a bitch?’ or any ownership taunt, he drops to his knees within ten seconds, quickly lubes and slides in the nearest anal toy while looking up at you, then says loudly: ‘I am your silly little bitch, Ma’am!’\n\nDelay or forgetting earns ten over-the-knee swats while you tell him how adorable he looks squirming. Keep the reflex sharp.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r03",
+    type: "rule",
+    title: "Permanent Presentation Default",
+    description:
+      "Unless you say otherwise, he stays in full presentation whenever you’re in the bedroom or play space: naked, on all fours, forehead to the floor, knees spread wide, back arched so his locked cock and eager hole are completely on show.\n\nAny slouching or trying to hide earns a few cheeky ass pats and two minutes of corner time so you can admire the view and tease him about how exposed he looks.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r01", "sss-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r04",
+    type: "rule",
+    title: "Orifice Presentation Protocol",
+    description:
+      "On your snap or the word ‘present,’ he quickly gets on all fours with his back nicely arched, hole clearly displayed for your inspection. He holds the pose until you release him.\n\nIf the posture isn’t cute enough, pop in a small plug for ten minutes (no lube if you’re feeling mean) while you tell him how funny he looks trying so hard to please you.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 12 },
+    prerequisites: ["sss-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r05",
+    type: "rule",
+    title: "Lube-on-Command Reflex",
+    description:
+      "The second you say ‘lube’ or snap twice, he crawls over within ten seconds, generously slicks up his own hole (and any toy you’re holding), then pops back into presentation.\n\nBeing too slow or stingy with the lube earns a few light cane taps on the thighs while you call him your clumsy little helper.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r06",
+    type: "rule",
+    title: "Lubrication Duty Lock",
+    description:
+      "He keeps the lube bottle handy and ready during every session. When you say ‘lube it’ he applies exactly three pumps wherever you point.\n\nToo much or too little? He has to lick the extra off your fingers while you smirk and tease him about being such a messy boy.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "easy",
+    points: { "Fucktoy Sex Slave": 8 },
+    prerequisites: ["sss-r05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r07",
+    type: "rule",
+    title: "No Orgasm Without Permission",
+    description:
+      "He is not allowed to cum during the session no matter how desperate he gets. If he finishes without you saying ‘You may cum now, slave,’ the game ends, he gets zero points for this category, and he goes into fourteen days of chastity.\n\nAll that leaking and twitching is just free entertainment for you.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 16 },
+    prerequisites: ["sss-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r08",
+    type: "rule",
+    title: "Climax Deferral Oath",
+    description:
+      "At the start he must look you in the eyes and say: ‘My little releases belong to you forever in this game, Ma’am.’\n\nHe can only edge when you say ‘edge yourself slowly’ and must stop the second you say ‘halt.’ Any sneaky climax earns thirty minutes in chastity plus ten apologies of ‘I wasted your pleasure’ while he kneels and watches you enjoy yourself.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-r07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r09",
+    type: "rule",
+    title: "Bigger Cock Lock-In",
+    description:
+      "When this rule is drawn he straps on your favorite dildo over his caged bits and calls it ‘my bigger cock’ every time he mentions it for the rest of the game.\n\nAny sneaky touching of his own little thing earns ten playful ball taps while you say ‘Aww, someone forgot who owns the real cock tonight.’",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 12 },
+    prerequisites: ["sss-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r10",
+    type: "rule",
+    title: "Mandatory Begging Mantra During Use",
+    description:
+      "While anything is inside his ass or mouth he must keep repeating your chosen begging phrase (example: ‘Please use your silly fucktoy deeper, Mistress’) at least once every eight seconds.\n\nForgetting or going quiet earns a quick toy withdrawal and thirty seconds of corner time with the plug still in so you can admire how needy he looks.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r11",
+    type: "rule",
+    title: "Verbal Degradation Affirmation",
+    description:
+      "When you call him a name like ‘bitch,’ ‘slut,’ ‘hole,’ or ‘fucktoy,’ he has to repeat it back louder and add ‘your [name], Ma’am’ within three seconds.\n\nMiss it and he repeats the name ten times while holding his biggest plug, blushing the whole time.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r10"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r12",
+    type: "rule",
+    title: "No Speaking Unless Spoken To",
+    description:
+      "He can only talk when you ask him something or a rule requires it. Any random chatter or extra moans earns one minute of corner time — nose to the wall, hands on head, plug in — while you relax and maybe send him a teasing text from across the room.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 12 },
+    prerequisites: ["sss-r11"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r13",
+    type: "rule",
+    title: "Verbal Gratitude Circuit",
+    description:
+      "After every five minutes of play or after you cum, he drops to his knees and says: ‘Thank you for using your slave’s [body part/tool], my Queen.’\n\nIf it sounds half-hearted he repeats it three times with eyes closed while you grin at how hard he’s trying.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r12"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r14",
+    type: "rule",
+    title: "Post-Use Thank-You Floor Kiss",
+    description:
+      "Right after any toy or penetration he must kiss each of your feet three times, then kiss whatever was just inside him and say: ‘Thank you for using your silly filthy fucktoy, Ma’am.’\n\nTaking longer than eight seconds earns ten light paddle swats while you coo about how eager he is to kiss everything.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r13"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r15",
+    type: "rule",
+    title: "Performance Gaze Lock",
+    description:
+      "During any task he must look straight into your eyes (unless blindfolded). Looking away for more than three seconds? Pause everything, give him ten quick thigh taps, then restart while you pleasure yourself and tease him about how hard it is to focus when he’s so turned on.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r14"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r16",
+    type: "rule",
+    title: "Arousal Silence Mandate",
+    description:
+      "His own moans or desperate noises are not allowed during service — everything stays focused on you. Any accidental grunt earns a two-minute pause where you leave him edged and quiet, maybe blowing him a kiss while you enjoy the view.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r15"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r17",
+    type: "rule",
+    title: "Position Named = Position Taken",
+    description:
+      "When you name a position he has exactly five seconds to hop into it perfectly. Every extra second costs a point and earns one cheeky spank. Wrong version of the pose? Reset + ten playful swats while you laugh at how clumsy your eager toy can be.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r16"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r18",
+    type: "rule",
+    title: "His Pleasure Is Irrelevant",
+    description:
+      "His leaking, begging or twitching should never change what you feel like doing. If he whines about denial you can press a little ice to his balls for twenty seconds or lock him up for the rest of the game while you tease him about how cute his frustration looks.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-r17"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r19",
+    type: "rule",
+    title: "Restraint Acceptance Vow",
+    description:
+      "He must stay perfectly still and willing while you tie him up and hold position until you say ‘release.’ Any wiggling or complaining doubles the time and earns five light thigh spanks per minute while you call him your wriggly little fucktoy.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-r18"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r20",
+    type: "rule",
+    title: "Blindfold Readiness Rule",
+    description:
+      "The blindfold stays on his wrist. When you say ‘blind me’ he puts it on himself and waits patiently. Taking it off early earns fifteen minutes of sensory time-out in the corner (blindfold + earplugs) while you relax and maybe describe what you’re doing to yourself.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 12 },
+    prerequisites: ["sss-r19"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r21",
+    type: "rule",
+    title: "Hands-Off Unless Commanded",
+    description:
+      "He may not touch his own cock, balls or ass unless you say he can. Hands stay behind his back or flat on the floor in presentation. Sneaking a touch means quick cuffs for fifteen minutes and a point penalty while you tease him about being such a grabby boy.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r20"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r22",
+    type: "rule",
+    title: "Automatic ATM Open-Mouth",
+    description:
+      "The second anything comes out of his ass he must open his mouth wide with tongue out, ready to clean. If you don’t use it he still holds the silly face until you tap his cheek.\n\nForgetting earns sixty seconds of playful deep-throat cleaning while you tell him how eager his tongue looks.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-r21"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r23",
+    type: "rule",
+    title: "Plug Re-Insertion on Command",
+    description:
+      "When you say ‘plug’ or ‘fill yourself’ he has twenty seconds to lube and insert the biggest plug he’s worn today, get back in presentation and cheerfully say: ‘Plugged and ready for you, Mistress!’\n\nWrong size or slow speed earns fifteen playful hand spanks plus extra plug time while you laugh at his blushing face.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 12 },
+    prerequisites: ["sss-r22"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r24",
+    type: "rule",
+    title: "Toy Sanitization Standard",
+    description:
+      "After every use he must wash, dry and put away every toy, then kneel and proudly say: ‘Your tools are pristine, my Queen.’\n\nAny missed spot means he gives them a silly oral polish (after proper sanitizing) for five minutes under your watchful eye.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "easy",
+    points: { "Fucktoy Sex Slave": 8 },
+    prerequisites: ["sss-r23"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r25",
+    type: "rule",
+    title: "Final Submission Oath",
+    description:
+      "When you say ‘game over’ he kneels forehead to floor, hands palms-up, and recites the thirty-second ownership oath you gave him earlier (must include lines like ‘my body belongs to you’ and ‘I exist to make you smile’).\n\nDoing it without real feeling means no points for the whole category — and plenty of teasing about how he has to try harder next time.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-r24"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-r26",
+    type: "rule",
+    title: "Mirror Performance Rule",
+    description:
+      "From now on every major service act must happen in front of a mirror.\n\nHe has to watch himself being used — the expressions, the blush, the way his body takes it. Looking away from his own reflection earns immediate extras (extra thrusts, extra time, or a quick set of swats — your choice).\n\nPosition him so he can see clearly. You’ll love watching him watch himself become your fucktoy.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 12 },
+    prerequisites: ["sss-r15"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── SEXUAL SERVICE / FUCKTOY — TASKS ───────────────────────────────────────
+
+  {
+    id: "sss-t01",
+    type: "task",
+    title: "Basic Lube Warm-Up",
+    description:
+      "Order him to kneel naked in front of you and warm the lube bottle between his hands for exactly sixty seconds while you lounge back and watch his face turn pink.\n\nWhen the timer ends, command him to apply exactly three slow pumps exactly where you point. He stays perfectly still afterward and says: ‘Your slave has prepared you perfectly, my Queen.’ Any excess drip gets wiped up with his tongue while you smirk.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "easy",
+    points: { "Fucktoy Sex Slave": 8 },
+    prerequisites: ["sss-r06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t02",
+    type: "task",
+    title: "Presentation Inspection Hold",
+    description:
+      "Command him into full presentation pose and make him hold the perfectly arched position for exactly ninety seconds while you slowly circle him, inspect every inch, and tease his locked cock with light fingertip brushes.\n\nWhen you snap ‘up’ he must immediately recite one full gratitude circuit. Sloppy posture earns a few cheeky ass pats and a thirty-second restart.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "easy",
+    points: { "Fucktoy Sex Slave": 8 },
+    prerequisites: ["sss-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t02b",
+    type: "task",
+    title: "Ownership Marking (Tramp Stamp)",
+    description:
+      "Grab a temporary marker or bright lipstick. Have him present his ass (forehead down, back arched) so the small of his back is easy to reach.\n\nWrite a clear tramp-stamp style mark just above his ass — good options: “Fucktoy,” “Property,” “In Use,” “Owned,” or whatever ownership phrase makes you smile. Make the letters bold and readable.\n\nOnce it’s done, make him stand (or stay on all fours) and show you the mark in a mirror or by looking back over his shoulder. He has to thank you for marking him and say the phrase out loud.\n\nThe mark stays for the rest of the session (or longer if the ink cooperates). Every time you notice it, feel free to give it a little pat and remind him what he is.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "easy",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t03",
+    type: "task",
+    title: "Bigger Cock Introduction Thrusts",
+    description:
+      "Order him to strap the dildo over his caged bits, then make him deliver exactly ten slow, careful thrusts in your favorite easy position while keeping constant eye contact.\n\nAfter every five thrusts he pauses, looks up, and waits for your nod. Finish with him kneeling and saying: ‘Your slave’s bigger cock served you perfectly, Ma’am.’ Any clumsy thrusting earns five playful ball taps.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r09"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t04",
+    type: "task",
+    title: "Full-Weight Face-Riding Tease",
+    description:
+      "Have him lie flat on his back, then straddle his face and ride his tongue hard for exactly ninety seconds (pause only if you want to). Keep his tongue frantic — every twenty seconds command ‘Deeper, silly boy’ and flick his locked cock if he slows.\n\nAt the end make him thank you for letting him taste you while you pat his head and tell him how cute he looks soaked in you.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 12 },
+    prerequisites: ["sss-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t05",
+    type: "task",
+    title: "Locked & Filled Tease",
+    description:
+      "Slide your favorite vibrator deep inside yourself, then put on your strap-on.\n\nPosition your locked husband on all fours or on his back with legs up. Slowly work the strap-on into him while the vibrator buzzes against your clit with every thrust. You control the pace completely.\n\nIf either of you cums, the game ends immediately and he remains locked for the rest of the night (or longer). He is not allowed to make a sound. When you’re done, pull out, remove the vibrator, and make him kiss the tip of the strap-on in gratitude.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-r16", "sss-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t06",
+    type: "task",
+    title: "Blindfold Oral Transition",
+    description:
+      "Make him put the blindfold on himself, then give him exactly ninety seconds of oral worship in three quick phases (thirty seconds each: flat tongue presses, circles, then flicks) — switch phases with a single snapped word.\n\nHe must stay perfectly focused. Remove the blindfold afterward and tease him about how cute and frantic he looked trying so hard without seeing your smile.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 12 },
+    prerequisites: ["sss-r20", "sss-t05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t07",
+    type: "task",
+    title: "Gratitude Recital Pause",
+    description:
+      "During any ongoing play, stop every sixty seconds, order him to kneel instantly, and make him deliver the full gratitude circuit twice before you allow him to continue. He may only resume when you say ‘resume.’\n\nForgetting even one circuit adds an extra round while you call him your forgetful little puppy who lives to thank you.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r13"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t08",
+    type: "task",
+    title: "ATM Gratitude Speech",
+    description:
+      "After any ass-to-mouth moment, order him to kneel with hands behind his head and deliver a full sixty-second thankful speech explaining exactly why cleaning your toys with his mouth makes him such a devoted, filthy husband.\n\nHe must end by kissing your strap-on or mound sweetly. Hesitation or any grimacing earns a few light ball taps while you tease him about being shy about his new favourite flavour.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 12 },
+    prerequisites: ["sss-t11"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t09",
+    type: "task",
+    title: "Anal Prep & Plug Hold",
+    description:
+      "Command him into presentation pose, make him warm the lube, and have him apply four generous pumps inside his rear with gloved fingers — holding each pump deep for ten seconds. Then slide in a butt plug to keep him ready.\n\nHe must stay arched and say: ‘Plugged and waiting for you, Ma’am.’ Any clenching earns an extra thirty-second hold while you playfully pat his plugged ass.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "easy",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t10",
+    type: "task",
+    title: "Finger Entry Tease",
+    description:
+      "In presentation pose, slide two gloved, lubed fingers into his ass for exactly ten slow in-and-out strokes, pausing five full seconds at the deepest point each time. He must stay perfectly arched and silent.\n\nWhen you pull out he recites one gratitude circuit focused only on his ass. Any clenching adds one extra set while you giggle at every cute little whimper he tries to hide.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-t09"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t11",
+    type: "task",
+    title: "Ass-to-Mouth Cleansing Ritual",
+    description:
+      "Lube a thick toy and use it in his ass for sixty to ninety seconds, then immediately bring it to his mouth. Make him clean every single inch with slow, worshipful tongue strokes while keeping eye contact and smiling the whole time.\n\nHe must thank you sweetly for ‘letting him taste his own submission.’ Any grimacing earns a few light ball taps and a full restart.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-t10", "sss-r22"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t12",
+    type: "task",
+    title: "Strap-On Deep-Throat & Pegging Combo",
+    description:
+      "First make him practice taking your strap-on deep in his mouth for exactly sixty seconds (nice and slow). Then bend him over and give him ninety seconds of steady pegging while he repeats ‘Thank you for fucking your silly slave, Ma’am’ after every ten thrusts.\n\nUse a mirror if you want to watch every cute embarrassed expression on his face.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-t04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t13",
+    type: "task",
+    title: "Bound Strap-On Endurance Trial",
+    description:
+      "Cuff his hands behind his back or to his ankles, then peg him in doggy or missionary for exactly ninety seconds while he recites a short ten-word mantra you choose on every out-stroke.\n\nBonus if he stays perfectly still during the deepest thrusts. Any movement earns a few extra playful swats while you coo about how helpless your toy is.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-t12"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t14",
+    type: "task",
+    title: "Strap-On Pegging Sequence",
+    description:
+      "Have him in presentation (cuffs optional). Give him exactly fifteen thrusts in three sets of five (slow, medium, deep) while he stays open and silent. Advance sets on your ‘next’ command.\n\nEnd with a full gratitude circuit about his ass. Any resistance adds five extra shallow thrusts while you tease him about how badly he needs this.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-r19", "sss-t09"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t15",
+    type: "task",
+    title: "Prostate Milking Tease",
+    description:
+      "Milk his prostate with fingers or a curved toy for exactly ninety seconds until he drips steadily (no full orgasm allowed). Any thrusting or begging resets the last thirty seconds.\n\nAt the end make him scoop every drop and swallow it while you call him your leaky little toy who only exists for your amusement.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-t12"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t16",
+    type: "task",
+    title: "Edge Deferral Practice",
+    description:
+      "With his bigger cock strapped on, command him to edge with exactly five slow strokes on ‘go’ and stop instantly on ‘halt’ — repeat four times over ninety seconds total. He must stay completely silent.\n\nFinish with him kneeling and renewing his denial oath while you smile at his aching frustration.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 12 },
+    prerequisites: ["sss-r08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t17",
+    type: "task",
+    title: "Double-Penetration Devotion Pose",
+    description:
+      "Make him hold a large plug in his ass while you use the strap-on in his mouth for sixty seconds, then switch holes. He must beg sweetly for each switch and thank you for ‘filling both his obedient holes.’\n\nNo hands allowed to adjust anything. Any dropping of toys earns a full restart.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 16 },
+    prerequisites: ["sss-t12", "sss-t13"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t18",
+    type: "task",
+    title: "Vibrator + Pegging Stillness Challenge",
+    description:
+      "Insert a large vibrating plug and peg him slowly for exactly ninety seconds. He must remain motionless and almost silent (only begging words allowed).\n\nAny thrust or loud moan adds thirty seconds while you laugh and tease him about how hard it is to behave when he’s so deliciously full.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-t12"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t19",
+    type: "task",
+    title: "Orifice-Switching Free-Use Drill",
+    description:
+      "Freely switch between his mouth and ass (and any other hole you like) for ninety seconds. He must instantly reposition and cheerfully offer the next hole with the phrase: ‘Please use this hole next, Mistress.’\n\nAny slow reaction earns a quick playful spank and a restart while you grin at how eager he is to be used.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-t12"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t20",
+    type: "task",
+    title: "Bound Presentation Endurance",
+    description:
+      "Put him in presentation and cuff wrists to ankles for exactly ninety seconds while you tease or use him lightly. He must stay perfectly steady and quiet.\n\nWhen released he thanks you sweetly. Any wiggling earns extra cuff time while you coo at your wriggly little fucktoy.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 12 },
+    prerequisites: ["sss-r19", "sss-t02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t21",
+    type: "task",
+    title: "Post-Session Toy Cleaning Line-Up",
+    description:
+      "Line up every toy used this session. On all fours, order him to clean each one thoroughly with his mouth in the exact order you point, then thank you after every single item for letting him service your tools.\n\nAny half-hearted cleaning earns a full restart of that toy while you watch and tease him about how much he secretly loves the taste.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 10 },
+    prerequisites: ["sss-t11", "sss-t12"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t22",
+    type: "task",
+    title: "Slow Cock Worship Display",
+    description:
+      "Order him to strap on the bigger cock while you recline with your vibrator. On your command he strokes ultra-slowly for exactly ninety seconds — each full stroke taking six to eight seconds. He must keep eye contact and a perfectly neutral face.\n\nAny precum gets scooped and licked on your ‘taste’ command. Speeding up earns twenty naked push-ups and a restart while you laugh at how badly he wants to cum.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Fucktoy Sex Slave": 12 },
+    prerequisites: ["sss-r09", "sss-r15"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t23",
+    type: "task",
+    title: "Deepthroat Showcase",
+    description:
+      "Hold your favorite large dildo at mouth height while you pleasure yourself. Make him kneel, hands behind back, and take it to the back of his throat — hold full depth for forty-five seconds, six times, with short breathing breaks.\n\nBig gagging without control earns five light face taps and a restart. Finish by kissing the tip and thanking you sweetly for the training.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-t22"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t23b",
+    type: "task",
+    title: "Throat Training Ladder",
+    description:
+      "Time to train that throat properly.\n\nUse the same toy for the whole ladder. He kneels (or lies with head supported), hands behind his back. You feed the toy to full depth and he holds it there for the required time, then gets a short recovery breath before the next step.\n\nThe ladder:\n• 10 seconds\n• 20 seconds\n• 30 seconds\n• 40 seconds (push it if he’s doing well; stop earlier if you prefer)\n\nFailure at any step (pulling off early, uncontrolled gagging that forces the toy out, or breaking position) restarts the entire ladder from the 10-second hold.\n\nKeep eye contact when possible. When he finishes the full ladder cleanly, make him kiss the tip and thank you for the training. You’ll love watching him work for every extra second.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 16 },
+    prerequisites: ["sss-t23"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t24",
+    type: "task",
+    title: "Inverted Deepthroat Challenge",
+    description:
+      "Have him lie with his head off the bed. While you vibe yourself inches from his face, slowly feed the thick dildo down his throat for ten full insertions, holding eight seconds at the deepest each time. Eyes open and locked on you when possible.\n\nHard gagging that forces early pull-out adds three extra insertions after a short timeout. End with a sweet thank-you for using his throat as your personal toy.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 16 },
+    prerequisites: ["sss-t23"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t25",
+    type: "task",
+    title: "Floor Dildo Ride Performance",
+    description:
+      "Suction a thick dildo to the floor. He straddles it facing you, lubes up, and rides for exactly ninety seconds at medium pace (two seconds down, one second hold, two seconds up) with hands on his head. Keep arched back and eye contact.\n\nHe may describe how full he feels only when you ask. Any pause longer than five seconds earns ice on his nipples for thirty seconds and extra time while you tease him mercilessly.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 14 },
+    prerequisites: ["sss-t22", "sss-t09"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t26",
+    type: "task",
+    title: "Double-Impaled Servitude Finale",
+    description:
+      "He rides a thick floor dildo (slow grinds only) while deepthroating a second one you control. You vibe yourself right in front of him for exactly ninety seconds total. No hands free — only hips and neck move.\n\nIf either toy slips he restarts the full ninety seconds plus five thigh taps per minute already done. Finish by presenting both cleaned toys and reciting: ‘Your slave’s holes performed for your pleasure, my Queen — thank you for watching me be your desperate fucktoy.’",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 18 },
+    prerequisites: ["sss-t24", "sss-t25", "sss-t14"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t27",
+    type: "task",
+    title: "Endurance Slave Capstone",
+    description:
+      "Combine bound + blindfolded presentation with a two-minute cycle: forty seconds oral, forty seconds bigger-cock thrusts (lubed), forty seconds gratitude circuits. He must hold through without showing any fatigue.\n\nAny tiredness earns twenty naked push-ups before continuing while you giggle at how hard your exhausted toy is still working just to make you smile.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 16 },
+    prerequisites: ["sss-r25", "sss-t20", "sss-t13"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "sss-t28",
+    type: "task",
+    title: "Fisting Surrender Finale",
+    description:
+      "Blindfold and bind him in presentation. Over exactly two minutes progressively work your gloved, lubed hand into his ass: thirty seconds with three fingers, thirty seconds with four, then sixty seconds of gentle fist holds and slow twists (to wrist on ‘deeper’).\n\nHe holds every position fifteen seconds without clenching or noise. When you finish he recites a triple gratitude circuit about being fully possessed. Incomplete acceptance means a playful restart of the finger phase while you encourage him with sweet, wicked laughter.\n\nThis is the big one. Take your time and enjoy every inch of the claim.",
+    category: "Fucktoy Sex Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Fucktoy Sex Slave": 1000 },
+    prerequisites: ["sss-r20", "sss-r25", "sss-t14"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+];

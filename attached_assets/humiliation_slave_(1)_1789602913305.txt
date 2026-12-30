@@ -1,0 +1,518 @@
+import { Item } from "@shared/schema";
+
+export const items: Item[] = [
+  // ── HUMILIATION SLAVE — RULES ──────────────────────────────────────────────
+
+  {
+    id: "hs-r01",
+    type: "rule",
+    title: "Nameless Boy",
+    description:
+      "Time to erase his old identity. Until you decide otherwise, his name is simply ‘Boy’.\n\nHe answers every single command with a sweet, eager ‘Yes, Goddess’ within three seconds. Hesitation or a slip earns a playful ball tap while you giggle and remind him that the man he used to be has completely disappeared.\n\nWatch how small and blushy he gets. It’s going to make you smile.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Humiliation Slave": 8 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-r02",
+    type: "rule",
+    title: "Eyes on the Floor",
+    description:
+      "Oh this one’s fun. Order him to keep his eyes lowered at all times — floor or your pretty feet only — unless you specifically say ‘Look at me, Boy’.\n\nAny sneaky peek gets a light face tap or forty-five seconds of corner time with his nose to the wall and hands on his head. Watch how small and obedient he looks. You’re going to enjoy this one.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Humiliation Slave": 8 },
+    prerequisites: ["hs-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-r03",
+    type: "rule",
+    title: "Lisp Boy",
+    description:
+      "Snap your fingers and tell him with a big grin: ‘New rule, Boy — from now on you speak with the cutest little lisp. Every s and th turns soft and silly.’\n\nMake him practice a sentence right away. If he forgets, give him three playful ball taps and make him repeat it properly.\n\nPractice sentences:\n‘Yeth Mithtreth, thith thilly little thithy boy loveth thpeaking like thith for you.’\n‘My soft little ballth belong to Mithtreth and I will thlap them for her whenever I forget my lispth.’\n\nKeep correcting him until the lisp is automatic. The sillier he sounds, the better.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 14 },
+    prerequisites: ["hs-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-r04",
+    type: "rule",
+    title: "Valley Girl Lisp",
+    description:
+      "You’ve successfully taught him to lisp. Why stop there?\n\nUpgrade it. Tell him: ‘New rule, Boy. Keep that cute little lisp, but now you’re adding a bubbly, high-pitched Valley Girl voice. Everything comes with a little like, totally, and oh my gawd.’\n\nMake him give you a greeting in the new voice on the spot. If he drops the lisp or slips out of character, five playful ball taps and he tries again until he can deliver it without breaking.\n\nPractice sentences:\n‘Oh my gawd, Mithtreth! I’m like, totally excited to see you, and thith lisp ith, like, actually thuper cute!’\n‘Like, oh my gawd, Mithtreth, thith ith totally my new voice now. I’m thticking with it becauthe it’th, like, thuper cute.’\n\nEnjoy your new squeaky little Valley Boy.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 16 },
+    prerequisites: ["hs-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-r05",
+    type: "rule",
+    title: "Wedgie Time",
+    description:
+      "On the command ‘Wedgie, Boy,’ he bends over immediately. Pull his underwear up nice and tight while he counts the seconds out loud in his lispy voice and thanks you for every tingly second.\n\nHold it for a playful thirty seconds. Enjoy how he squirms and blushes for you.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Humiliation Slave": 10 },
+    prerequisites: ["hs-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-r06",
+    type: "rule",
+    title: "Quick Costume Change",
+    description:
+      "When his boring clothes offend your eyes, snap your fingers and say ‘Change, Boy.’ He has exactly thirty seconds to put together a sexy, submissive outfit that he thinks will please you.\n\nOnce he’s done, make him stand still for your slow, amused inspection. If you approve, continue. If not, tell him to spank himself twice on each cheek and change back.\n\nThis one is pure visual entertainment. Keep the standards high.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-r07",
+    type: "rule",
+    title: "Plugged Boy",
+    description:
+      "From now on he stays plugged whenever he’s in humiliation mode. Pick any size you like, lube it up, and slide it in yourself while you tell him how cute his plugged ass looks.\n\nHe can’t remove it without your permission. Any whine or tight clench earns a fun wedgie while you remind him with a smile that his ass is yours to play with.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-r05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-r08",
+    type: "rule",
+    title: "Goddess Nectar",
+    description:
+      "Whenever you spit — on the floor, on your toes, anywhere — snap your fingers and say ‘Clean my nectar, Boy.’\n\nHe crawls over fast, licks every drop up with his silly lisp, and finishes with ‘Thank you for your nectar, Goddess.’ If he hesitates, leave a fresh shiny spit mark on his forehead as your cute little badge of shame until you decide to wipe it away.\n\nSo naughty and fun.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-r07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-r09",
+    type: "rule",
+    title: "Recording Fun",
+    description:
+      "You now have total permission to snap photos or record him anytime. Just say ‘Freeze, Boy’ and he must instantly lock into whatever silly or embarrassing pose you want.\n\nIf he ever complains about deleting anything, loop the clip while he kneels quietly with hands behind his head for forty-five seconds. Keep every cute moment — they’re all yours to enjoy later.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 14 },
+    prerequisites: ["hs-r08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-r10",
+    type: "rule",
+    title: "Rim Time",
+    description:
+      "When you purr ‘Rim me, Boy,’ he crawls behind you, spreads your cheeks, and gives your asshole two full minutes of eager, nonstop tongue.\n\nAny pause gets a light face tap and a full restart while you moan softly and tell him how lucky he is to worship you like this. Feel how powerful and wet this makes you.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-r09"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-r11",
+    type: "rule",
+    title: "Cum Cleanup",
+    description:
+      "He leaks like a faucet, so keep things tidy. Roll a condom onto his cock and make him wear it until he eventually cums (even if it’s not during this game).\n\nThe second you let him cum, make him suck every drop out of the condom while looking up at you and thanking you sweetly for letting him keep his messes nice and tidy. Watch his face while he does it… delicious, isn’t it?",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-r10"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── HUMILIATION SLAVE — TASKS ──────────────────────────────────────────────
+
+  {
+    id: "hs-t01",
+    type: "task",
+    title: "The Nameless Introduction (Secret)",
+    description:
+      "I wanted to keep this one secret from your new slave boy — watching them try to figure things out is half the fun.\n\nTell him to guess how to start his journey as your humiliation slave. He gets five guesses. The correct answer is kissing your feet.\n\nIf he guesses wrong five times, make him slap his balls while he kisses your feet and don’t stop until you think he’s learned. Enjoy the scramble.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Humiliation Slave": 10 },
+    prerequisites: ["hs-r01"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t02",
+    type: "task",
+    title: "Write Yourself a Reminder",
+    description:
+      "Have you ever wondered what your hubby would look like with a little more ink?\n\nTell him to fetch a washable marker and one or two dice. Roll to determine where you will write/draw, then roll again to determine what you write/draw.\n\nWhere:\n1. Forehead\n2. Above ass (tramp stamp)\n3. Inside left thigh\n4. Inside right thigh\n5. Left bicep\n6. Right bicep\n7. Lower abdomen (just above his cock)\n8. Chest (over the heart)\n9. Lower back\n10. Inner left wrist\n11. Inner right forearm\n12. Left or right butt cheek\n\nWhat:\n1. ‘Little dick <3’\n2. ‘Fuck me’ with big hearts\n3. Drawing of a giant cock and balls cumming\n4. ‘Mommy’s good boy’\n5. Big red lipstick kiss marks\n6. ‘Mommy’s toy’\n7. ‘Fuck my ass’\n8. Heart-shaped lock with ‘Owned’ inside\n9. ‘Spank here’ with a target\n10. Cute paw print + ‘Mommy’s pet’\n11. Drawing of a small chastity cage\n12. ‘Property of Mommy’ in elegant script\n\nContinue until you have marked at least six unique locations. You may keep going until every spot is inked if you prefer. This is pure visual ownership. Enjoy the gallery.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t03",
+    type: "task",
+    title: "The Goddess Praise Recital",
+    description:
+      "With both speech rules active, drop him to his knees and give him thirty seconds to invent ten glowing compliments about you as his Goddess.\n\nHe must recite the full list in his complete lisp + Valley Girl voice while you deliver random firm ball slaps. Any drop in lisp, tone, stutter, or enthusiasm restarts the entire recital with fresh slaps until he performs it flawlessly.\n\nKeep the standards high. The sillier and more desperate he sounds, the better.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 14 },
+    prerequisites: ["hs-r03", "hs-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t04",
+    type: "task",
+    title: "The Humiliating Outfit Inspection",
+    description:
+      "Snap your fingers and command ‘Change, Boy.’ He has exactly thirty seconds to throw together the most humiliating outfit possible from whatever is available.\n\nOnce dressed, make him stand perfectly still for a two-minute inspection while you mock every detail. Any fidgeting earns an immediate painful wedgie as you continue your critique.\n\nThis is pure visual entertainment. Be thorough.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-r06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t05",
+    type: "task",
+    title: "The Spit Devotion Sequence",
+    description:
+      "Spit on five different spots around the room over the next two minutes.\n\nMake him crawl quickly between them, licking each one clean while saying ‘Thank you for your nectar, Goddess.’ Finish by delivering a final spit directly onto his forehead and make him wear it as a visible badge of obedience.\n\nWatch how fast he scrambles. This one is pure fun.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-r08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t06",
+    type: "task",
+    title: "The Ruler Ritual",
+    description:
+      "Command ‘Audit time, Boy’ and make him bring you a measuring tape and a permanent marker.\n\nHe has fifteen seconds to get hard before you measure.\n\n• 8+ inches: What a stud — he may remove two rules of his choice.\n• 7–8 inches: Very impressive — he may remove one rule.\n• 6–7 inches: Slightly above average. No reward.\n• 5–6 inches: Below average. Write ‘little dickie’ above his cock in permanent marker.\n• 4–5 inches: Pathetic. Write ‘shrimp dick’ above his cock and give him ten ball slaps.\n• Less than 4 inches: OMG. Write ‘<95%’ in bold letters above his little peanut. Tell him to slap himself hard in the balls at least twenty times, adding two extra for every slap that wasn’t hard enough.\n\nThis one never gets old. Enjoy the results.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 14 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t07",
+    type: "task",
+    title: "The Wedgie Endurance Test (Secret)",
+    description:
+      "We don’t want him to know what’s coming. Ask if he’s okay if his underwear accidentally tears. If he says no, let him change into a fresh pair first.\n\nTell him to bend over (not looking at the screen), then deliver four progressively harder wedgies.\n\nOn the last one, either tear the underwear or pull it all the way over his forehead for a proper atomic wedgie. He can buy more later. Enjoy the show.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-r05"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t08",
+    type: "task",
+    title: "The Evidence Collection Session",
+    description:
+      "Pull out your phone. We’re capturing three key photos.\n\n1. Have him deepthroat your largest dildo until his eyes are nice and red, then photograph him with his face pressed against it.\n2. Make him kneel and kiss your feet, then photograph his face with his tongue out.\n3. Put his head in the toilet and photograph him with the lid down.\n\nKeep the evidence. It’s all yours.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 14 },
+    prerequisites: ["hs-r09"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t09",
+    type: "task",
+    title: "The Rim Devotion Ritual",
+    description:
+      "From now on, whenever you say ‘Rim me, Boy,’ he gets his face between your cheeks and licks your asshole with nonstop active tongue for two full minutes.\n\nEvery pause or lazy movement earns a sharp face slap and forces the timer to restart from zero. Make him earn every second.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-r10"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t10",
+    type: "task",
+    title: "The Golden Shower Acceptance",
+    description:
+      "Lead him to the tub or floor and announce ‘Shower time, Boy.’\n\nDeliver your full golden shower while he stays perfectly still. Afterward make him clean every trace with his tongue and thank you for the privilege.\n\nThis is pure ownership. Enjoy the power.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 14 },
+    prerequisites: ["hs-r10"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t11",
+    type: "task",
+    title: "The Floor Scavenger",
+    description:
+      "Crush a piece of food thoroughly under your bare foot.\n\nOrder him to eat every bit off the floor using only his mouth, then lick your sole and toes completely clean while thanking you for feeding him like the creature he has become.\n\nWatch how low he’ll go for you.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-r08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t12",
+    type: "task",
+    title: "The Body Marking Ritual",
+    description:
+      "Command him to fetch bright red lipstick within ten seconds.\n\nHe must coat both nipples, the apples of his cheeks, and the head of his cock in under thirty seconds total, then stand for ninety seconds of inspection. Any smear earns fresh lipstick plus an extra-hard wedgie.\n\nThis is pure visual degradation. Admire your work.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-r06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t13",
+    type: "task",
+    title: "Slave Needs Help Eating",
+    description:
+      "Your dumb little slave could use more of your help with eating. Let’s find out if he prefers his food pre-treated by his gorgeous Goddess.\n\nPick something you don’t mind eating. Chew it up and spit it into his mouth. He stays on hands and knees the entire time and may not use his hands. The task is done only when he has eaten everything you provide — including anything that falls on the floor.\n\nThis one is pure power. Enjoy every messy second.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 14 },
+    prerequisites: ["hs-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t14",
+    type: "task",
+    title: "The Desperate Wetting Command",
+    description:
+      "Make him drink three full large glasses of water in front of you.\n\nWhen he is visibly desperate, command ‘Release, Boy’ and watch him wet himself completely while you observe. No hiding. No rushing to the bathroom.\n\nThis is pure exposure. Stay and watch.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 14 },
+    prerequisites: ["hs-t10"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t15",
+    type: "task",
+    title: "Maid to Have a Game Over? (Secret)",
+    description:
+      "Here’s your chance to take a break until the next playthrough if you want it.\n\nTell your husband to beg you to keep making him your slave. If he begs well enough, he may flip a coin. Correct guess = continue playing.\n\nIf he doesn’t beg well enough or guesses wrong, the game ends now. Dress him in a maid outfit and he must serve as your maid for the rest of the day — cleaning and servicing every whim.\n\nThe outcome is entirely in your hands (and his begging).",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-t14"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t16",
+    type: "task",
+    title: "The Foot Licking Cleansing",
+    description:
+      "Sit back and extend both feet toward him.\n\nHe must lick each foot from heel to toe, including between every toe, for two full minutes per foot. He swallows anything he finds and thanks you for allowing him to clean you.\n\nSlow, thorough, and deeply submissive. Don’t rush him.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-t11"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t17",
+    type: "task",
+    title: "The Triple Humiliation Video",
+    description:
+      "Record a short video that includes one hard wedgie, one full SPH audit, and one ridiculous costume pose.\n\nAfterward make him kneel at your feet and watch the entire clip while verbally admitting how pathetic each moment makes him look.\n\nKeep the video. It’s evidence of how far he’s come.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 14 },
+    prerequisites: ["hs-r09", "hs-t08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t18",
+    type: "task",
+    title: "The Ultimate Display Chain",
+    description:
+      "Combine his fresh body lipstick markings, the most humiliating outfit he assembled, and one of his invented shame poses.\n\nMake him stand completely exposed for two minutes while you slowly turn him and admire the full picture of his on-the-spot degradation.\n\nThis is the full visual package. Take your time.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 14 },
+    prerequisites: ["hs-t12", "hs-t04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t19",
+    type: "task",
+    title: "The Full Ingestion Gauntlet",
+    description:
+      "Create one continuous sequence with no breaks: he must lick up five of your spits, eat crushed food from the floor, thoroughly clean both your feet, and finish with two full minutes of rimming — all without hesitation while you supervise.\n\nThis is the endurance humiliation test. Keep him moving.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 16 },
+    prerequisites: ["hs-t05", "hs-t11", "hs-t16", "hs-t09"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t20",
+    type: "task",
+    title: "The Ultimate Golden Finale",
+    description:
+      "Put him in his most degraded state — freshly marked with lipstick, wearing his thrown-together outfit, and already wet if possible.\n\nDeliver a full golden shower while he simultaneously licks one of your feet or rims you. Afterward he must clean every remaining drop with his tongue and declare himself fully transformed into your nameless Boy.\n\nThis is the big closing act. Enjoy every second of the transformation.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 18 },
+    prerequisites: ["hs-t10", "hs-t14", "hs-t17", "hs-t18", "hs-t19"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t21",
+    type: "task",
+    title: "The Plugged Boy Upgrade",
+    description:
+      "Tell him it’s time to upgrade his plug.\n\nRemove the current buttplug and replace it with the next larger size while he bends over. Once it’s fully seated, give him a firm lifting wedgie to pull his underwear tight and ‘secure’ the plug deep inside him. Make him thank you for stretching his ass for your amusement.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-r07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t22",
+    type: "task",
+    title: "The Rapid Plug Pounding",
+    description:
+      "Order him to bend over and present his plugged ass.\n\nGrab the base of the buttplug and rapidly pull it in and out at least ten times in under twenty seconds. Make him count each thrust aloud in his lisping voice. Any pause or failure to count properly restarts the full set while you laugh at how his ass clenches for you.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 12 },
+    prerequisites: ["hs-t21"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "hs-t23",
+    type: "task",
+    title: "The Ass Stretching Replacement",
+    description:
+      "Remove the buttplug completely and set it aside.\n\nUse your fingers to stretch his ass open for ninety seconds. Really open him up. Then slide the plug back in and immediately secure it with a strong lifting wedgie that pulls his underwear high and tight. Make him thank you for training his ass to stay ready for you.",
+    category: "Humiliation Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Humiliation Slave": 14 },
+    prerequisites: ["hs-t22"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+];

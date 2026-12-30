@@ -1,0 +1,397 @@
+import { Item } from "@shared/schema";
+
+export const items: Item[] = [
+  // ── MAN-DOLL SLAVE — RULES ─────────────────────────────────────────────────
+
+  {
+    id: "md-r01",
+    type: "rule",
+    title: "Tip-Toe Doll Posture",
+    description:
+      "If he’s going to be a proper man-doll, those flat human feet have to go.\n\nWhenever he’s standing or walking near you he stays balanced on tip-toes — no exceptions. Every time the heels sneak down, snap your fingers and laugh: “Heels up, doll!” Make him pop straight back onto his toes, slap both hands on his hips in perfect doll pose, and recite in a flat, brainless voice: “This man-doll maintains perfect display posture for his Wifey.”\n\nWatch him wobble and strain. Feel free to tell him his ass looks fantastic like that. Ten seconds per correction, as many times as you want. It’s honestly adorable how hard he has to work just to stand for you.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Man-Doll Slave": 10 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-r02",
+    type: "rule",
+    title: "Tight Waist Training",
+    description:
+      "Every doll needs that perfect hourglass squeeze.\n\nLace him into the tightest corset or waist cincher you have (at least three inches smaller). Pull the laces yourself while teasing him about how pretty he’s going to look. Once it’s locked on, order him to stand straight. If he even whimpers, yank it tighter and make him do sixty seconds of shallow-breath doll pose on tip-toes: hands on hips, reciting flatly “This man-doll accepts all shaping for his Wifey.”\n\nLaugh at how tiny his waist looks and how funny his little breaths are. Pure entertainment.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 12 },
+    prerequisites: ["md-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-r03",
+    type: "rule",
+    title: "Heavy Breast Burden",
+    description:
+      "Real dolls carry their tits with pride — time for him to understand the weight.\n\nMake him wear a bra filled with the heaviest inserts or water balloons you can find. Adjust the straps nice and tight while you smirk. If he slouches or tries to adjust his new chest, command “Presentation pose, doll!” Force him to stand rigid on tip-toes for sixty seconds, hands cupping the fake breasts, reciting in a flat voice: “Beauty is pain, but I love it.”\n\nEnjoy the bounce and the strain. He’s carrying them for you now.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 12 },
+    prerequisites: ["md-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-r04",
+    type: "rule",
+    title: "Flawless Nail Rule",
+    description:
+      "Dolls must have pretty, perfect hands at all times.\n\nPaint his nails with a glossy, feminine polish while he kneels perfectly still. Mock him about how long women wait for their nails to dry. For the rest of the session he must move delicately. Any chip or smudge and you order ninety seconds of rigid tip-toe display pose while he repeats flatly: “This man-doll keeps its pretty hands perfect for Wifey.”\n\nLaugh every time he has to do delicate little tasks with those shiny nails — it never gets old.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Man-Doll Slave": 10 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-r05",
+    type: "rule",
+    title: "No-Pockets Handbag Rule",
+    description:
+      "A proper man-doll never has pockets — only cute accessories.\n\nMake him carry one of your handbags on his arm or shoulder for the entire session. Fill it with whatever little things you want him holding. Every time he sets it down without permission, snap your fingers and laugh: “Bag up, doll!” Force him into thirty-second tip-toe doll pose while he says flatly: “This man-doll holds Wifey’s bag like the accessory he is.”\n\nTease him about how cute and ridiculous he looks prancing around with a purse. Bonus points if you make him fetch things from it for you.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 12 },
+    prerequisites: ["md-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-r06",
+    type: "rule",
+    title: "Internal Monthly Training",
+    description:
+      "Every girl has to deal with monthly maintenance — now your man-doll gets the full experience.\n\nInsert a tampon-style anal plug (or a small tampon if you’re feeling extra wicked) into him yourself. Tell him this is his “period training” so he can appreciate what women go through. The plug stays in until you say otherwise.\n\nEvery ten minutes (or whenever you want a laugh), command “Doll pose, now!” Make him drop, rock gently for forty-five seconds on all fours, and recite flatly: “This man-doll accepts all internal training for Wifey.” Giggle at his embarrassed face and little grunts — pure comedy gold.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 14 },
+    prerequisites: ["md-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-r07",
+    type: "rule",
+    title: "Smooth Front Display",
+    description:
+      "A doll’s front is supposed to be smooth and neat.\n\nIf he isn’t already locked, cage his little cock in the smallest cage you own (as close to smooth and flat as possible) and place the key in his handbag. Then decorate that caged nub with ribbons, bows, glitter, pink tape, tiny bells — whatever makes it look the most fashionable.\n\nHe may not touch the key without your permission. Every time you notice the decorations, feel free to give them a little tug or jingle and remind him how pretty his useless little thing looks now.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 14 },
+    prerequisites: ["md-r05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-r08",
+    type: "rule",
+    title: "Instant Tongue Service",
+    description:
+      "Dolls exist to serve instantly and without emotion — and you deserve that level of obedience.\n\nWhenever you spread your legs or snap your fingers twice, he drops instantly to his knees in perfect doll pose — hands behind back, tongue sticking straight out, blank stare forward. He waits silently until you allow him to move. He may only speak in his flat, brainless doll voice: “Doll mode activated. May this man-doll serve Wifey with its tongue?”\n\nIf he breaks character or shows excitement, punish him with sixty seconds of cruel edging on his decorated cage while you enjoy yourself without letting him cum. Use that eager blank face for as long as you like — he’s just your toy now.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Man-Doll Slave": 12 },
+    prerequisites: ["md-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── MAN-DOLL SLAVE — TASKS ─────────────────────────────────────────────────
+
+  {
+    id: "md-t01",
+    type: "task",
+    title: "Panties Inspection",
+    description:
+      "Dolls don’t get boring boy underwear — they wear cute, smooth panties for their Wife’s amusement.\n\nSnap your fingers and order him to drop his outer layers immediately. Make him stand on tip-toes in perfect doll pose, hands on hips, blank face, while you inspect his pretty panties. Force him to hold the pose for sixty seconds and recite in a flat, brainless voice: “This man-doll’s panties are for Wifey’s amusement.”\n\nLaugh at how silly he looks and tell him to wiggle his hips a little so you can enjoy the view. Any hesitation doubles the display time.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "easy",
+    points: { "Man-Doll Slave": 8 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t02",
+    type: "task",
+    title: "Quick Doll Outfit Pick",
+    description:
+      "Making him choose his own doll clothes is half the fun — watching him squirm over what will look most ridiculous on him.\n\nGive him ninety seconds to pick one outfit from the closet that he thinks will be good for his new doll persona. He must present it while standing on tip-toes in doll pose and say flatly: “This man-doll chose this outfit to look properly neutral and controllable for Wifey.”\n\nIf you don’t like it, make him strip, put everything back, and try again. If he fails to please you three times in a row, he must spank himself continually while you find him an outfit yourself.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Man-Doll Slave": 10 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t03",
+    type: "task",
+    title: "Blush Circle Rush",
+    description:
+      "Dolls need cute, glowing, perfectly round rosy cheeks — and making him frantically paint those bright circles while you watch is hilarious.\n\nHand him some blush (or lipstick) and set a strict timer for exactly ninety seconds. Snap your fingers and order him sharply:\n\n“Doll, you have ninety seconds to give yourself perfect doll blush circles. Heavy, bright pink or red blush slammed straight onto the apples of your cheeks in big, round, obvious circles — no blending, no subtlety, just big plastic doll blush stamps. Make them bright and sharp. Go!”\n\nThe moment the timer beeps, snap your fingers and command him into rigid display pose — hands locked behind his head, chest pushed out, locked cock thrust forward.\n\nGrade the quality of his cheek-job:\n• A+ (Perfect Plastic Doll) — Two big, bright, perfectly round and even blush circles with sharp edges. Reward: one condescending little pat on each glowing cheek and he may remove one current rule.\n• B (Passable Toy) — Visible and round but slightly uneven. Make him hold the rigid pose for another thirty seconds while you take a photo.\n• C (Sloppy Man-Doll) — Patchy, streaky or too faint. You repaint the blush yourself with the heaviest, brightest, most exaggerated circles you want. Add lipstick as extra punishment.\n• D/F (Plastic Failure) — Barely any blush or he didn’t finish in time. Write “BAD DOLL” in thick black eyeliner across his forehead, then make him repeat the entire rush immediately.\n\nEnjoy every panicked second. His silly plastic doll cheeks belong to you now.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 14 },
+    prerequisites: ["md-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t04",
+    type: "task",
+    title: "Horny Man-Doll Ride",
+    description:
+      "Smile down at him and say in a sweet, mocking voice: “Awww, look at my horny little man-doll… so stiff and needy already.”\n\nCommand him to lie flat on his back, arms at his sides, legs straight, and freeze like a plastic sex doll on display. Straddle his waist, press your warm, wet pussy against his bare stomach and slowly grind while you tease him: “This is what man-dolls are for, Boy. Just a warm, silent toy for me to use however I want.”\n\nGrab your favorite dildo, slap it down firmly on his chest, and order him to hold it perfectly upright and motionless with both hands like a built-in toy holder. Then ride that dildo hard and loud right above his face for exactly ninety seconds. Moan, bounce, and talk dirty about how much better the dildo feels than a boring real husband. Laugh at his desperate frozen face the entire time.\n\nHe is strictly forbidden from moving any muscle, speaking, moaning, or even blinking without your permission — he must stay a completely lifeless man-doll. If he twitches, speaks, or lets the dildo wobble even slightly: immediately give him ten sharp ball slaps and make him restart the full ninety seconds from the beginning.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Man-Doll Slave": 14 },
+    prerequisites: ["md-t02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t05",
+    type: "task",
+    title: "Provocative Pose Show",
+    description:
+      "Dolls are made to be displayed in sexy, embarrassing ways — and you get to direct the show.\n\nTell him to pose like a doll with his arms and legs stiff while you find him a good doll outfit. Dress your new man-doll in items that remind you of girls’ dolls. Then make him hold five quick provocative poses exactly as you direct (thirty seconds total). Keep him on tip-toes with a blank doll face.\n\nIf anything looks off, physically move his limbs yourself while giggling and say “Hold it right there, toy.” End with him reciting flatly: “I love being a doll.”",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 12 },
+    prerequisites: ["md-t04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t06",
+    type: "task",
+    title: "Tampon Pull-String Doll",
+    description:
+      "Every proper man-doll needs a pull-string for silly phrases — and a tampon string hanging out of his ass is the perfect ridiculous version.\n\nHand him a tampon (still in its wrapper) and order him sharply:\n\n“Doll, drop your pants, get on tip-toes, and insert this tampon into your ass right now while I watch. Push it in deep enough that only the string hangs out like a proper pull-string.”\n\nHe has exactly sixty seconds to get it in properly. Once it’s inside, make him snap into rigid doll pose — hands behind his head, chest out, pants down, cock on full display, feet together.\n\nNow give the string a gentle tug and command him to speak in a flat, robotic doll voice every time you pull:\n• Pull once: “This man-doll LOOOOVES his Wifey.”\n• Pull twice: “This man-doll wants to please his Wifey.”\n• Pull three times: “Thank you for giving this man-doll his period, Wifey.”\n• Yank 4+ times: “Thank-you” after each tug.\n\nIf he hesitates, drops out of pose, or doesn’t use the exact doll voice, immediately give him ten firm ball slaps.\n\nEnjoy watching your ridiculous pull-string man-doll twitch and recite stupid phrases every time you tug. Congratulations on making your doll more complete.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 14 },
+    prerequisites: ["md-r06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t07",
+    type: "task",
+    title: "Plugged Ball Slaps",
+    description:
+      "With that tampon stretching him, it’s time to add a little pain for your entertainment.\n\nWhile he stays plugged and on tip-toes in doll pose, firmly hold his balls yourself and order him to deliver eight hard, controlled slaps to them. He must keep a completely blank face and stay unmoving while you play with your doll.\n\nEvery time he flinches, moves, or makes noise, add two hard slaps as punishment. Keep that plastic expression perfect.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 12 },
+    prerequisites: ["md-t06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t08",
+    type: "task",
+    title: "Handbag Fetch Drill",
+    description:
+      "Dolls exist to carry pretty accessories and fetch things delicately.\n\nMake him hold his handbag on his arm. Call out four or five small items one by one. He must retrieve each one using slow, delicate, mechanical movements within fifteen seconds per item.\n\nIf he fumbles, snap your fingers and make him drop into rigid doll pose for thirty seconds while he reorganizes the bag in silence. Tease him about how cute he looks playing purse-boy for you.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Man-Doll Slave": 10 },
+    prerequisites: ["md-r05"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t09",
+    type: "task",
+    title: "Cinched Chore Burst",
+    description:
+      "Watching a tightly-cinched husband try to do normal chores is comedy gold.\n\nWith his waist fully cinched, order him to complete a quick sixty-second household chore (pick up five items, wipe a surface, etc.) while staying on tip-toes in perfect doll posture. Every twenty seconds make him freeze and recite flatly: “This man-doll accepts restricted movement for Wifey.”\n\nIf he gasps or breaks form, tighten the corset one notch and make him hold arms-up display pose for thirty seconds while you laugh.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Man-Doll Slave": 12 },
+    prerequisites: ["md-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t10",
+    type: "task",
+    title: "Tip-Toe Catwalk",
+    description:
+      "Time for your personal doll runway show.\n\nMake him walk back and forth across the room on strict tip-toes for ninety seconds, keeping perfect doll posture and blank expression. Every thirty seconds stop him for a deep mechanical curtsy while he says flatly: “This man-doll walks gracefully for Wifey.”\n\nAdd ankle weights if he wobbles. Sit back and enjoy how ridiculous and sexy his strained ass looks for you.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 12 },
+    prerequisites: ["md-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t11",
+    type: "task",
+    title: "Glossy Nail Touch-Up",
+    description:
+      "Pretty hands are non-negotiable for a good doll.\n\nOrder him to carefully apply one fresh coat of glossy polish to his nails while kneeling on tip-toes. He must blow on them with slow mechanical breaths. When done, make him do three slow, precise curtsies in rigid doll pose while reciting flatly: “This man-doll’s hands stay flawless for Wifey.”\n\nAny smudge = immediate restart and thirty seconds of extra pose time for your amusement.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "easy",
+    points: { "Man-Doll Slave": 8 },
+    prerequisites: ["md-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t12",
+    type: "task",
+    title: "Mini Doll Gauntlet",
+    description:
+      "Run him through a quick, fun doll calibration round.\n\nIn two minutes total: thirty seconds quick face touch-up, thirty seconds handbag fetch, thirty seconds cinched chore burst, thirty seconds provocative pose. He must stay blank and mechanical the whole time.\n\nAny mistake and you reposition his limbs yourself while giggling and make him repeat that segment. End with him saying flatly: “This man-doll passed calibration for Wifey.” Perfect for keeping him on his toes.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 14 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t13",
+    type: "task",
+    title: "Mechanical Doll Dance",
+    description:
+      "Dolls don’t dance like people — they move like wind-up toys for your entertainment.\n\nPick a simple silly dance move or pose sequence and make him perform it on tip-toes for sixty seconds with slow, mechanical movements and zero emotion. You may correct his positioning up to twice by physically moving his arms or hips.\n\nOn the third correction, make him repeat the whole thing while staying perfectly blank. Laugh at how awkward and hot your living doll looks.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Man-Doll Slave": 10 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t14",
+    type: "task",
+    title: "Blank Tongue Worship",
+    description:
+      "Your doll’s mouth is just a tool — no emotion, just perfect service.\n\nDressed in his doll outfit, order him to drop between your legs in rigid pose, tongue out. Make him deliver slow, mechanical oral worship for ninety seconds while keeping a completely blank face. Every thirty seconds he must pause, make blank eye contact, and say flatly: “This man-doll exists only to serve Wifey with its mouth.”\n\nUse him exactly how you like — he doesn’t get to enjoy it.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Man-Doll Slave": 12 },
+    prerequisites: ["md-r08"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t15",
+    type: "task",
+    title: "Plugged Strap-On Ride",
+    description:
+      "Watch your plugged doll ride for your pleasure like the toy he is.\n\nWith the plug still inside, make him mount your strap-on or favorite dildo while staying balanced on tip-toes, hands rigidly on his fake breasts, blank doll expression. Let him ride for ninety seconds while you lie back and enjoy the view.\n\nHe must keep perfect posture and flat voice: “This man-doll rides for Wifey’s pleasure.” You cum first — he stays denied and ridiculous.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 14 },
+    prerequisites: ["md-t06", "md-t14"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t16",
+    type: "task",
+    title: "Edge & Beg Drill",
+    description:
+      "Dolls don’t get to cum — they only get to edge their Wife until she’s shaking with laughter and pleasure.\n\nOrder your plugged and decorated husband to kneel between your legs on strict tip-toes, blank doll face, hands rigidly behind his back. For the next ninety seconds make him use only his tongue and soft mechanical kisses to edge you right to the brink — no hands, no enthusiasm, just cold, perfect doll service.\n\nEvery thirty seconds he must pause, stare blankly into your eyes, and recite flatly: “This man-doll exists only to build Wifey’s pleasure.” If he shows even a hint of real excitement or breaks posture, laugh and slap his decorated cage twice while you take over and edge yourself right in front of his motionless face.\n\nRepeat as many rounds as you like — his desperation is your favorite show.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 14 },
+    prerequisites: ["md-t14"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t17",
+    type: "task",
+    title: "Ruined Offering",
+    description:
+      "After all that teasing, a doll only earns a ruined release if it keeps serving like the brainless toy it is.\n\nOnce you’ve cum at least twice, tell him he may have a ruined orgasm — but only while his face stays buried between your thighs delivering gentle, mechanical tongue service. Give him exactly sixty seconds.\n\nThe moment he starts to cum he must keep licking without stopping and say in his flat, emotionless doll voice: “This man-doll thanks Wifey for permitting a ruined release while still serving.” If he has a full orgasm or spills anywhere except onto his own fake tits, lock him back up immediately and add twenty-four hours to his chastity sentence while you laugh and point at the mess.\n\nWatch how pathetic his “pleasure” looks when it’s completely controlled by you.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 16 },
+    prerequisites: ["md-r07", "md-t16"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "md-t18",
+    type: "task",
+    title: "Full Doll Service Gauntlet",
+    description:
+      "Time to run your personal living doll through the ultimate Wife-pleasure gauntlet — because nothing is hotter than watching him break while staying perfectly blank.\n\nIn one three-minute burst make him perform:\n• 60 seconds of blank mechanical oral worship\n• 60 seconds riding your strap-on while plugged and on tip-toes with hands cupping his heavy fake breasts\n• 60 seconds using a vibrator on you while you idly toy with his decorated cage\n\nHe must keep perfect rigid doll posture and flat voice the entire time, repeating every thirty seconds: “This man-doll’s entire body exists only for Wifey’s pleasure.”\n\nYou stay in total control — adjust his limbs, laugh at his wobbles, slap his cage, or tighten his corset whenever you feel like it. If he breaks character even once, restart the whole gauntlet while you sit back, touch yourself, and enjoy the show.\n\nEnd by making him kiss your feet and thank you for using him like the silly, over-accessorized toy he was born to be.\n\nThis is the big one. Enjoy every second of your fully calibrated man-doll.",
+    category: "Man-Doll Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Man-Doll Slave": 1000 },
+    prerequisites: ["md-t15", "md-t16"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+];

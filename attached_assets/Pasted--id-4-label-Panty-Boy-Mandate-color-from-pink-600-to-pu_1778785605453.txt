@@ -1,0 +1,14 @@
+{
+  id: 4,
+  label: "Panty Boy Mandate",
+  color: "from-pink-600 to-purple-950",
+  glow: "shadow-[0_0_40px_rgba(236,72,153,0.6)]",
+  border: "border-pink-500/70",
+  hoverGlow: "hover:shadow-[0_0_60px_rgba(236,72,153,0.9)]",
+  previewBg: "bg-purple-950/60 border-pink-500/30",
+  icon: <Gem className="w-6 h-6" />,
+  hostVoice: `Mmm, listen up you delicious little power couple. Accept this and your husband becomes our full-time panty boy for the next three weeks minimum. No boxers, no exceptions — only your used, dirty panties every single day. The pair you wore yesterday goes straight on him the next morning, still warm and marked with you. Imagine how much less laundry you will need... so tell him to be a good boy and enjoy your scent.`,
+  rewardTeaser: `Imagine this: Every evening he’s on his knees hand-washing the panties he spent all day soaking in. You sit back with a glass of wine, watching him carefully scrub your scent and his mess out of the delicate lace while still wearing the current pair. Then — *snap snap snap* — your favorite new power move. He has sixty seconds to rip everything off except those humiliating panties and drop at your feet. You get on-demand, perfectly obedient foot worship exactly how you like it: deep pressure on the arches, slow tongue work between the toes, whatever your mood demands. One lazy second too slow? You smile, extend the sentence, and watch his face flush with humiliated defeat. Three weeks of constant ownership, instant foot service on demand, and a perfectly trained laundry boy who’s literally wrapped in your dirty panties. This is the luxury of total control, baby.`,
+  reward: "3-week minimum 'Wife's Dirty Panties Only' rule + On-Demand Foot Worship & Hand Laundry Service",
+  modifierNote: "He may only wear your previously worn, unwashed panties (chosen by you daily). After each day’s wear, he must hand-wash and air-dry them. Triple finger-snap forces him to strip to just the panties and begin massaging your feet within 60 seconds or add 3 weeks to the total sentence (extendable indefinitely at your discretion)."
+}

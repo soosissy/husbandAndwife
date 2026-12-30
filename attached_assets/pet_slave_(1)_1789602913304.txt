@@ -1,0 +1,502 @@
+import { Item } from "@shared/schema";
+
+export const items: Item[] = [
+  // ── PET SLAVE — RULES ──────────────────────────────────────────────────────
+
+  {
+    id: "ps-r01",
+    type: "rule",
+    title: "Four-Limb Only Movement",
+    description:
+      "One of the best parts about having a pet is that you don’t have to explain everything in detail.\n\nFor this entire category, {husband_name} may not look at the tasks themselves. You only give him commands of one or two words — his little puppy brain will just have to figure it out.\n\n{next_page}\n\nOh, look at your eager husband… time to take away those silly human legs and remind him who owns his body. For the rest of the session he stays strictly on hands and knees. If he dares try to stand, grab the back of his neck, push him right back down, and purr: ‘Down, pet.’\n\nSmile while you watch that little cock twitch against the floor from his first taste of being your pet.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pet Slave": 12 },
+    prerequisites: [],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-r02",
+    type: "rule",
+    title: "Puppy Identity Lock",
+    description:
+      "One of the nicest things about puppies is that you get to name them. Roll a die (or choose) and give your pet a new name:\n\n1. Daisy\n2. Biscuit\n3. Fifi\n4. Peanut\n5. Princess Buttercup\n6. Nibbles\n\nFor the rest of the session, if either of you forgets to use the new name, immediately spank the puppy three times while repeating the name each time. Helps the lesson stick.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pet Slave": 10 },
+    prerequisites: ["ps-r01"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-r03",
+    type: "rule",
+    title: "Permanent Collar & Leash",
+    description:
+      "This one always gets me going… Lock a thick collar snug around his throat and clip the leash on. The collar stays for the rest of the game.\n\nTo show he’s thankful, make him sit pretty — kneeling, paws up, tongue out — until you’re satisfied with how he looks.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pet Slave": 12 },
+    prerequisites: ["ps-r02"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-r04",
+    type: "rule",
+    title: "A Slobbery Drooly Puppy",
+    description:
+      "Tell your sweet little pet he’s officially your drooly puppy from this moment on.\n\nOpen his mouth, push a ball gag in, and buckle it tight so he can’t spit it out. Watch the drool start building immediately.\n\nPlace a shallow bowl under his chin and point: “Drool bowl.” Help him get started by adding three globs of your own spit into his mouth (he may not swallow).\n\nIf any drool misses the bowl, tilt his head back, pour the contents back into his mouth, and remind him again: “Drool bowl.” Making a mess is not tolerated.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 14 },
+    prerequisites: ["ps-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-r05",
+    type: "rule",
+    title: "No Human Furniture",
+    description:
+      "Such a powerful feeling, isn’t it? Your pet no longer has any right to furniture. Couch, bed, or chair is strictly forbidden.\n\nThe instant he tries to climb up, yank him down by the leash, give him ten firm swats across that bare ass, then point at the floor beside you and command: ‘Down, boy. Good pets stay at their Owner’s feet.’\n\nFeel free to sit on the couch and scroll your phone while he learns the new rule. Enjoy how helplessly devoted he looks kneeling there.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pet Slave": 12 },
+    prerequisites: ["ps-r04"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-r06",
+    type: "rule",
+    title: "Tail Plug Ownership",
+    description:
+      "Get ready for that delicious rush of ownership… Lube up his favorite (or your favorite) butt plug and slide it nice and deep. Once it’s in, it stays until you decide to take it out.\n\nA proper pet needs a proper tail.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 14 },
+    prerequisites: ["ps-r05"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-r07",
+    type: "rule",
+    title: "Horny Little Shoe Humper",
+    description:
+      "Here’s one that will make you smile every time. Give him one of your shoes. When you snap your fingers and say ‘Hump,’ he must drop to his forearms, chest flat, ass high, and start humping that shoe vigorously.\n\nIf he doesn’t start immediately, pick the shoe up and slap it against his cock until he does. He keeps humping until you release him. Watch how desperate and ridiculous he looks.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 12 },
+    prerequisites: ["ps-r01"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-r08",
+    type: "rule",
+    title: "Bad Doggy Sock Rule",
+    description:
+      "Bad dog, don’t drop that.\n\nPick one of your used socks (the dirtier and sweatier the better) and make him hold it gently but firmly in his mouth like a naughty puppy with his favorite toy. He keeps it there the entire time this rule is active — no dropping, no chewing, no talking.\n\nEvery few minutes you can pull it out for a second, let him breathe, then push it right back in while telling him what a good bad doggy he is for holding his Owner’s scent. He’ll be throbbing and humiliated the whole time.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pet Slave": 12 },
+    prerequisites: ["ps-r06"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-r09",
+    type: "rule",
+    title: "Bladder Control Rule",
+    description:
+      "Oh, this is deliciously cruel and you’re going to love every second of it. For the rest of the session his bladder belongs entirely to you. No human toilet allowed.\n\nWhen he needs to pee he must crawl over, look up with those desperate puppy eyes, and bark twice before saying: ‘Woof woof… need outside, Goddess.’ You decide if and when he goes. Grant permission and leash him to his potty spot so you can watch. Deny him and tease that swollen cage while you laugh at how pathetically desperate he gets.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 16 },
+    prerequisites: ["ps-r08"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-r10",
+    type: "rule",
+    title: "Cleanup Pet",
+    description:
+      "From this moment on he is your designated cleanup pet.\n\nAny mess — your wetness, spilled drink, melted ice, cum, lube, whatever — is his job. No hands allowed. Only his tongue.\n\nPoint at the mess (or simply say ‘Clean’) and he crawls over and licks every trace until you are satisfied. He may not stop or ask if he’s done; he keeps going until you release him.\n\nIf he misses a spot or tries to use his hands, make him start over and add a quick swat for the mistake. Good pets keep their Owner’s spaces tidy with their mouths.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pet Slave": 12 },
+    prerequisites: ["ps-r01"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  // ── PET SLAVE — TASKS ──────────────────────────────────────────────────────
+
+  {
+    id: "ps-t01",
+    type: "task",
+    title: "Basic Four-Limbs Crawl Drill",
+    description:
+      "Feel that rush of power already… Make your puppy crawl on hands and knees around the room for exactly two minutes while you give crisp one- or two-word directions — ‘left,’ ‘right,’ ‘come here boy.’\n\nKeep him low and eager. Any attempt to stand earns a sharp swat and a full restart of the two minutes. Watch how hard being your pet makes him.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "easy",
+    points: { "Pet Slave": 8 },
+    prerequisites: ["ps-r01"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t02",
+    type: "task",
+    title: "Puppy Name Response Test",
+    description:
+      "You’re going to love how fast he melts. Over the next two minutes call out his new pet name at least three times. Each time he must respond like a dog and crawl excitedly to your feet.\n\nMiss or human words = firm swat on the bum and try again. Keep the name training sharp.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pet Slave": 10 },
+    prerequisites: ["ps-r02"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t03",
+    type: "task",
+    title: "Leash Training Walk",
+    description:
+      "They do say it’s good to keep some men on a short leash… Clip the leash onto his collar and make him crawl right behind you for two full minutes. Perfect heel, no pulling or lagging.\n\nAny mistake gets a sharp tug, a barked ‘heel,’ and your foot teasing his locked cage while you tell him how adorable your leashed pet looks.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pet Slave": 12 },
+    prerequisites: ["ps-r03", "ps-r01"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t04",
+    type: "task",
+    title: "Bowl Eating Challenge",
+    description:
+      "Watch him turn into your hungry little animal. Put a messy snack in his bowl and make him eat with only his mouth and tongue for one full minute — hands strictly forbidden.\n\nIf he finishes the snack he gets a headpat and a scratch behind the ears. If not, he stays hungry and embarrassed.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 12 },
+    prerequisites: ["ps-r04"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t05",
+    type: "task",
+    title: "Furniture-Free Floor Time",
+    description:
+      "Such an easy way to remind him who owns the furniture. Make him stay strictly on the floor for three full minutes while you lounge like a Queen.\n\nAny attempt to climb up and you yank him down, deliver ten quick swats, then order him to lie at your feet with his plugged ass high and displayed just for you.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pet Slave": 10 },
+    prerequisites: ["ps-r05"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t06",
+    type: "task",
+    title: "Tail Plug Wag Command",
+    description:
+      "Slide that tail in deep and command him to wag. Make him wiggle his ass vigorously for two full minutes while barking happily around his gag.\n\nIf he pushes the plug out, yank it free, switch to the next bigger size, ease it back in slowly while stroking his cage, and make him wag even harder for you.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 12 },
+    prerequisites: ["ps-r06"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t07",
+    type: "task",
+    title: "Elbow Crawl Endurance",
+    description:
+      "Snap your fingers and say ‘elbows only.’ Make him crawl on forearms, chest flat, ass high for three full minutes.\n\nAny hand use or collapse earns a sharp leash tug and you hold him in position for thirty extra seconds while you admire how helpless and horny your plugged pet looks.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 14 },
+    prerequisites: ["ps-r07", "ps-r03", "ps-r01"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t08",
+    type: "task",
+    title: "Elbow Crawl Fetch Game",
+    description:
+      "You’re going to giggle the whole time. Throw a toy or your panties five times. He must crawl on elbows and knees, pick it up with his mouth, return, drop it at your feet and bark.\n\nSlow or hands = repeat that fetch plus a leash tug while you laugh at your clumsy, eager puppy.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 12 },
+    prerequisites: ["ps-t07", "ps-r07"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t09",
+    type: "task",
+    title: "Kennel Timeout",
+    description:
+      "Command ‘kennel’ and watch him obey. Make him crawl to his corner, curl up ass-out, and stay perfectly silent for two full minutes.\n\nAny whine or movement adds one extra minute and you tie the leash short while you relax and enjoy your total control.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pet Slave": 10 },
+    prerequisites: ["ps-r08"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t10",
+    type: "task",
+    title: "Sit Pretty Hold",
+    description:
+      "Command ‘sit pretty’ and make him kneel tall — paws raised, tongue out — for two full minutes.\n\nIf he drops early, swat that ass and add thirty extra seconds while you smile and tell him how desperate and adorable your begging pet looks.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pet Slave": 10 },
+    prerequisites: ["ps-r10"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t11",
+    type: "task",
+    title: "Leash & Tail Walk Combo",
+    description:
+      "Leash on, tail plug in. Make him crawl behind you for two full minutes, wagging hard every time you command it.\n\nAny misstep gets a sharp tug and you make him wag extra hard while you tell him how sexy your owned puppy looks.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 12 },
+    prerequisites: ["ps-r03", "ps-r06", "ps-r07"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t12",
+    type: "task",
+    title: "Owner’s Relaxed Pet Break",
+    description:
+      "It’s time your lucky pet learned that even when his amazing Owner is just relaxing, he still exists only to follow and serve.\n\nFor up to twelve minutes you get to do anything you like — scroll your phone, watch TV, eat a snack, paint your nails, whatever feels nice. While you relax he stays in full pet mode: on all fours, tail plug in, collar and leash attached.\n\nHe follows you everywhere on all fours, staying close enough that the leash stays slightly loose but never slack. When you stop he drops into ‘sit pretty.’ Every time you sit he nuzzles your thigh or lap and gives two happy ‘Woof!’ barks.\n\nNo human words. No standing. You can pet him, tease his cage with your foot, or ignore him completely. Watch how blissed-out and eager he gets just from being your quiet, obedient shadow.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 16 },
+    prerequisites: ["ps-r09"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t13",
+    type: "task",
+    title: "Milk Bowl Pussy Lick",
+    description:
+      "Command ‘Down’ and make him drop into the low belly-to-floor position right between your spread thighs.\n\nOrder him to treat your pussy like his sweet bowl of warm milk — slow, tender laps with the flat of his tongue, gentle kisses, soft suckling, never rushing. Hold this worship for three full minutes while you relax and enjoy every obedient stroke.\n\nIf he lifts his head, pulls away, or speeds up without permission, give his locked cock two firm swats and restart the full three minutes. Laugh and tell him how cute he looks desperately drinking from his Owner.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Pet Slave": 14 },
+    prerequisites: ["ps-r10", "ps-r01"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t14",
+    type: "task",
+    title: "Desperate Leg Hump Training",
+    description:
+      "It’s time your locked little pet learned that his only way to feel pleasure is by desperately humping his Owner’s leg while she enjoys herself.\n\nSit comfortably with your vibrator. Make him crawl over on all fours, tail plug in, and press his caged cock against your lower leg or thigh. Command him to hump like a horny puppy — short, eager thrusts only.\n\nFor two full minutes you use your vibrator however you like, moaning and telling him how cute and pathetic he looks. He keeps his paws on the floor, wags hard, and barks every fifteen seconds: ‘Thank you for letting your pet hump your beautiful leg, Owner — I’m so lucky!’\n\nHe is not allowed to cum. Watch how leaky and broken he gets knowing he’s just a humping toy while you take real pleasure.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 14 },
+    prerequisites: ["ps-t08", "ps-r06"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t15",
+    type: "task",
+    title: "Toilet Tongue Lesson & Outdoor Pee Break",
+    description:
+      "Husbands can be so disgusting in the bathroom. Your pet will do better.\n\nClip his leash and guide him into the bathroom on all fours. Have him give the toilet a thorough, loving cleaning with his tongue — every spot he may have dirtied in the past. While he cleans he repeats: ‘Thank you for teaching me, Ma’am — I promise I’ll never dirty your pretty toilets with my pee again. My place is outside like a good boy.’\n\nWhen he’s done, take him for an outdoor bathroom break. Point to a spot on the grass and say ‘Go potty, puppy — leg up or squat like a good boy.’ Give him sixty seconds. If nothing comes, giggle, rub his tummy, and give him another thirty. Even a tiny trickle earns warm praise. No tinkles at all? Tie him up outside and tell him to bark when he’s ready.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 16 },
+    prerequisites: ["ps-r09", "ps-t10"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t16",
+    type: "task",
+    title: "Full Pet Circuit",
+    description:
+      "Leash on, tail in. Elbows-crawl to the bowl, eat, fetch a toy, then one-minute kennel — all in under four minutes.\n\nAny single error and he restarts the whole circuit while you laugh, pet his head, and tell him how proud you are of your good boy.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 14 },
+    prerequisites: ["ps-t03", "ps-t06", "ps-t07", "ps-t09", "ps-t04"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t17",
+    type: "task",
+    title: "Puppy Crawl Greeting",
+    description:
+      "Snap your fingers. Make him crawl straight to you, nuzzle his face deep into your crotch or thigh for sixty full seconds while wagging hard and whimpering. He must look up and bark twice.\n\nWeak nuzzle = collar tug and thirty extra seconds with his face pressed between your legs while you grind and smile.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 12 },
+    prerequisites: ["ps-r03", "ps-r02"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t18",
+    type: "task",
+    title: "Mounting Practice for Owner",
+    description:
+      "Tail plug in. Make him mount your leg or a pillow and hump desperately for ninety seconds while you hold the leash and tease his cage.\n\nEvery fifteen seconds he barks ‘Thank you for letting your pet practice, Owner.’ Poor effort and you stop him, make him watch you touch yourself while he whimpers in denial.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 12 },
+    prerequisites: ["ps-r06"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t19",
+    type: "task",
+    title: "Helpless Leash Facesit",
+    description:
+      "Leash on, tail in, arms tied behind his back. Sit directly on his face for two full minutes, grinding and using his tongue however you like.\n\nEvery twenty seconds lift just enough for him to bark ‘Thank you for using your pet’s face, Owner.’ Weak licking = add sixty extra seconds of full smother while you moan above him.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 16 },
+    prerequisites: ["ps-t18", "ps-r03"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t20",
+    type: "task",
+    title: "Outdoor Leash Potty Walk",
+    description:
+      "Leash on, tail in. Take him to a private outdoor spot for two minutes. Make him beg to potty, then watch him lift his leg or squat while you hold the leash and smile.\n\nAny hesitation = sharp tug and you march him back inside still wagging while you praise your brave owned puppy.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 12 },
+    prerequisites: ["ps-r09"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t21",
+    type: "task",
+    title: "Breeding Mount Gauntlet",
+    description:
+      "Tail in, leash on, arms tied. Make him mount your leg or strapon for three full minutes of desperate humping while you tug the leash and tease him.\n\nEvery twenty seconds he barks his thanks. Poor effort and you stop him, make him watch you cum with the strapon while he whimpers in denial.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 14 },
+    prerequisites: ["ps-t18", "ps-t19", "ps-r06"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t22",
+    type: "task",
+    title: "Overnight Pet Lock-In",
+    description:
+      "For tonight only, keep him in full pet mode until morning: collar locked, leash tied short to the bed, tail plug in, floor sleeping, water in a bowl, kennel on command.\n\nAny human slip earns an extra ten-minute kennel in the morning plus the next bigger plug while you cuddle and whisper how much you love your perfect overnight pet.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 18 },
+    prerequisites: ["ps-t16", "ps-t20", "ps-t21", "ps-r09"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "ps-t23",
+    type: "task",
+    title: "Ultimate Pet Breeding Finale",
+    description:
+      "Arms tied, tail in, leash on, elbows only. For three full minutes alternate facesitting, mounting your leg or strapon, and deepthroating while he wags.\n\nHe must keep barking ‘Thank you for breeding your lucky pet, Owner — I love being yours forever.’ Collapse = restart the gauntlet plus a full extra day of denial while you cuddle your best boy.\n\nThis is the big one. Enjoy every second of your fully trained pet.",
+    category: "Pet Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Pet Slave": 1000 },
+    prerequisites: ["ps-t19", "ps-t21", "ps-t22"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+];

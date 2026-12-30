@@ -1,0 +1,364 @@
+import { Item } from "@shared/schema";
+
+export const items: Item[] = [
+  // ── CHASTITY SLAVE — RULES ─────────────────────────────────────────────────
+
+  {
+    id: "csl-r01",
+    type: "rule",
+    title: "The Silver Seal of Denial",
+    description:
+      "Love when this one comes up… tell your hubby to go grab his chastity cage.\n\nFit it snugly onto his cock, then slide the key between your breasts with a sweet little smile. Look him in the eyes and tell him softly: ‘Your little button is now my property, Baby. From this moment, your pleasure belongs completely to me.’\n\nWatch his face as the lock clicks shut. Enjoy the rush of knowing every desperate throb inside that cage is yours to control.\n\nThis rule stays active for the rest of the game. Your locked husband slave is now officially denied and waiting for whatever you decide.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Chastity Slave": 8 },
+    prerequisites: [],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-r02",
+    type: "rule",
+    title: "The Surrogate Masculinity",
+    description:
+      "Hope you're ready for an upgrade, {husband_name}!\n\n{wife_name}, keep that cage locked your hubby and tell him to fetch your strap-on harness AND your favorite strap-on dildo. Tell him to put both on so it sits right over or above his locked button.\n\nFor (at least) the rest of the game, that big, thick cock is the only one he’s allowed to touch or use. For the rest of the game both he and you must refer to his locked button as ‘his button’ and the strap-on as ‘his cock.’\n\nAny slip-up by either of you adds one full day to his unlock timer. {husband_name}, hope your wife doesn't enjoy your new cock too much or she might keep this rule even after this game ends ;)",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Chastity Slave": 10 },
+    prerequisites: ["csl-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-r03",
+    type: "rule",
+    title: "Arousal & Readiness Reporting",
+    description:
+      "Whenever you check on him, simply ask ‘How’s my locked boy?’ or snap your fingers twice.\n\nHe drops his pants instantly, presents his locked cage and strap-on, and says in a soft, embarrassed voice: ‘My little button is throbbing for you, ma'am!’\n\nHesitation or a forgotten line adds one day to his current chastity timer. You’ll love how quickly he starts reporting like a good denied boy.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Chastity Slave": 10 },
+    prerequisites: ["csl-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-r04",
+    type: "rule",
+    title: "The Decorative Submission",
+    description:
+      "Have him find you a pretty satin ribbon or cute bow and tie it around his locked button.\n\nFrom now on, every mistake he makes in any rule or task earns another decoration on that caged little thing. Watch it get more and more ridiculous as the game goes on.\n\nThis one is pure visual ownership. Enjoy the view.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Chastity Slave": 12 },
+    prerequisites: ["csl-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-r05",
+    type: "rule",
+    title: "The Penalty of Theft",
+    description:
+      "His balls and everything inside them belong to you now.\n\nIf you ever notice pre-cum — or worse, actual cum — coming out of his locked button, he has stolen from you. Make him rub it on his lips as a sticky little reminder, then add three full days to his chastity timer.\n\nNo exceptions. Stolen pleasure gets expensive.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Chastity Slave": 12 },
+    prerequisites: ["csl-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+{
+  id: "csl-r06",
+  type: "rule",
+  title: "Calendar of Consequences",
+  description: `If your slave is going to be placed as a chastity slave, it's best he understands that he will need to obey you if he ever wants to see his cock again.\n\nFrom this moment on, every failed task or broken rule will cost {husband_name} extra days of chastity.\n\n{wife_name}, place a physical calendar somewhere visible in the house (fridge, hallway, bedroom wall — anywhere he will see it every day).\n\nEvery time {husband_name} fails a task or breaks a rule during the game, immediately add **three extra days** to his post-game chastity total. Write the new release date clearly on the calendar in this exact format:\n\n“{husband_name} Appointment – [new date]”\n\n(Example: “{husband_name} Appointment – October 12”)\n\nThis keeps it discreet for anyone else who might see the calendar, while still reminding him every single day that his freedom is being delayed.\n\nEach night before bed, {husband_name} must kneel in front of the calendar, kiss the updated date, and say:\n“Thank you, {wife_name}, for giving me more time to learn.”\n\nThis rule turns the entire game into a long-term sentence. Watch how carefully he starts treating every remaining task.`,
+  category: "Chastity Slave",
+  categories: [],
+  difficulty: "hard",
+  points: { "Chastity Slave": 18 },
+  prerequisites: ["csl-r01"],
+  husbandHidden: false,
+  wifeHidden: false,
+},
+
+  {
+    id: "csl-r07",
+    type: "rule",
+    title: "Decorative Escalation 2.0",
+    description:
+      "Every time he leaks, fails a task, or breaks a rule, you add another decoration to the cage area — ribbon, bow, temporary tattoo, glitter, sticker, whatever makes it look more ridiculous.\n\nBy the end of the game his locked cock should look like a little wrapped present that no one is allowed to open. The more he fails, the prettier (and more humiliating) it becomes.\n\nThis is pure visual ownership. Keep the supplies nearby and enjoy watching the collection grow.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Chastity Slave": 14 },
+    prerequisites: ["csl-r04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  // ── CHASTITY SLAVE — TASKS ─────────────────────────────────────────────────
+
+  {
+    id: "csl-t01",
+    type: "task",
+    title: "The First Denial Mantra",
+    description:
+      "Stand in front of your kneeling husband with a sweet smile and look him in the eyes.\n\nSlowly say each line below one by one. After every line, make him repeat it back to you clearly and lovingly. Do all five lines twice through.\n\n1. ‘{husband_name}’s little button no longer belongs to him.’\n2. ‘{wife_name} owns every throb and every drop.’\n3. ‘I am now my Wife’s locked husband slave.’\n4. ‘I will beg for any pleasure she allows.’\n5. ‘Thank you Wife for locking away what used to be mine.’\n\nIf he hesitates or mumbles, giggle softly, give his cage two gentle taps, and make him restart that line. Finish with a forehead kiss and tell him how proud you are of your good boy.\n\nThis one sets the tone beautifully. Enjoy the repetition.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Chastity Slave": 8 },
+    prerequisites: ["csl-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-t02",
+    type: "task",
+    title: "The Manual Service Requirement",
+    description:
+      "Order him to kneel between your legs with his locked button on full display.\n\nMake him use only his fingers to pleasure you exactly as you command for two full minutes without stopping. If he doesn’t last long enough, or if those fingers aren’t skilled enough to make it good for you, add one day to his chastity timer.\n\nCome on, Hubby — show us you never needed that cock to please your wife. You’re going to enjoy watching him try so hard.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Chastity Slave": 10 },
+    prerequisites: ["csl-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-t03",
+    type: "task",
+    title: "The Caged Ride",
+    description:
+      "Make him lie flat on his back.\n\nStraddle him and grind your pussy against his locked button for ninety seconds. He keeps his hands behind his head and repeats every thirty seconds: ‘Thank you Wife for using your husband’s locked button.’\n\nIf he moves even a little, giggle, tease his balls with a single ice cube for ten seconds, and make him start the grind over. Feel how helpless and sweet he looks under you. This one never gets old.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Chastity Slave": 12 },
+    prerequisites: ["csl-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-t04",
+    type: "task",
+    title: "The Surrogate Ride Service",
+    description:
+      "Strap the dildo harness tightly over his locked button.\n\nMount him and ride that surrogate cock for two full minutes while he stays perfectly still. Every time you change rhythm, make him say lovingly: ‘Thank you Wife for letting my cock please you while my real button stays locked and useless.’\n\nAny selfish sound earns a soft giggle from you and twenty-four extra hours of denial. Ride him exactly how you like and savor the obedience. This is pure ownership.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Chastity Slave": 14 },
+    prerequisites: ["csl-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+{
+  id: "csl-t05",
+  type: "task",
+  title: "Ball Correction Training",
+  description: `One of the problems with chastity slaves is that they get so very whiny. What the Host has found works wonders is giving them little moments where their balls hurt *and* they’re locked… so that later, when they’re only locked and their balls *don’t* hurt, they feel almost grateful.\n\nWife, make your husband kneel and present his locked cock and exposed balls for correction.\n\nGive those soft, sensitive balls twenty firm but playful swats. After every five, make him look up at you and say sweetly: “Thank you, Wife, for correcting your husband’s balls.”\n\nIf he flinches or pulls away even a little, just laugh softly, add five extra swats, and coo: “Awww, my sensitive little boy needs more practice.”\n\nWhen you’re finished, end with a gentle kiss on his forehead and a quiet “Good boy.”\n\nThis one is pure teasing control. Enjoy how hard he tries to stay perfectly still for you.`,
+  category: "Chastity Slave",
+  categories: [],
+  difficulty: "medium",
+  points: { "Chastity Slave": 12 },
+  prerequisites: ["csl-r01"],
+  husbandHidden: false,
+  wifeHidden: false,
+},
+
+  {
+    id: "csl-t06",
+    type: "task",
+    title: "The Oral Devotion Drill",
+    description:
+      "While he performs oral service exactly as you direct, randomly give his dangling balls fifteen playful slaps.\n\nHe may not stop or make any sound except soft, muffled moans of devotion. Between breaths he must gasp: ‘Thank you Wife for letting me serve while you tease me.’\n\nEnjoy how eagerly he works to please you through those sweet little reminders. This is multi-tasking at its finest.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Chastity Slave": 12 },
+    prerequisites: ["csl-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-t07",
+    type: "task",
+    title: "The Surrogate Stroke Tease",
+    description:
+      "Order him to kneel with hands behind his back.\n\nSlowly stroke and pet the surrogate cock for ninety seconds while he watches in silence. Every twitch of his real locked button earns a gentle slap to his balls and thirty extra seconds of your teasing.\n\nCoo lovingly the whole time and take your sweet time savoring his adorable frustration. You’ll love how desperate he gets just from watching.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Chastity Slave": 12 },
+    prerequisites: ["csl-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-t08",
+    type: "task",
+    title: "The Self-Punishment Watch",
+    description:
+      "While you slowly stroke the surrogate cock, command ‘Slap’ every thirty seconds for a total of ten slaps.\n\nMake him firmly slap his own balls. After each one he must say: ‘Thank you Wife for making me punish myself for you.’\n\nAny hesitation earns a soft giggle and five extra slaps with a full restart. Smile at how sweetly he hurts himself just to entertain you. This one is delicious.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Chastity Slave": 12 },
+    prerequisites: ["csl-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-t09",
+    type: "task",
+    title: "The Hands-Free Denial Watch",
+    description:
+      "Pleasure yourself sensually right in front of him while he kneels with his hands locked behind his back for ninety seconds.\n\nHe may not touch, speak, or look away. Every time you moan, make him whisper: ‘Thank you Wife for letting me appreciate your pleasure.’\n\nEnjoy the power of your locked boy suffering so beautifully in silence. This is pure unfair delight.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Chastity Slave": 12 },
+    prerequisites: ["csl-r01"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+ {
+  id: "csl-t10",
+  type: "task",
+  title: "Bobbing for the Key",
+  description: `The Host has a delicious little challenge for {husband_name} tonight.\n\n{wife_name}, fill a bowl with cold water and bury the chastity key under a layer of ice cubes.\n\nMake {husband_name} kneel, press his face to the water, and give him exactly sixty seconds to retrieve the key using only his mouth. Hands stay behind his back the entire time.\n\nIf he succeeds:\nThe key stays with you, {wife_name}. You may keep it or lock him back up immediately — your choice.\n\nIf he fails (or breaks any rule):\nPlace the entire bowl — ice, water, and key — straight into the freezer. From that moment on, every key to his chastity belongs in the freezer until you tell him he can begin the slow process of thawing his key from a block of ice.\n\nWhen the sixty seconds are up, look at him and decide his fate. The Host loves watching how desperately he tries… and how easily you can take the key away from him.`,
+  category: "Chastity Slave",
+  categories: [],
+  difficulty: "hard",
+  points: { "Chastity Slave": 14 },
+  prerequisites: ["csl-r01"],
+  husbandHidden: false,
+  wifeHidden: false,
+},
+
+  {
+    id: "csl-t11",
+    type: "task",
+    title: "Manly Push-Up Prison (Secret)",
+    description:
+      "Smile sweetly at your husband and say: ‘Okay Baby, time to show me how strong and manly my locked boy is!’\n\nMake him drop down and do as many proper push-ups as he can in exactly sixty seconds while you stand over him, counting out loud with playful encouragement. Count any poor-form reps too: ‘One… two… good boy… keep going for me…’\n\nWhen the timer dings, celebrate his hard work, bring him to the calendar, and count the number of days from today equal to his push-ups (27 push-ups = 27 days). Circle that exact date as his next unlock day.\n\nThen pull his head gently toward the calendar so he can kiss every date square from today up to his circled release date while he repeats in a sweet, embarrassed voice: ‘My wife helped me prove to myself that I’m strong enough to last without touching my little button.’\n\nFinish with a forehead kiss and tell him how adorable he looks when he realizes what he just did to himself. He doesn’t get to know the scoring until the calendar is marked. That’s the fun part.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Chastity Slave": 16 },
+    prerequisites: ["csl-r02"],
+    husbandHidden: true,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-t12",
+    type: "task",
+    title: "The Surrogate Masturbation Watch",
+    description:
+      "While you use your vibrator and moan for him, make your husband slowly stroke the surrogate cock with both hands for two full minutes.\n\nHis eyes must stay locked on yours the entire time. At the end, force him to say lovingly: ‘Thank you Wife for letting me stroke my surrogate while my real button stays locked and denied.’\n\nAny break in eye contact earns a soft giggle and a full restart. Savor how beautifully broken and obedient he looks for you. This one is pure visual dominance.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Chastity Slave": 12 },
+    prerequisites: ["csl-r02"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-t13",
+    type: "task",
+    title: "The Daily Denial Check-In",
+    description:
+      "Snap your fingers with a playful grin and ask ‘How’s my locked boy today?’\n\nMake him drop his pants, present his caged button and strap-on, and give you a full sixty-second report: ‘My little button is throbbing in its cage for you, Wife. My surrogate cock is ready whenever you want it. I love being your denied husband slave.’\n\nIf he forgets even one word, giggle and make him repeat the whole report while you slowly trace one finger around the cage. End with a sweet kiss on his forehead and tell him how much you love owning him.\n\nThis one keeps him constantly aware of his place. Use it often.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "medium",
+    points: { "Chastity Slave": 10 },
+    prerequisites: ["csl-r03"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-t14",
+    type: "task",
+    title: "The Locked Edge Tease",
+    description:
+      "Order him to kneel with hands behind his back for ninety seconds.\n\nWhile you gently stroke and tease the surrogate cock, describe in detail exactly how you might use it on yourself later. Make him stay perfectly still and repeat every twenty seconds: ‘Thank you Wife for teasing my surrogate while my real button stays locked and aching.’\n\nEvery twitch of his cage earns a soft, loving ball tap and an extra fifteen seconds of your teasing. Enjoy how desperate and sweet he gets for you. Take your time — the frustration is the point.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Chastity Slave": 14 },
+    prerequisites: ["csl-r02", "csl-t07"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-t15",
+    type: "task",
+    title: "The Locked Sex Toy Service",
+    description:
+      "Smile at your husband and tell him sweetly: ‘Time to be useful, Baby. Your Wife needs a good ride from her locked boy.’\n\nMake him lie flat on his back with his hands behind his head — the strap-on already strapped tightly over his locked button. Mount him and ride the surrogate cock exactly how you like for two full minutes. While you ride, keep one hand gently cupping or tapping his locked button.\n\nEvery thirty seconds he must say clearly: ‘Thank you Wife for using your locked husband as a sex toy.’ If he moves his hands, bucks his hips selfishly, or forgets the line, just giggle softly, slow down your rhythm, and make him repeat the line three extra times while you give his locked button two playful taps.\n\nWhen the two minutes are up, stay on top of him, stroke his hair, kiss his forehead, and whisper how proud you are of your sweet, denied sex toy. Enjoy how desperate and obedient he feels under you the whole time. This is pure use.",
+    category: "Chastity Slave",
+    categories: [],
+    difficulty: "hard",
+    points: { "Chastity Slave": 14 },
+    prerequisites: ["csl-r02", "csl-t04"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-t15b",
+    type: "task",
+    title: "The Permanent Mark",
+    description:
+      "This is the big one. You’re going to give him a permanent reminder of who owns that little button.\n\nSchedule a Prince Albert piercing appointment for him. You may go with him or send him alone — your choice. Once the piercing is healed, the PA becomes the only thing that is ever allowed to pass through the cage lock again, or it becomes the new permanent attachment point for the key.\n\nBonus version while he’s in the studio: make him thank you out loud (in front of the piercer if you like) for “helping him become a better locked boy.”\n\nThis task is advanced and permanent. Only draw it when you’re ready to take the ownership to the next level. Once it’s done, there is no going back to the old key system without your explicit permission.",
+    category: "Chastity Slave",
+    categories: ["advanced", "permanent"],
+    difficulty: "hard",
+    points: { "Chastity Slave": 50 },
+    prerequisites: ["csl-r01", "csl-r06"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+
+  {
+    id: "csl-t16",
+    type: "task",
+    title: "The Locked Boy Climax Test",
+    description:
+      "Smile at your husband and tell him sweetly: ‘Okay Baby, time for the final test — let’s see if my locked boy can last while I take what I want.’\n\nMake him lie on his back with his legs spread wide and the strap-on still strapped over his locked button. Slide your favorite vibrator deep inside yourself, turn it on, then unstrap the surrogate cock and put the harness on yourself so the big dildo is now yours.\n\nMount him and fuck him with long, slow strokes using your new cock while the vibrator buzzes inside you. Keep one hand free so you can give his exposed balls playful slaps whenever you feel like it — ten to fifteen light-to-medium slaps total, spread out however you like.\n\nHe must keep his hands behind his head the entire time and repeat every twenty seconds: ‘Thank you Wife for fucking your locked husband while I stay denied.’\n\nRide and slap him for up to three full minutes or until one of you cums — whichever comes first. If he cums first (even a single drop from his locked button), giggle sweetly and immediately add fourteen extra days to his calendar release date while you coo, ‘Awww, my poor boy couldn’t hold it… guess you need even more denial time.’ If you cum first, just moan happily, stay on top of him, stroke his hair, and tell him what a good denied husband he is.\n\nEnd by kissing his forehead and whispering how much you love owning every desperate throb of your locked boy. This is the big one. Enjoy every second of it.",
+    category: "Chastity Slave",
+    categories: ["surrogate", "sex", "finale"],
+    difficulty: "hard",
+    points: { "Chastity Slave": 1000 },
+    prerequisites: ["csl-r02", "csl-t04", "csl-t11", "csl-t14"],
+    husbandHidden: false,
+    wifeHidden: false,
+  },
+];

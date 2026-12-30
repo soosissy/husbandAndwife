@@ -1,0 +1,241 @@
+Model Name	Weekly Tokens	Input ($/1M)	Output ($/1M)	Context	Released
+Favicon for stepfun
+StepFun: Step 3.5 Flash (free)
+
+1.59T
+$0
+$0
+256,000
+Jan 29, 2026
+Favicon for arcee-ai
+Arcee AI: Trinity Large Preview (free)
+
+152B
+$0
+$0
+131,000
+Jan 27, 2026
+Favicon for liquid
+LiquidAI: LFM2.5-1.2B-Thinking (free)
+
+641M
+$0
+$0
+32,768
+Jan 20, 2026
+Favicon for liquid
+LiquidAI: LFM2.5-1.2B-Instruct (free)
+
+451M
+$0
+$0
+32,768
+Jan 20, 2026
+Favicon for black-forest-labs
+Black Forest Labs: FLUX.2 Klein 4B
+
+—
+$0
+$0
+40,960
+Jan 14, 2026
+Favicon for bytedance-seed
+ByteDance Seed: Seedream 4.5
+
+283M
+$0
+$0
+4,096
+Dec 23, 2025
+Favicon for black-forest-labs
+Black Forest Labs: FLUX.2 Max
+
+—
+$0
+$0
+46,864
+Dec 15, 2025
+Favicon for nvidia
+NVIDIA: Nemotron 3 Nano 30B A3B (free)
+
+37.4B
+$0
+$0
+256,000
+Dec 14, 2025
+Favicon for sourceful
+Sourceful: Riverflow V2 Max Preview
+
+7.15M
+$0
+$0
+8,192
+Dec 8, 2025
+Favicon for sourceful
+Sourceful: Riverflow V2 Standard Preview
+
+3.47M
+$0
+$0
+8,192
+Dec 8, 2025
+Favicon for sourceful
+Sourceful: Riverflow V2 Fast Preview
+
+18.2M
+$0
+$0
+8,192
+Dec 8, 2025
+Favicon for arcee-ai
+Arcee AI: Trinity Mini (free)
+
+15.3B
+$0
+$0
+131,072
+Dec 1, 2025
+Favicon for black-forest-labs
+Black Forest Labs: FLUX.2 Flex
+
+—
+$0
+$0
+67,344
+Nov 24, 2025
+Favicon for black-forest-labs
+Black Forest Labs: FLUX.2 Pro
+
+—
+$0
+$0
+46,864
+Nov 24, 2025
+Favicon for nvidia
+NVIDIA: Nemotron Nano 12B 2 VL (free)
+
+11.6B
+$0
+$0
+128,000
+Oct 28, 2025
+Favicon for qwen
+Qwen: Qwen3 Next 80B A3B Instruct (free)
+
+1.32B
+$0
+$0
+262,144
+Sep 11, 2025
+Favicon for nvidia
+NVIDIA: Nemotron Nano 9B V2 (free)
+
+8.49B
+$0
+$0
+128,000
+Sep 5, 2025
+Favicon for openai
+OpenAI: gpt-oss-120b (free)
+
+705M
+$0
+$0
+131,072
+Aug 5, 2025
+Favicon for openai
+OpenAI: gpt-oss-20b (free)
+
+691M
+$0
+$0
+131,072
+Aug 5, 2025
+Favicon for z-ai
+Z.ai: GLM 4.5 Air (free)
+
+53.1B
+$0
+$0
+131,072
+Jul 25, 2025
+Favicon for qwen
+Qwen: Qwen3 Coder 480B A35B (free)
+
+1.7B
+$0
+$0
+262,000
+Jul 22, 2025
+Favicon for venice
+Venice: Uncensored (free)
+
+147M
+$0
+$0
+32,768
+Jul 9, 2025
+Favicon for google
+Google: Gemma 3n 2B (free)
+
+45.1M
+$0
+$0
+8,192
+Jul 9, 2025
+Favicon for google
+Google: Gemma 3n 4B (free)
+
+51.4M
+$0
+$0
+8,192
+May 20, 2025
+Favicon for google
+Google: Gemma 3 4B (free)
+
+79.4M
+$0
+$0
+32,768
+Mar 13, 2025
+Favicon for google
+Google: Gemma 3 12B (free)
+
+42.3M
+$0
+$0
+32,768
+Mar 13, 2025
+Favicon for google
+Google: Gemma 3 27B (free)
+
+98.2M
+$0
+$0
+131,072
+Mar 12, 2025
+Favicon for meta-llama
+Meta: Llama 3.3 70B Instruct (free)
+
+807M
+$0
+$0
+65,536
+Dec 6, 2024
+Favicon for meta-llama
+Meta: Llama 3.2 3B Instruct (free)
+
+108M
+$0
+$0
+131,072
+Sep 24, 2024
+Favicon for nousresearch
+Nous: Hermes 3 405B Instruct (free)
+
+112M
+$0
+$0
+131,072
+Aug 15, 2024
