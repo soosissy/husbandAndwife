@@ -1,3 +1,4 @@
+import { randomInt } from "node:crypto";
 import {
   BedtimeTimer,
   GameState,
@@ -21,7 +22,7 @@ function getHostTakeoverItems(): Item[] {
 function generateSaveCode(): string {
   const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; // omit I, O, 0, 1 (confusable)
   let code = "";
-  for (let i = 0; i < 6; i++) code += chars[Math.floor(Math.random() * chars.length)];
+  for (let i = 0; i < 6; i++) code += chars[randomInt(chars.length)];
   return code;
 }
 
