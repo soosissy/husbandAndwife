@@ -94,7 +94,7 @@ export const items: Item[] = [
   {
     id: "swp-r01b",
     type: "rule",
-    title: "Are You a Respectful Man? Or a Pervy Little Boy?",
+    title: "Are You a Respectful Man? Or Just Immature?",
     description:
       "Mmm… look at you two. I love feeling in charge, don't you {wife_name}?\n\n But I don't love how much your hubby keeps perving on you. A little bit too much for this category in my opinion... Time to teach him some respect. I am going to enjoy every second of this.\n\nAdding this rule starts a timer on the screen, beginning at 10 PM. That is {husband_name}’s new bedtime for the next seven days. \n\nDuring the game, {wife_name} can press either of the two buttons under the timer — labelled ‘boob perv’ and ‘ass perv’ — every time she catches him staring at her like a desperate little boy.\n\nEach press lowers his bedtime. Breaking bedtime for any of the next seven days extends it another full week AND requires a proper spanking from {wife_name}.\n\nIf he's going to make any progress in this category, we'll have to teach him exactly who is in charge. The Host is smiling already.",
     category: "Host Takeover",
@@ -155,7 +155,7 @@ export const items: Item[] = [
   {
     id: "ht-t02c",
     type: "task",
-    title: "The Little Boy Bedtime Test",
+    title: "The Embarrassing Bedtime Challenge",
     description: buildBedtimeDescription(),
     category: "Host Takeover",
     categories: ["Host Takeover"],
