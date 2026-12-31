@@ -1,0 +1,24 @@
+name: Portable build validation
+on:
+  push:
+    branches: [portable-release]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and start
+        run: docker compose up --build -d
+      - name: Check HTTP startup
+        run: |
+          for i in $(seq 1 60); do
+            if curl --fail --silent http://localhost:5000/ > /dev/null; then exit 0; fi
+            sleep 5
+          done
+          exit 1
+      - name: Stop containers
+        if: always()
+        run: docker compose down -v
