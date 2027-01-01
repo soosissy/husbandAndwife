@@ -21,7 +21,7 @@ export function createLocalState(storage: Storage, defaults: () => GameState, pr
     const state = get();
     let code = state.saveCode;
     if (!code) {
-      do { code = crypto.randomUUID().replace(/-/g, "").slice(0, 12).toUpperCase(); }
+      do { code = crypto.randomUUID().replace(/-/g, "").slice(0, 8).toUpperCase(); }
       while (storage.getItem(slotKey(code)) !== null);
     }
     const next = gameStateSchema.parse({...state, saveCode: code});
