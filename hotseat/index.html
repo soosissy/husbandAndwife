@@ -1,10 +1,11 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Husband &amp; Wife | Hotseat</title>
 <style>body{font:17px system-ui;background:#211b2a;color:#f8edf6;margin:0}main{max-width:650px;margin:auto;padding:24px}section{background:#352b40;border-radius:16px;padding:20px;margin:16px 0}button,input{font:inherit;padding:12px;margin:5px;border-radius:8px;border:1px solid #b99bb7}button{background:#e6c4de;color:#211b2a;cursor:pointer}input{max-width:90%}p{white-space:pre-wrap}button:disabled{opacity:.5}small{color:#dfcbdc}</style>
-<main><h1>Husband &amp; Wife</h1><small>Local hotseat prototype</small><section id="setup"><label>Player one <input id="one" value="Husband"></label><label>Player two <input id="two" value="Wife"></label><button id="start">Start new game</button></section><section id="game" hidden><h2 id="turn"></h2><p id="scores"></p><h3 id="title"></h3><p id="description"></p><button id="draw">Draw card</button><button id="complete">Complete</button><button id="skip">Skip</button></section><section><button id="export">Export save</button><label>Import save <input id="import" type="file" accept=".json"></label><p id="status" role="status"></p></section></main>
+<main><h1>Husband &amp; Wife</h1><small>Local hotseat prototype</small><section id="setup"><label>Player one <input id="one" value="Husband"></label><label>Player two <input id="two" value="Wife"></label><button id="start">Start new game</button></section><section id="game" hidden><h2 id="turn"></h2><p id="scores"></p><h3 id="title"></h3><p id="description"></p><div id="timerPanel"><label>Timer seconds <input id="seconds" type="number" min="1" max="86400" value="60"></label><button id="timerStart">Start timer</button><button id="timerPause">Pause / resume</button><output id="clock" aria-live="off"></output></div><button id="draw">Draw card</button><button id="complete">Complete</button><button id="skip">Skip</button></section><section><button id="export">Export save</button><label>Import save <input id="import" type="file" accept=".json"></label><p id="status" role="status"></p></section></main>
 <script type="module">
 import {createSaveStore} from './storage.mjs';
 import {newSession,draw,resolve,validateCards} from './engine.mjs';
+import {startTimer,pauseTimer,resumeTimer,formatTimer} from './timer.mjs';
 const cards=validateCards([{id:'a',title:'First impressions',description:'Share one thing you admired about your partner when you first met.',points:2},{id:'b',title:'The wager',description:'Challenge your partner to a friendly round of rock-paper-scissors.',points:1},{id:'c',title:'Date night',description:'Suggest a date idea you would both enjoy.',points:2},{id:'d',title:'A little mystery',description:'Tell your partner three facts about yourself, one of which is invented. Let them guess.',points:2}]);
 const $=id=>document.getElementById(id);
 const store=createSaveStore(localStorage);
@@ -20,14 +21,21 @@ function render(){
  $('description').textContent=card?.description??'';
  $('draw').disabled=!!card||state.used.length===cards.length;
  $('complete').disabled=$('skip').disabled=!card;
+ $('timerPanel').hidden=!card;
+ $('timerPause').disabled=!state.timer;
+ updateClock();
 }
+function updateClock(){ $('clock').textContent=state?.timer?formatTimer(state.timer):''; }
+setInterval(updateClock,250);
 function commit(next){store.save(next);state=next;render()}
 function action(fn){return ()=>{try{fn();status('Saved locally.')}catch(e){status(e.message)}}}
 try{state=store.load();render()}catch(e){status(e.message)}
 $('start').onclick=action(()=>{if(!state||confirm('Replace current game?'))commit(newSession([$ ('one').value,$('two').value]))});
 $('draw').onclick=action(()=>commit(draw(state,cards)));
-$('complete').onclick=action(()=>commit(resolve(state,cards,'complete')));
-$('skip').onclick=action(()=>commit(resolve(state,cards,'skip')));
+$('complete').onclick=action(()=>commit({...resolve(state,cards,'complete'),timer:null}));
+$('skip').onclick=action(()=>commit({...resolve(state,cards,'skip'),timer:null}));
+$('timerStart').onclick=action(()=>{const n=Number($('seconds').value);if(!state.activeCard||!Number.isInteger(n)||n<1||n>86400)throw Error('Enter 1 to 86400 seconds');commit({...state,timer:startTimer(n)})});
+$('timerPause').onclick=action(()=>{if(state.timer)commit({...state,timer:state.timer.pausedMs===null?pauseTimer(state.timer):resumeTimer(state.timer)})});
 $('export').onclick=()=>{const raw=store.export();if(!raw){status('No save yet');return}const url=URL.createObjectURL(new Blob([raw],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='hotseat-save.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
 $('import').onchange=async e=>{try{const raw=await e.target.files[0].text();const v=JSON.parse(raw);const s=v.state;if(!s||!Array.isArray(s.players)||s.players.length!==2||!s.players.every(p=>typeof p.name==='string'&&Number.isFinite(p.score))||![0,1].includes(s.turn)||!Number.isInteger(s.round)||!Array.isArray(s.used)||!Array.isArray(s.history)||s.used.some(id=>!cards.some(c=>c.id===id))||(s.activeCard!==null&&!cards.some(c=>c.id===s.activeCard)))throw Error('Invalid session');state=store.import(raw);render();status('Save imported')}catch(e){status(e.message)}};
 </script></html>
