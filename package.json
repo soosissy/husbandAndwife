@@ -13,7 +13,10 @@
     "test:host-chat": "tsx --test test/host-chat.test.ts",
     "test:host-chat:live": "HOST_CHAT_LIVE_TEST=1 node --import tsx --test --test-name-pattern='live OpenRouter Host chat returns a playful reply instead of a refusal' test/host-chat.test.ts",
     "test": "tsx --test test/*.test.ts",
-    "db:push": "drizzle-kit push"
+    "db:push": "drizzle-kit push",
+    "build:static": "vite build --config vite.static.config.ts",
+    "preview:static": "vite preview --config vite.static.config.ts",
+    "test:static": "tsx --test test/local-api.test.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
