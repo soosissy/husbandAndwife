@@ -18,7 +18,7 @@ jobs:
         run: |
           mkdir -p release
           cd hotseat
-          zip ../release/hotseat-html5.zip index.html engine.mjs storage.mjs transport.mjs
+          zip ../release/hotseat-html5.zip index.html engine.mjs storage.mjs transport.mjs timer.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: hotseat-html5
