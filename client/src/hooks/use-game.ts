@@ -1,3 +1,4 @@
+import { gameFetch } from "@/lib/gameTransport";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { api, buildUrl } from "@shared/routes";
 import type {
@@ -15,7 +16,7 @@ async function fetchApi<S extends z.ZodTypeAny>(
   schema: S,
   body?: unknown,
 ): Promise<z.output<S>> {
-  const res = await fetch(url, {
+  const res = await gameFetch(url, {
     method,
     headers: { "Content-Type": "application/json" },
     body: body ? JSON.stringify(body) : undefined,
@@ -92,7 +93,7 @@ export function useFailRule() {
 export function useHostChat() {
   return useMutation({
     mutationFn: async (data: HostChatRequest) => {
-      const response = await fetch(api.hostChat.send.path, {
+      const response = await gameFetch(api.hostChat.send.path, {
         method: api.hostChat.send.method,
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data),
@@ -113,7 +114,7 @@ export function useHostChat() {
 export function useGenerateHostImage() {
   return useMutation({
     mutationFn: async (data: HostImageRequest): Promise<HostImageResponse> => {
-      const response = await fetch(api.hostChat.generateImage.path, {
+      const response = await gameFetch(api.hostChat.generateImage.path, {
         method: api.hostChat.generateImage.method,
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data),
@@ -135,7 +136,7 @@ export function useAcceptHostChatItem() {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: async (itemId: string) => {
-      const response = await fetch(api.hostChat.acceptItem.path, {
+      const response = await gameFetch(api.hostChat.acceptItem.path, {
         method: api.hostChat.acceptItem.method,
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ itemId }),
@@ -190,7 +191,7 @@ export function useSaveGame() {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: (_?: undefined) =>
-      fetch("/api/save", { method: "POST", headers: { "Content-Type": "application/json" } })
+      gameFetch("/api/save", { method: "POST", headers: { "Content-Type": "application/json" } })
         .then((r) => { if (!r.ok) throw new Error("Save failed"); return r.json(); })
         .then((d): { saveCode: string } => d),
     onSuccess: (data) => {
@@ -254,7 +255,7 @@ export function useQueenAgendaReroll() {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: async (data: { itemId: string; category: string }) => {
-      const response = await fetch(api.queenAgenda.reroll.path, {
+      const response = await gameFetch(api.queenAgenda.reroll.path, {
         method: api.queenAgenda.reroll.method,
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data),
