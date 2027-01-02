@@ -1,6 +1,7 @@
 import { api } from "@shared/routes";
 import { type GameState } from "@shared/schema";
 import { createLocalState } from "./localState";
+import { CATEGORIES } from "../../../server/data";
 
 export function createLocalApi(storage: Storage, defaults: () => GameState) {
   const state = createLocalState(storage, defaults);
@@ -11,6 +12,7 @@ export function createLocalApi(storage: Storage, defaults: () => GameState) {
       status, headers: {"Content-Type":"application/json"}
     });
     try {
+      if (method === "GET" && path === api.categories.list.path) return json(Array.from(new Set(CATEGORIES)));
       if (method === "GET" && path === api.state.get.path) return json(state.get());
       if (method === "POST" && path === api.state.reset.path) return json(state.reset());
       if (method === "POST" && path === "/api/save") return json({saveCode:state.save()});
