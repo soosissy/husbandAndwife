@@ -16,7 +16,8 @@
     "db:push": "drizzle-kit push",
     "build:static": "vite build --config vite.static.config.ts",
     "preview:static": "vite preview --config vite.static.config.ts",
-    "test:static": "tsx --test test/local-api.test.ts"
+    "test:static": "tsx --test test/local-api.test.ts hotseat/storage.test.mjs",
+    "package:static": "pnpm run build:static && node script/package-static.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
