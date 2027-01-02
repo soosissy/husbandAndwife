@@ -12,9 +12,9 @@ import { getQueenAgendaAwardUpdates } from "../../../shared/queen-agenda";
 
 export function createLocalApi(storage: Storage, defaults: () => GameState) {
   const state = createLocalState(storage, defaults);
-  const catalog = (current: GameState): Item[] => Array.from(new Map(
+  const catalog = (current: GameState): Item[] => Array.from(new Map<string, Item>(
     [...ITEMS, ...hostTakeoverItems, ...(current.aiGeneratedTasks ?? [])]
-      .map(item => [item.id, item] as const)
+      .map(item => [item.id, item] as [string, Item])
   ).values());
   const awardAgenda = (current: GameState): GameState => {
     const updates = getQueenAgendaAwardUpdates(current, catalog(current));
@@ -188,6 +188,32 @@ export function createLocalApi(storage: Storage, defaults: () => GameState) {
           next={...next,hostTakeoverPending:true,hostTakeoverTriggered:true,hostTakeoverCategory:category};
         }
         return json({state:state.put(awardAgenda(next))});
+      }
+      if (method === "POST" && path === api.queenAgenda.reroll.path) {
+        const parsed=api.queenAgenda.reroll.input.safeParse(JSON.parse(String(init?.body ?? "{}")));
+        if (!parsed.success) return json({message:"Invalid reroll request"},400);
+        const current=state.get();
+        if (current.queenAgendaFavors<1 || current.queenAgendaGoals.length===0 || current.phase!=="playing"
+          || current.bargainPending || current.hostTakeoverPending) return json({message:"Reroll is unavailable"},409);
+        const previous=catalog(current).find(item=>item.id===parsed.data.itemId);
+        if (!previous || previous.type!=="task" || current.completedItemIds.at(-1)!==previous.id ||
+          current.itemRatings.some(r=>r.itemId===previous.id)) return json({message:"Only the current unrated task can be rerolled"},400);
+        const category=parsed.data.category;
+        if (current.hostControlMode ? category!=="Host Takeover" : !current.selectedCategories.includes(category))
+          return json({message:"Category is not active"},400);
+        if (!current.hostControlMode && !(previous.category===category || previous.categories.includes(category)))
+          return json({message:"Task is not in the requested category"},400);
+        const replacement=draw(category,current.hostControlMode);
+        if (!replacement) return json({message:"No alternate eligible card is available"},404);
+        const after=state.get();
+        const updated=state.put(awardAgenda({...after,queenAgendaFavors:Math.max(0,current.queenAgendaFavors-1)}));
+        return json({state:updated,item:replacement});
+      }
+      if (method === "GET" && path === "/api/finale/ai-task") {
+        const current=state.get();
+        const category=current.finaleCategory ?? current.victoryCategory ?? current.selectedCategories[0];
+        const item=current.finaleTask ?? (category ? FINALE_TASKS[category] : undefined);
+        return item ? json(itemSchema.parse(item)) : json({message:"No local finale available"},404);
       }
       if (method === "POST" && path === "/api/commentary/rule") {
         return json({state:state.get(),hostResponse:""});
