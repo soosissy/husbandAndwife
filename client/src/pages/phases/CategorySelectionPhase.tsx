@@ -53,7 +53,7 @@ function CategoryDescription({ category }: { category: string }) {
 }
 
 export function CategorySelectionPhase() {
-  const { data: categories, isLoading } = useCategories();
+  const { data: categories, isLoading, isError, refetch } = useCategories();
   const { data: gameState } = useGameState();
   const { mutate: updateState, isPending } = useUpdateState();
   const [slots, setSlots] = useState<string[]>([]);
@@ -63,7 +63,11 @@ export function CategorySelectionPhase() {
   // Initialize random 4 slots when categories load
   useEffect(() => {
     if (categories && slots.length === 0 && categories.length >= 4) {
-      const shuffled = [...categories].sort(() => 0.5 - Math.random());
+      const shuffled = Array.from(new Set(categories));
+      for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+      }
       setSlots(shuffled.slice(0, 4));
     }
   }, [categories, slots.length]);
@@ -111,6 +115,15 @@ export function CategorySelectionPhase() {
       return [...selected, goal];
     });
   };
+
+  if (isError || (!isLoading && (!categories || new Set(categories).size < 4))) {
+    return (
+      <div className="min-h-screen flex flex-col items-center justify-center gap-4 p-8">
+        <p role="alert">Unable to load four distinct categories.</p>
+        <Button onClick={() => void refetch()}>Retry</Button>
+      </div>
+    );
+  }
 
   if (isLoading || slots.length === 0) {
     return (
