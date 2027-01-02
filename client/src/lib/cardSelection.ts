@@ -23,13 +23,13 @@ export function selectCard<T extends SelectableCard>(
   const active = new Set(state.activeRules.map(r=>r.id));
   const disabled = new Set(state.disabledCategories);
   const categories = (c:T) => c.categories?.length ? c.categories : [c.category];
-  const eligible = [...new Map(cards.map(c=>[c.id,c])).values()].filter(c =>
+  const eligible = Array.from(new Map(cards.map(c=>[c.id,c])).values()).filter(c =>
     !completed.has(c.id) && !active.has(c.id) &&
     !categories(c).some(x=>disabled.has(x)) &&
     (c.prerequisites ?? []).every(x=>satisfiedIds.has(x)) &&
     !(c.derequisites ?? []).some(x=>completed.has(x)) &&
     (c.type === "task" || c.type === "rule"));
-  const pools = [...new Set(state.selectedCategories)].filter(c=>!disabled.has(c))
+  const pools = Array.from(new Set(state.selectedCategories)).filter(c=>!disabled.has(c))
     .map(category=>({category,cards:eligible.filter(c=>categories(c).includes(category))}))
     .filter(p=>p.cards.length && (forcedCategory===undefined || p.category===forcedCategory));
   if (!pools.length) return null;
