@@ -399,14 +399,14 @@ export function PlayingPhase() {
       (sum, p) => sum + p,
       0,
     );
-    if (totalPoints < 20) return "/images/host/generated_image_1.png";
-    if (totalPoints < 30) return "/images/host/generated_image_2.png";
-    if (totalPoints < 40) return "/images/host/generated_image_3.png";
-    if (totalPoints < 50) return "/images/host/generated_image_4.png";
-    if (totalPoints < 60) return "/images/host/generated_image_5.jpg";
-    if (totalPoints < 70) return "/images/host/generated_image_6.jpg";
-    if (totalPoints < 80) return "/images/host/generated_image_7.jpg";
-    return "/images/host/generated_image_8.jpg";
+    if (totalPoints < 20) return `${import.meta.env.BASE_URL}images/host/generated_image_1.png`;
+    if (totalPoints < 30) return `${import.meta.env.BASE_URL}images/host/generated_image_2.png`;
+    if (totalPoints < 40) return `${import.meta.env.BASE_URL}images/host/generated_image_3.png`;
+    if (totalPoints < 50) return `${import.meta.env.BASE_URL}images/host/generated_image_4.png`;
+    if (totalPoints < 60) return `${import.meta.env.BASE_URL}images/host/generated_image_5.jpg`;
+    if (totalPoints < 70) return `${import.meta.env.BASE_URL}images/host/generated_image_6.jpg`;
+    if (totalPoints < 80) return `${import.meta.env.BASE_URL}images/host/generated_image_7.jpg`;
+    return `${import.meta.env.BASE_URL}images/host/generated_image_8.jpg`;
   };
 
   const handleToggleCategory = (category: string) => {
@@ -1238,7 +1238,7 @@ export function PlayingPhase() {
                     className="w-full h-full object-cover object-top"
                     onError={(e) => {
                       (e.target as HTMLImageElement).src =
-                        "/images/host/generated_image_1.png";
+                        `${import.meta.env.BASE_URL}images/host/generated_image_1.png`;
                     }}
                   />
                 </motion.div>
@@ -1364,7 +1364,7 @@ export function PlayingPhase() {
               >
                 <span className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border border-primary/50 shadow-[0_0_16px_rgba(245,185,75,0.2)]">
                   <img
-                    src="/images/host/generated_image_6.png"
+                    src={`${import.meta.env.BASE_URL}images/host/generated_image_6.png`}
                     alt=""
                     className="h-full w-full object-cover object-[center_24%]"
                   />
