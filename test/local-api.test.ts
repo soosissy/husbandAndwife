@@ -35,3 +35,14 @@ test("invalid updates and unsupported routes return explicit errors", async () =
   assert.equal((await api("/api/unknown")).status,501);
   assert.equal((await api("/api/load",{method:"POST",body:'{"saveCode":"FFFFFFFF"}'})).status,404);
 });
+
+test("local category catalog supports four distinct selections", async () => {
+  const api = createLocalApi(memoryStorage(), localDefaults);
+  const response = await api("/api/categories");
+  assert.equal(response.status, 200);
+  const categories = await response.json();
+  assert.ok(Array.isArray(categories));
+  assert.ok(categories.every((category: unknown) => typeof category === "string"));
+  assert.ok(new Set(categories).size >= 4);
+  assert.equal(new Set(categories).size, categories.length);
+});
