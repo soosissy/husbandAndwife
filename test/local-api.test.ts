@@ -46,3 +46,39 @@ test("local category catalog supports four distinct selections", async () => {
   assert.ok(new Set(categories).size >= 4);
   assert.equal(new Set(categories).size, categories.length);
 });
+
+test("local card catalog and draws maintain persistent rule and task progression", async () => {
+  const storage=memoryStorage();
+  const local=createLocalApi(storage,localDefaults);
+  const catalogResponse=await local("/api/items");
+  assert.equal(catalogResponse.status,200);
+  const catalog=await catalogResponse.json();
+  assert.ok(catalog.length>0);
+  const categories=await (await local("/api/categories")).json();
+  const chosen=categories.find((category:string)=>catalog.some((card:any)=>
+    (card.categories?.length ? card.categories : [card.category]).includes(category)));
+  assert.ok(chosen);
+  const post=(url:string,body:any)=>local(url,{method:"POST",body:JSON.stringify(body)});
+  await post("/api/state",{phase:"playing",selectedCategories:[chosen],categoryWeights:{[chosen]:1}});
+  const itemResponse=await local("/api/draw/"+encodeURIComponent(chosen));
+  assert.equal(itemResponse.status,200);
+  const item=await itemResponse.json();
+  assert.ok(catalog.some((candidate:any)=>candidate.id===item.id));
+  const stateAfter=(await (await local("/api/state")).json());
+  assert.ok(stateAfter.completedItemIds.includes(item.id));
+  assert.equal(stateAfter.lastType,item.type);
+  if(item.type==="rule") {
+    assert.ok(stateAfter.activeRules.some((rule:any)=>rule.id===item.id));
+    const failed=await post("/api/rules/fail",{ruleId:item.id});
+    assert.equal(failed.status,200);
+    assert.ok((await failed.json()).itemRatings.some((rating:any)=>rating.itemId===item.id));
+  } else {
+    const completed=await post("/api/task/complete",{taskId:item.id,wifeInput:"pass",category:item.category});
+    assert.equal(completed.status,200);
+    const result=await completed.json();
+    assert.ok(result.state.itemRatings.some((rating:any)=>rating.itemId===item.id));
+    assert.equal(result.state.itemRatings.at(-1).source,"task");
+    assert.equal((await post("/api/task/complete",{taskId:item.id,wifeInput:"pass",category:item.category})).status,409);
+  }
+  assert.ok((await (await createLocalApi(storage,localDefaults)("/api/state")).json()).completedItemIds.includes(item.id));
+});
